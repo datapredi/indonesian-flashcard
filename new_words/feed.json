@@ -1327,6 +1327,234 @@
      "zh": "我家就在路口。"
     }
    ]
+  },
+  {
+   "id": "newwords-vi-20261130",
+   "lang": "vi",
+   "group": "20261130",
+   "title": "30 Nov 新單字",
+   "items": [
+    {
+     "term": "sáng nay",
+     "zh": "今天早上"
+    },
+    {
+     "term": "kem",
+     "zh": "冰淇淋；乳霜"
+    },
+    {
+     "term": "chống",
+     "zh": "防、抵抗"
+    },
+    {
+     "term": "kem chống nắng",
+     "zh": "防曬乳"
+    },
+    {
+     "term": "kem dừa",
+     "zh": "椰子冰淇淋"
+    },
+    {
+     "term": "nhiều lần",
+     "zh": "很多次"
+    },
+    {
+     "term": "lớn hơn",
+     "zh": "比較大（年紀較大）"
+    },
+    {
+     "term": "nhỏ hơn",
+     "zh": "比較小（年紀較小）"
+    },
+    {
+     "term": "nhỏ hơn nhiều",
+     "zh": "小很多"
+    },
+    {
+     "term": "gặp lại",
+     "zh": "再見面"
+    },
+    {
+     "term": "lại",
+     "zh": "再、又"
+    },
+    {
+     "term": "lướt",
+     "zh": "滑"
+    },
+    {
+     "term": "sóng",
+     "zh": "浪"
+    },
+    {
+     "term": "tiếp",
+     "zh": "繼續"
+    },
+    {
+     "term": "làm xong",
+     "zh": "做完"
+    },
+    {
+     "term": "đi biển",
+     "zh": "去海邊"
+    },
+    {
+     "term": "gió chiều",
+     "zh": "下午的風"
+    },
+    {
+     "term": "giỏi",
+     "zh": "很會、厲害"
+    },
+    {
+     "term": "phao",
+     "zh": "浮具"
+    },
+    {
+     "term": "áo phao",
+     "zh": "救生衣"
+    },
+    {
+     "term": "nổi được",
+     "zh": "浮得起來"
+    },
+    {
+     "term": "chìm",
+     "zh": "沉"
+    },
+    {
+     "term": "xuống nước",
+     "zh": "下水"
+    },
+    {
+     "term": "nước biển",
+     "zh": "海水"
+    },
+    {
+     "term": "thích A hơn B",
+     "zh": "喜歡 A 勝過 B"
+    },
+    {
+     "term": "ăn thử",
+     "zh": "吃吃看"
+    },
+    {
+     "term": "mất nhiều thời gian",
+     "zh": "花很多時間"
+    },
+    {
+     "term": "cũng được thôi",
+     "zh": "還可以啦"
+    },
+    {
+     "term": "rất ít",
+     "zh": "很少"
+    },
+    {
+     "term": "tiệm",
+     "zh": "店"
+    },
+    {
+     "term": "chưa biết",
+     "zh": "還不知道"
+    },
+    {
+     "term": "giờ chiều",
+     "zh": "下午…點"
+    },
+    {
+     "term": "Anh tới Mũi Né Chủ Nhật.",
+     "zh": "我星期天到美奈。"
+    },
+    {
+     "term": "Mấy giờ sáng nay?",
+     "zh": "今天早上幾點？"
+    },
+    {
+     "term": "Anh nói gì nữa?",
+     "zh": "你還說了什麼？"
+    },
+    {
+     "term": "Hôm nay anh làm gì nữa?",
+     "zh": "你今天還做了什麼？"
+    },
+    {
+     "term": "Giáo viên của anh tên là Vỹ.",
+     "zh": "我的教練叫 Vỹ。"
+    },
+    {
+     "term": "Vỹ lớn hơn anh không?",
+     "zh": "Vỹ 比你大嗎？"
+    },
+    {
+     "term": "Không. Vỹ nhỏ hơn anh nhiều.",
+     "zh": "不，Vỹ 比我小很多。"
+    },
+    {
+     "term": "Nên Vỹ gọi anh là \"anh Lin\" và anh gọi em đó là \"em Vỹ\".",
+     "zh": "所以 Vỹ 叫我「Lin 哥」，我叫他「Vỹ 弟」。"
+    },
+    {
+     "term": "Ngày mai anh có gặp lại Vỹ không?",
+     "zh": "你明天會再見到 Vỹ 嗎？"
+    },
+    {
+     "term": "Ngày mai anh sẽ đi lướt sóng dù tiếp.",
+     "zh": "明天我會繼續去玩風箏衝浪。"
+    },
+    {
+     "term": "Sau khi làm xong, anh đi biển tiếp.",
+     "zh": "做完之後，我繼續去海邊。"
+    },
+    {
+     "term": "Gió chiều rất mạnh.",
+     "zh": "下午的風很強。"
+    },
+    {
+     "term": "Anh bơi không giỏi.",
+     "zh": "我游泳不太行。"
+    },
+    {
+     "term": "Anh nổi được.",
+     "zh": "我浮得起來。"
+    },
+    {
+     "term": "Mỗi lần em xuống nước, em uống nước biển.",
+     "zh": "我每次下水都會喝到海水。"
+    },
+    {
+     "term": "Anh thích mì ý hơn pizza ở Ý.",
+     "zh": "在義大利，我喜歡義大利麵勝過披薩。"
+    },
+    {
+     "term": "Em muốn ăn thử pizza ở Ý.",
+     "zh": "我想在義大利吃吃看披薩。"
+    },
+    {
+     "term": "Em không biết Pizza 4P thế nào.",
+     "zh": "我不知道 Pizza 4P 怎麼樣。"
+    },
+    {
+     "term": "Mình có thể chọn 4 vị phải không?",
+     "zh": "我們可以選四種口味，對嗎？"
+    },
+    {
+     "term": "Hôm nay lướt sóng dù không khó, nhưng mà ngày mai thì không chắc.",
+     "zh": "今天風箏衝浪不難，但明天就不確定了。"
+    },
+    {
+     "term": "Hôm nay lướt sóng dù không khó, nhưng mà anh chưa biết ngày mai sao.",
+     "zh": "今天風箏衝浪不難，但我還不知道明天會怎樣。"
+    },
+    {
+     "term": "Anh có ăn sáng trước khi lướt sóng.",
+     "zh": "我衝浪前有吃早餐。"
+    },
+    {
+     "term": "Anh làm tới 4 giờ chiều.",
+     "zh": "我做到下午四點。"
+    }
+   ]
   }
  ]
 }
