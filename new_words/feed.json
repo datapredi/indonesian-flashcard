@@ -1555,6 +1555,310 @@
      "zh": "我做到下午四點。"
     }
    ]
+  },
+  {
+   "id": "newwords-vi-20261203",
+   "lang": "vi",
+   "group": "20261203",
+   "title": "3 Dec 新單字",
+   "items": [
+    {
+     "term": "gió yếu",
+     "zh": "風很弱"
+    },
+    {
+     "term": "trời ít gió",
+     "zh": "風不大（天氣少風）"
+    },
+    {
+     "term": "cuối tuần",
+     "zh": "週末"
+    },
+    {
+     "term": "tiếp tục",
+     "zh": "繼續"
+    },
+    {
+     "term": "mắc cười",
+     "zh": "好笑"
+    },
+    {
+     "term": "mắc mưa",
+     "zh": "被雨困住、淋到雨"
+    },
+    {
+     "term": "mực chiên",
+     "zh": "炸魷魚"
+    },
+    {
+     "term": "xào",
+     "zh": "炒"
+    },
+    {
+     "term": "bò",
+     "zh": "牛"
+    },
+    {
+     "term": "bò xào",
+     "zh": "炒牛肉"
+    },
+    {
+     "term": "rau muống",
+     "zh": "空心菜"
+    },
+    {
+     "term": "món này",
+     "zh": "這道菜"
+    },
+    {
+     "term": "chua chua ngọt ngọt",
+     "zh": "酸酸甜甜"
+    },
+    {
+     "term": "thôi",
+     "zh": "而已、就好"
+    },
+    {
+     "term": "ba chục ngàn",
+     "zh": "三萬（30k）"
+    },
+    {
+     "term": "bài",
+     "zh": "作業、課文"
+    },
+    {
+     "term": "sửa bài",
+     "zh": "改作業"
+    },
+    {
+     "term": "thử",
+     "zh": "試"
+    },
+    {
+     "term": "đọc lại",
+     "zh": "再讀一次"
+    },
+    {
+     "term": "quay lại",
+     "zh": "回來、返回"
+    },
+    {
+     "term": "cầu thủ",
+     "zh": "球員"
+    },
+    {
+     "term": "bóng rổ",
+     "zh": "籃球"
+    },
+    {
+     "term": "cầu thủ bóng rổ",
+     "zh": "籃球員"
+    },
+    {
+     "term": "kỹ thuật",
+     "zh": "技術、技巧"
+    },
+    {
+     "term": "nghe giống",
+     "zh": "聽起來像"
+    },
+    {
+     "term": "thú vị",
+     "zh": "有趣"
+    },
+    {
+     "term": "khó hơn",
+     "zh": "比較難"
+    },
+    {
+     "term": "lần trước",
+     "zh": "上次"
+    },
+    {
+     "term": "lâu hơn",
+     "zh": "久一點"
+    },
+    {
+     "term": "tuần tiếp theo",
+     "zh": "下一週"
+    },
+    {
+     "term": "tuần tới",
+     "zh": "下週（即將到來的一週）"
+    },
+    {
+     "term": "từ ngày mai",
+     "zh": "從明天起"
+    },
+    {
+     "term": "nhận",
+     "zh": "收、接收"
+    },
+    {
+     "term": "nhận phòng",
+     "zh": "入住（check in）"
+    },
+    {
+     "term": "trả",
+     "zh": "付、還"
+    },
+    {
+     "term": "trả phòng",
+     "zh": "退房（check out）"
+    },
+    {
+     "term": "bảo tàng",
+     "zh": "博物館"
+    },
+    {
+     "term": "tự",
+     "zh": "自己"
+    },
+    {
+     "term": "cà phê",
+     "zh": "咖啡"
+    },
+    {
+     "term": "mỗi sáng",
+     "zh": "每天早上"
+    },
+    {
+     "term": "hạt",
+     "zh": "顆粒、豆子"
+    },
+    {
+     "term": "mát-xa",
+     "zh": "按摩"
+    },
+    {
+     "term": "ghẹ",
+     "zh": "花蟹"
+    },
+    {
+     "term": "nghêu",
+     "zh": "蛤蜊"
+    },
+    {
+     "term": "ngày hôm sau",
+     "zh": "隔天"
+    },
+    {
+     "term": "đau chân",
+     "zh": "腳痛"
+    },
+    {
+     "term": "giảm giá",
+     "zh": "打折"
+    },
+    {
+     "term": "Gió yếu quá!",
+     "zh": "風好弱！"
+    },
+    {
+     "term": "Sau khi lướt sóng dù anh thích làm cái gì?",
+     "zh": "玩完風箏衝浪後你喜歡做什麼？"
+    },
+    {
+     "term": "1 giờ 30 phút chiều, anh lướt sóng dù xong.",
+     "zh": "下午一點半，我玩完風箏衝浪。"
+    },
+    {
+     "term": "Hôm nay anh dậy chắc là 8 giờ.",
+     "zh": "今天我大概八點起床。"
+    },
+    {
+     "term": "Rồi anh tiếp tục làm việc tới 6 giờ chiều.",
+     "zh": "然後我繼續工作到下午六點。"
+    },
+    {
+     "term": "Gần đây anh có bị mắc mưa không?",
+     "zh": "最近你有被雨困住嗎？"
+    },
+    {
+     "term": "Anh đang ở trong phòng homestay nên là không sao.",
+     "zh": "我在民宿房間裡，所以沒事。"
+    },
+    {
+     "term": "Anh ăn trưa cơm với mực chiên và bò xào rau muống.",
+     "zh": "我午餐吃飯配炸魷魚和空心菜炒牛肉。"
+    },
+    {
+     "term": "Món này nhìn ngon.",
+     "zh": "這道菜看起來好吃。"
+    },
+    {
+     "term": "Xoài và đá thôi.",
+     "zh": "只要芒果和冰就好。"
+    },
+    {
+     "term": "Bây giờ mình sửa bài của anh.",
+     "zh": "現在我們來改你的作業。"
+    },
+    {
+     "term": "Anh muốn thử kem dừa nhưng mà mỗi lần thấy nó thì anh lại không mua.",
+     "zh": "我想試椰子冰淇淋，但每次看到卻又沒買。"
+    },
+    {
+     "term": "Anh đọc lại nha!",
+     "zh": "你再讀一次喔！"
+    },
+    {
+     "term": "Anh quay lại Đài Loan hôm qua.",
+     "zh": "我昨天回到台灣。"
+    },
+    {
+     "term": "Từ \"giáo viên\" nghe giống tên của cầu thủ bóng rổ \"Yao Ming\", thú vị.",
+     "zh": "「giáo viên」這個字聽起來像籃球員姚明的名字，很有趣。"
+    },
+    {
+     "term": "Hôm nay lướt sóng dù khó hơn lần trước.",
+     "zh": "今天風箏衝浪比上次難。"
+    },
+    {
+     "term": "Anh học một kỹ thuật mới.",
+     "zh": "我學了一個新技巧。"
+    },
+    {
+     "term": "Anh muốn ở Mũi Né lâu hơn nhưng mà tuần tới trời ít gió.",
+     "zh": "我想在美奈待久一點，但下週風不大。"
+    },
+    {
+     "term": "Anh muốn ở Mũi Né lâu hơn nhưng mà từ ngày mai trời ít gió.",
+     "zh": "我想在美奈待久一點，但從明天起風不大。"
+    },
+    {
+     "term": "Anh thích đi bảo tàng không?",
+     "zh": "你喜歡去博物館嗎？"
+    },
+    {
+     "term": "Ở Mũi Né anh tự làm cà phê mỗi sáng.",
+     "zh": "在美奈我每天早上自己泡咖啡。"
+    },
+    {
+     "term": "Cà phê hạt này anh mua ở Every Half ở Sài Gòn.",
+     "zh": "這咖啡豆是我在西貢的 Every Half 買的。"
+    },
+    {
+     "term": "Homestay này ở đường Nguyễn Đình Chiểu.",
+     "zh": "這間民宿在阮廷沼路上。"
+    },
+    {
+     "term": "Đường này có nhiều quán ăn, tiệm mát-xa và khách sạn.",
+     "zh": "這條路有很多餐廳、按摩店和飯店。"
+    },
+    {
+     "term": "Gần đây ở Mũi Né không nóng nên là anh có thể đi bộ tới biển.",
+     "zh": "最近美奈不熱，所以我可以走路去海邊。"
+    },
+    {
+     "term": "Đặc sản Mũi Né là hải sản, anh ăn nhiều hải sản ví dụ cá, mực, ghẹ và nghêu.",
+     "zh": "美奈的特產是海鮮，我吃了很多海鮮，例如魚、魷魚、花蟹和蛤蜊。"
+    },
+    {
+     "term": "Ngày hôm sau, sau khi ăn ghẹ, anh bị đau chân.",
+     "zh": "隔天，吃完花蟹後，我腳痛。"
+    }
+   ]
   }
  ]
 }
