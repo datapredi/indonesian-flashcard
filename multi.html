@@ -559,12 +559,12 @@
       </div>
       <div id="triagePlanBox" style="margin-top:16px; padding:12px; border:1px solid var(--border); border-radius:10px; line-height:1.7;">
         <div style="font-weight:700;">📅 每日計劃（A1模糊 → A1不會 → A2模糊 → A2不會）</div>
-        <div id="triagePlanInfo" class="usage-note"></div>
+        <div id="triagePlanInfo" class="usage-note" style="white-space:pre-line;"></div>
         <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin-top:8px;">
-          <select id="triagePlanDay"></select>
-          <button class="secondary" id="btnTriagePlanReview">▶️ ① 開始複習昨天那批</button>
-          <button class="primary" id="btnTriagePlanNew">▶️ ② 開始練今天新的</button>
+          <button class="secondary" id="btnSrsDue">▶️ ① 今天該複習的</button>
+          <button class="primary" id="btnSrsNew">▶️ ② 今天新的</button>
         </div>
+        <div class="usage-note" style="margin-top:6px;">看中文說出來 → 翻面 → 按 ✅／🟡／❌。🟡❌ 的卡這一輪會再出現，直到答對。✅ 的卡下次隔 1→3→7→14→30 天，30 天後還會就畢業。</div>
         <div style="margin-top:8px;"><button id="btnTriagePlanCreate"></button></div>
       </div>
     </div>
@@ -1891,6 +1891,7 @@ const MASTERED_LEGACY_LS = "flashcard_mastered_v1";
 // 用文字當 key（不是編號），重新編號／刪字都不會對錯字。定義在這裡是因為備份清單在載入時就會用到。
 const TRIAGE_LS = "flashcard_triage_v1";
 const TRIAGE_PLAN_LS = "flashcard_triage_plan_v1";
+const SRS_LS = "flashcard_srs_v1";
 function loadMasteredSet(key){
   try{ return new Set(JSON.parse(kvStore.getItem(key)) || []); }catch(e){ return new Set(); }
 }
@@ -10201,7 +10202,7 @@ const BACKUP_PER_LANG_BASES = [
   INFLECTIONS_CACHE_LS, AR_BREAKDOWN_CACHE_LS, ALIGN_CACHE_LS, ID_MORPH_CACHE_LS, COLOR_FLAG_LS,
   THAI_TONE_RULE_CACHE_LS, WORD_GROUP_LS, WORD_CATEGORY_LS, WORD_GRAMMAR_LS,
   ANTONYMS_CACHE_LS, CHUNKS_CACHE_LS, GRAMMAR_BREAKDOWN_CACHE_LS, MINIMAL_PAIRS_CACHE_LS, WORD_IN_CONTEXT_CACHE_LS,
-  VI_TONE_MARKS_CACHE_LS, VI_NATIVE_TONE_MARKS_CACHE_LS, USE_RECORDING_LS, TRIAGE_LS, TRIAGE_PLAN_LS
+  VI_TONE_MARKS_CACHE_LS, VI_NATIVE_TONE_MARKS_CACHE_LS, USE_RECORDING_LS, TRIAGE_LS, TRIAGE_PLAN_LS, SRS_LS
 ];
 // 寫成函式、匯出時才取值：ALPHA_MASTERED_LS 定義在後面（字母練習那段），在這裡直接
 // 放進陣列會在載入時就丟 ReferenceError，整個主程式停在這一行。
@@ -11836,7 +11837,7 @@ document.getElementById("btnTriageGo").onclick = () => {
 function triageRenderCard(){
   const w = triageSession[triageIdx];
   triageFlipped = false;
-  document.getElementById("triageProgress").textContent = `第 ${triageIdx + 1} / ${triageSession.length} 張　（✅ ${triageResult.known}　🟡 ${triageResult.fuzzy}　❌ ${triageResult.unknown}）`;
+  document.getElementById("triageProgress").textContent = srsMode ? `${srsKind}：剩 ${triageSession.length - triageIdx} 張（要再練的會排回後面）　✅ ${triageResult.known}　🟡 ${triageResult.fuzzy}　❌ ${triageResult.unknown}` : `第 ${triageIdx + 1} / ${triageSession.length} 張　（✅ ${triageResult.known}　🟡 ${triageResult.fuzzy}　❌ ${triageResult.unknown}）`;
   document.getElementById("triageGroupLabel").textContent = wordGroupsLabel(w.id);
   document.getElementById("triageFront").textContent = triageMeaning(w);
   const back = document.getElementById("triageBack");
@@ -11860,6 +11861,7 @@ document.getElementById("triageCard").addEventListener("click", triageFlip);
 document.getElementById("btnTriageSpeak").onclick = (e) => { const w = triageSession[triageIdx]; if(w) triageSpeak(w, e.currentTarget); };
 function triageRate(s){
   if(!triageFlipped) return;
+  if(srsMode) return srsRate(s);
   const w = triageSession[triageIdx];
   triageHistory.push({ text: w.text, prev: triageData[w.text] || null, s, wasMastered: cardMasteredIds.has(w.id) });
   triageData[w.text] = { s, t: Date.now() };
@@ -11876,6 +11878,7 @@ document.getElementById("btnTriageKnown").onclick = () => triageRate("known");
 document.getElementById("btnTriageFuzzy").onclick = () => triageRate("fuzzy");
 document.getElementById("btnTriageUnknown").onclick = () => triageRate("unknown");
 document.getElementById("btnTriageUndo").onclick = () => {
+  if(srsMode) return srsUndo();
   const h = triageHistory.pop();
   if(!h) return;
   if(h.prev) triageData[h.text] = h.prev; else delete triageData[h.text];
@@ -11888,6 +11891,7 @@ document.getElementById("btnTriageUndo").onclick = () => {
   triageRenderCard();
 };
 document.getElementById("btnTriageStop").onclick = () => {
+  if(srsMode) return srsFinish();
   // 中途結束：已經分過的照樣存著，已會的照樣去聽寫
   triageStartDict();
 };
@@ -12007,114 +12011,147 @@ document.getElementById("btnTriageSelectWeak").onclick = () => {
   saveSelected();
   alert(`已勾選 ${list.length} 個字，回清單按「開始 Flash Card 複習」就是這些字。`);
 };
-// ===== 📅 每日計劃 =====
-// 依目前的分類結果凍結一份清單（之後重測改了分類，批次編號也不會亂掉）：
-// A1 模糊 3 天 → A1 不會 4 天 → A2 模糊 4 天 → A2 不會 5 天，B1 以上先跳過。
-// 每一天 = 前 20 分鐘複習昨天那批 + 後 40 分鐘練新的一批。
+// ===== 📅 每日計劃（每張卡自己的複習日）=====
+// 新字的順序：依建立計劃當時的分類結果凍結（A1 模糊 → A1 不會 → A2 模糊 → A2 不會，
+// B1 以上先跳過），之後重測也不會打亂。每張卡有自己的格子 box 1–5：
+// 答對（這一輪第一次就對）→ 升一格，下次隔 1/3/7/14/30 天；在第 5 格又答對 → 畢業。
+// 🟡／❌ → 回第 1 格、明天再來，而且這一輪排回後面，直到答對才離開。
 const TRIAGE_PLAN_STAGES = [
-  { label: "A1模糊", cefr: ["A1"], s: "fuzzy", days: 3 },
-  { label: "A1不會", cefr: ["A1"], s: "unknown", days: 4 },
-  { label: "A2模糊", cefr: ["A2"], s: "fuzzy", days: 4 },
-  { label: "A2不會", cefr: ["A2"], s: "unknown", days: 5 }
+  { label: "A1模糊", cefr: ["A1"], s: "fuzzy" },
+  { label: "A1不會", cefr: ["A1"], s: "unknown" },
+  { label: "A2模糊", cefr: ["A2"], s: "fuzzy" },
+  { label: "A2不會", cefr: ["A2"], s: "unknown" }
 ];
+const SRS_INTERVALS = [0, 1, 3, 7, 14, 30];
+const SRS_NEW_PER_DAY = 36;
 let triagePlan = null;
 try{ triagePlan = JSON.parse(kvStore.getItem(lsKey(TRIAGE_PLAN_LS))) || null; }catch(e){ triagePlan = null; }
+let srsData = {};
+try{ srsData = JSON.parse(kvStore.getItem(lsKey(SRS_LS))) || {}; }catch(e){ srsData = {}; }
+function saveSrs(){ kvStore.setItem(lsKey(SRS_LS), JSON.stringify(srsData)); }
+let srsMode = false, srsFailed = new Set(), srsKind = "";
 function triageLocalDate(d){ return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; }
+function srsToday(){ return triageLocalDate(new Date()); }
+function srsAddDays(n){ const d = new Date(); d.setDate(d.getDate() + n); return triageLocalDate(d); }
 function triagePlanBuild(){
   const words = allWords.filter(w => !hiddenIds.has(w.id));
-  const days = [];
-  TRIAGE_PLAN_STAGES.forEach(st => {
-    const list = words.filter(w => { const r = triageData[w.text]; const d = lookup(w.text); return r && r.s === st.s && d && st.cefr.indexOf(d.cefr) !== -1; }).map(w => w.text);
-    const per = Math.floor(list.length / st.days);
-    let pos = 0;
-    for(let i = 0; i < st.days; i++){
-      const end = i === st.days - 1 ? list.length : pos + per;
-      days.push({ stage: st.label, from: pos + 1, to: end, total: list.length, words: list.slice(pos, end) });
-      pos = end;
-    }
-  });
+  const stages = TRIAGE_PLAN_STAGES.map(st => ({
+    label: st.label,
+    words: words.filter(w => { const r = triageData[w.text]; const d = lookup(w.text); return r && r.s === st.s && d && st.cefr.indexOf(d.cefr) !== -1; }).map(w => w.text)
+  }));
   const start = new Date();
-  if(start.getHours() >= 18) start.setDate(start.getDate() + 1); // 晚上建立的話，明天才是第 1 天
-  return { start: triageLocalDate(start), days };
+  if(start.getHours() >= 18) start.setDate(start.getDate() + 1);
+  return { start: triageLocalDate(start), stages };
 }
-function triagePlanToday(){
-  if(!triagePlan) return 1;
-  const [y, m, d] = triagePlan.start.split("-").map(Number);
-  const n = Math.floor((new Date(new Date().getFullYear(), new Date().getMonth(), new Date().getDate()) - new Date(y, m - 1, d)) / 86400000) + 1;
-  return Math.min(Math.max(n, 1), triagePlan.days.length + 1);
+function srsPlanOrder(){
+  if(!triagePlan) return [];
+  if(triagePlan.stages) return triagePlan.stages.flatMap(st => st.words.map(t => [t, st.label]));
+  return (triagePlan.days || []).flatMap(d => d.words.map(t => [t, d.stage])); // 舊版（批次）格式
 }
-function triagePlanDayText(n){
-  const day = triagePlan.days[n - 1];
-  const prev = triagePlan.days[n - 2];
-  const rev = prev ? `複習昨天那批（${prev.stage} 第${prev.from}–${prev.to}個）` : "沒有複習，60 分鐘全部練新的";
-  const nw = day ? `${day.stage} 第${day.from}–${day.to}個（共${day.total}）` : "沒有新的，重測一次 🗂️";
-  return `① 前20分鐘：${rev}\n② 後40分鐘：${nw}`;
+function srsWordMap(){ return new Map(allWords.filter(w => !hiddenIds.has(w.id)).map(w => [w.text, w])); }
+function srsDueWords(){
+  const map = srsWordMap(), today = srsToday();
+  return Object.keys(srsData).filter(t => { const e = srsData[t]; return !e.grad && e.due <= today && map.has(t); }).map(t => map.get(t));
+}
+function srsNewQuota(dueCount){
+  const today = srsToday();
+  const doneToday = Object.values(srsData).filter(e => e.intro === today).length;
+  let cap = SRS_NEW_PER_DAY;
+  if(dueCount > 90) cap = 0; else if(dueCount > 60) cap = 10; else if(dueCount > 40) cap = 20;
+  return Math.max(0, cap - doneToday);
+}
+function srsNewWords(dueCount){
+  const map = srsWordMap();
+  const pending = srsPlanOrder().filter(([t]) => !srsData[t] && map.has(t));
+  return pending.slice(0, srsNewQuota(dueCount)).map(([t, label]) => ({ w: map.get(t), label }));
 }
 function triagePlanRender(){
   const info = document.getElementById("triagePlanInfo");
-  const sel = document.getElementById("triagePlanDay");
   const createBtn = document.getElementById("btnTriagePlanCreate");
+  const dueBtn = document.getElementById("btnSrsDue"), newBtn = document.getElementById("btnSrsNew");
   const has = !!triagePlan;
-  sel.classList.toggle("hidden", !has);
-  document.getElementById("btnTriagePlanNew").classList.toggle("hidden", !has);
-  document.getElementById("btnTriagePlanReview").classList.toggle("hidden", !has);
-  createBtn.textContent = has ? "🔄 用現在的分類結果重建計劃（從今天/明天重新算第 1 天）" : "📅 用現在的分類結果建立計劃";
+  dueBtn.classList.toggle("hidden", !has); newBtn.classList.toggle("hidden", !has);
+  createBtn.textContent = has ? "🔄 用現在的分類結果重排新字順序（已練的進度保留）" : "📅 用現在的分類結果建立計劃";
   if(!has){ info.textContent = "還沒有計劃。分類做完之後按下面的按鈕建立。"; return; }
-  const today = triagePlanToday();
-  sel.innerHTML = "";
-  for(let n = 1; n <= triagePlan.days.length + 1; n++){
-    const [y, m, d] = triagePlan.start.split("-").map(Number);
-    const dt = new Date(y, m - 1, d + n - 1);
-    const o = document.createElement("option");
-    o.value = n;
-    o.textContent = `第${n}天（${dt.getMonth() + 1}/${dt.getDate()}）${n === today ? " ← 今天" : ""}`;
-    sel.appendChild(o);
+  const order = srsPlanOrder();
+  const grad = order.filter(([t]) => srsData[t] && srsData[t].grad).length;
+  const learning = order.filter(([t]) => srsData[t] && !srsData[t].grad).length;
+  const notYet = order.length - grad - learning;
+  const due = srsDueWords();
+  const nw = srsNewWords(due.length);
+  const [y, m, d] = triagePlan.start.split("-").map(Number);
+  const dayN = Math.floor((new Date(new Date().getFullYear(), new Date().getMonth(), new Date().getDate()) - new Date(y, m - 1, d)) / 86400000) + 1;
+  const stageNow = nw.length ? nw[0].label : (notYet ? "" : "全部開始了");
+  info.textContent =
+    `${dayN >= 1 ? `第 ${dayN} 天｜` : ""}🎓 已畢業 ${grad}　📖 學習中 ${learning}　⏳ 還沒開始 ${notYet}\n` +
+    `① 今天該複習的：${due.length} 張（約 20 分鐘）\n` +
+    `② 今天新的：${nw.length} 張${stageNow ? `（${stageNow}）` : ""}${nw.length ? "（約 40 分鐘）" : (notYet ? "（今天的份已經做完，或複習太多先暫停新字）" : "")}`;
+  dueBtn.textContent = due.length ? `▶️ ① 今天該複習的（${due.length} 張）` : "① 今天沒有要複習的 ✅";
+  dueBtn.disabled = !due.length;
+  newBtn.textContent = nw.length ? `▶️ ② 今天新的（${nw.length} 張）` : "② 今天沒有新的了 ✅";
+  newBtn.disabled = !nw.length;
+}
+function srsStart(list, kind){
+  if(!list.length) return;
+  srsMode = true; srsKind = kind; srsFailed = new Set();
+  triageSession = shuffleArr(list.slice());
+  triageIdx = 0; triageHistory = []; triageDictList = [];
+  triageResult = { known: 0, fuzzy: 0, unknown: 0, pass: 0, fail: 0 };
+  triageShowPart("triagePlay");
+  triageRenderCard();
+}
+document.getElementById("btnSrsDue").onclick = () => srsStart(srsDueWords(), "複習");
+document.getElementById("btnSrsNew").onclick = () => srsStart(srsNewWords(srsDueWords().length).map(x => x.w), "新的");
+function srsRate(s){
+  const w = triageSession[triageIdx];
+  const e = srsData[w.text] || null;
+  triageHistory.push({ text: w.text, prev: e ? Object.assign({}, e) : null, failedHad: srsFailed.has(w.text), lenBefore: triageSession.length, s });
+  const today = srsToday();
+  if(s === "known"){
+    if(!srsFailed.has(w.text)){
+      if(!e) srsData[w.text] = { box: 1, due: srsAddDays(1), intro: today };
+      else if(e.box >= 5) srsData[w.text] = Object.assign({}, e, { grad: true, box: 6, due: "" });
+      else { const nb = (e.box || 0) + 1; srsData[w.text] = Object.assign({}, e, { box: nb, due: srsAddDays(SRS_INTERVALS[nb]) }); }
+    }
+  }else{
+    srsFailed.add(w.text);
+    srsData[w.text] = { box: 1, due: srsAddDays(1), intro: e && e.intro ? e.intro : today };
+    triageSession.push(w);
   }
-  sel.value = String(today);
-  info.style.whiteSpace = "pre-line";
-  triagePlanShowDay(Number(sel.value));
+  saveSrs();
+  triageResult[s]++;
+  triageIdx++;
+  if(triageIdx >= triageSession.length) srsFinish();
+  else triageRenderCard();
 }
-function triagePlanShowDay(n){
-  document.getElementById("triagePlanInfo").textContent = triagePlanDayText(n);
-  const day = triagePlan.days[n - 1], prev = triagePlan.days[n - 2];
-  const rb = document.getElementById("btnTriagePlanReview");
-  rb.textContent = prev ? `▶️ ① 開始複習昨天那批（${prev.words.length} 張）` : "① 今天沒有複習";
-  rb.disabled = !prev;
-  const nb = document.getElementById("btnTriagePlanNew");
-  nb.textContent = day ? `▶️ ② 開始練今天新的（${day.words.length} 張）` : "② 今天沒有新的";
-  nb.disabled = !day;
+function srsUndo(){
+  const h = triageHistory.pop();
+  if(!h) return;
+  if(h.prev) srsData[h.text] = h.prev; else delete srsData[h.text];
+  saveSrs();
+  if(!h.failedHad) srsFailed.delete(h.text);
+  triageSession.length = h.lenBefore;
+  triageResult[h.s]--;
+  triageIdx--;
+  triageRenderCard();
 }
-function triagePlanSelect(texts, label){
-  const byText = new Map(allWords.filter(w => !hiddenIds.has(w.id)).map(w => [w.text, w.id]));
-  const ids = texts.map(t => byText.get(t)).filter(id => id !== undefined);
-  if(!ids.length){ alert(`${label}：沒有字。`); return; }
-  // 一鍵直接開始：換成這批勾選，馬上進 Flash Card（不用再回清單找按鈕）。
-  selected = new Set(ids);
-  saveSelected();
-  renderList();
-  document.getElementById("btnStartCards").click();
+function srsFinish(){
+  const r = triageResult, kind = srsKind;
+  const left = triageSession.length - triageIdx;
+  srsMode = false;
+  triageOpenSetup();
+  const done = r.known + r.fuzzy + r.unknown;
+  if(done) alert(`${kind}${left > 0 ? "（中途結束）" : "完成 🎉"}\n第一次就答對 ${triageSession.length ? new Set(triageSession.map(w => w.text)).size - srsFailed.size : 0} 張，要再練的 ${srsFailed.size} 張（明天會再出現）。`);
 }
-document.getElementById("triagePlanDay").onchange = (e) => triagePlanShowDay(Number(e.target.value));
-document.getElementById("btnTriagePlanNew").onclick = () => {
-  const n = Number(document.getElementById("triagePlanDay").value);
-  const day = triagePlan.days[n - 1];
-  if(!day){ alert("這天沒有新的字，用 🗂️ 重測一次，再找 Claude 排下一輪。"); return; }
-  triagePlanSelect(day.words, `第${n}天 新的：${day.stage} 第${day.from}–${day.to}個`);
-};
-document.getElementById("btnTriagePlanReview").onclick = () => {
-  const n = Number(document.getElementById("triagePlanDay").value);
-  const prev = triagePlan.days[n - 2];
-  if(!prev){ alert("第 1 天沒有昨天那批，直接練新的。"); return; }
-  triagePlanSelect(prev.words, `第${n}天 複習：${prev.stage} 第${prev.from}–${prev.to}個`);
-};
 document.getElementById("btnTriagePlanCreate").onclick = () => {
   const plan = triagePlanBuild();
-  const sum = TRIAGE_PLAN_STAGES.map(st => { const d = plan.days.find(x => x.stage === st.label); return `${st.label} ${d ? d.total : 0} 個`; }).join("、");
-  if(triagePlan && !confirm(`重建會用現在的分類結果重新排，第 1 天從 ${plan.start} 開始。\n${sum}\n確定？`)) return;
+  const sum = plan.stages.map(st => `${st.label} ${st.words.length} 個`).join("、");
+  if(triagePlan && !confirm(`用現在的分類結果重排還沒開始的新字順序（已經練過的進度保留）。\n${sum}\n確定？`)) return;
+  if(triagePlan && triagePlan.start) plan.start = triagePlan.start;
   triagePlan = plan;
   kvStore.setItem(lsKey(TRIAGE_PLAN_LS), JSON.stringify(triagePlan));
   triagePlanRender();
-  alert(`計劃建好了，第 1 天 = ${plan.start}。\n${sum}（B1 以上先跳過）`);
+  alert(`計劃建好了。\n${sum}（B1 以上先跳過）`);
 };
 document.getElementById("btnTriageCopyWeak").onclick = async () => {
   const list = triageWeakWords();
