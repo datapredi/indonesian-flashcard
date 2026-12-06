@@ -562,8 +562,8 @@
         <div id="triagePlanInfo" class="usage-note"></div>
         <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin-top:8px;">
           <select id="triagePlanDay"></select>
-          <button class="primary" id="btnTriagePlanNew">☑️ 勾選今天新的</button>
-          <button class="secondary" id="btnTriagePlanReview">☑️ 勾選昨天那批（複習）</button>
+          <button class="secondary" id="btnTriagePlanReview">▶️ ① 開始複習昨天那批</button>
+          <button class="primary" id="btnTriagePlanNew">▶️ ② 開始練今天新的</button>
         </div>
         <div style="margin-top:8px;"><button id="btnTriagePlanCreate"></button></div>
       </div>
@@ -12071,21 +12071,30 @@ function triagePlanRender(){
     sel.appendChild(o);
   }
   sel.value = String(today);
-  info.textContent = triagePlanDayText(Number(sel.value));
   info.style.whiteSpace = "pre-line";
+  triagePlanShowDay(Number(sel.value));
+}
+function triagePlanShowDay(n){
+  document.getElementById("triagePlanInfo").textContent = triagePlanDayText(n);
+  const day = triagePlan.days[n - 1], prev = triagePlan.days[n - 2];
+  const rb = document.getElementById("btnTriagePlanReview");
+  rb.textContent = prev ? `▶️ ① 開始複習昨天那批（${prev.words.length} 張）` : "① 今天沒有複習";
+  rb.disabled = !prev;
+  const nb = document.getElementById("btnTriagePlanNew");
+  nb.textContent = day ? `▶️ ② 開始練今天新的（${day.words.length} 張）` : "② 今天沒有新的";
+  nb.disabled = !day;
 }
 function triagePlanSelect(texts, label){
   const byText = new Map(allWords.filter(w => !hiddenIds.has(w.id)).map(w => [w.text, w.id]));
   const ids = texts.map(t => byText.get(t)).filter(id => id !== undefined);
   if(!ids.length){ alert(`${label}：沒有字。`); return; }
-  if(!confirm(`把目前的勾選換成「${label}」這 ${ids.length} 個字？`)) return;
+  // 一鍵直接開始：換成這批勾選，馬上進 Flash Card（不用再回清單找按鈕）。
   selected = new Set(ids);
   saveSelected();
-  alert(`已勾選 ${ids.length} 個字，回清單按「開始 Flash Card 複習」就是這些字。`);
+  renderList();
+  document.getElementById("btnStartCards").click();
 }
-document.getElementById("triagePlanDay").onchange = (e) => {
-  document.getElementById("triagePlanInfo").textContent = triagePlanDayText(Number(e.target.value));
-};
+document.getElementById("triagePlanDay").onchange = (e) => triagePlanShowDay(Number(e.target.value));
 document.getElementById("btnTriagePlanNew").onclick = () => {
   const n = Number(document.getElementById("triagePlanDay").value);
   const day = triagePlan.days[n - 1];
