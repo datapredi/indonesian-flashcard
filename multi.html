@@ -10300,9 +10300,19 @@ function showRestoreStatus(text, buttons){
 }
 function hideRestoreStatus(){ document.getElementById("restorePanel").classList.add("hidden"); }
 
-async function applyBackup(data){
-  const keys = Object.keys(data.keys);
-  const recs = Object.entries(data.recordings || {});
+// 只取備份裡某個語言的資料（單字表、分類結果、標記……＋那個語言的錄音），
+// 其他語言完全不碰。用在「手機只練印尼文、電腦只練越南文」這種情況：
+// 把手機的備份拿到電腦只還原印尼文，電腦上的越南文進度不會被蓋掉。
+function backupKeysForLang(data, lang){
+  const want = new Set(BACKUP_PER_LANG_BASES.map(b => lsKeyForLang(b, lang)));
+  return Object.keys(data.keys).filter(k => want.has(k));
+}
+function backupLangsPresent(data){
+  return LANG_ORDER.filter(lang => backupKeysForLang(data, lang).length);
+}
+async function applyBackup(data, onlyLang){
+  const keys = onlyLang ? backupKeysForLang(data, onlyLang) : Object.keys(data.keys);
+  const recs = Object.entries(data.recordings || {}).filter(([k]) => !onlyLang || k.startsWith(onlyLang + "::"));
   showRestoreStatus("⏳ 還原中，請不要關掉頁面…");
   keys.forEach(k => kvStore.setItem(k, data.keys[k]));
   let recFailed = 0;
@@ -10356,9 +10366,16 @@ document.getElementById("fileInputBackup").addEventListener("change", (e) => {
     }
     const keys = Object.keys(data.keys);
     const recs = Object.keys(data.recordings || {});
+    const langBtns = backupLangsPresent(data).map(lang => {
+      const info = LANG_INFO[lang];
+      const name = info.label.replace(/（.*）/, "");
+      return [`${info.flag} 只還原${name}（其他語言不動）`, () => applyBackup(data, lang)];
+    });
     showRestoreStatus(
-      `即將還原備份${data.exportedAt ? `（匯出時間：${data.exportedAt}）` : ""}：共 ${keys.length} 筆資料${recs.length ? `、${recs.length} 個錄音` : ""}。\n會覆蓋目前所有語言的單字表、翻譯、例句、標記、已學會進度（不影響 API Key），沒辦法復原。`,
-      [["✅ 確定還原", () => applyBackup(data)], ["取消", hideRestoreStatus]]
+      `即將還原備份${data.exportedAt ? `（匯出時間：${data.exportedAt}）` : ""}：共 ${keys.length} 筆資料${recs.length ? `、${recs.length} 個錄音` : ""}。\n` +
+      `「全部還原」會覆蓋目前所有語言的單字表、翻譯、例句、標記、分類結果、已學會進度（不影響 API Key），沒辦法復原。\n` +
+      `「只還原某個語言」只換掉那個語言的資料，其他語言（例如這台裝置上的越南文進度）完全不動。`,
+      [...langBtns, ["⚠️ 全部語言都還原", () => applyBackup(data)], ["取消", hideRestoreStatus]]
     );
   };
   reader.readAsText(file);
