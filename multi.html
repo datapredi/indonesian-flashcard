@@ -1814,6 +1814,15 @@ async function setUserRecording(key, blob){
     tx.onerror = () => reject(tx.error);
   });
 }
+async function deleteUserRecording(key){
+  const db = await openRecDB();
+  return new Promise((resolve, reject) => {
+    const tx = db.transaction(REC_STORE_NAME, "readwrite");
+    tx.objectStore(REC_STORE_NAME).delete(key);
+    tx.oncomplete = () => resolve();
+    tx.onerror = () => reject(tx.error);
+  });
+}
 async function getAllUserRecordings(){
   const db = await openRecDB();
   return new Promise((resolve, reject) => {
@@ -11094,7 +11103,44 @@ async function applyClassAudio(){
   const byText = new Map();
   const addKey = (k, w) => { if(!k) return; const a = byText.get(k) || []; if(!a.includes(w)) a.push(w); byText.set(k, a); };
   allWords.forEach(w => { addKey(keyOf(w.text), w); addKey(keyOf((lookup(w.text) || {}).nativeScript), w); });
-  const added = [], kept = [];
+  // 只差聲調的不同字不能接：卡片 text 是不帶聲調的 "bay"（nativeScript = bảy 七），
+  // 不能接到老師念 "Bay"（飛）的音檔；"kho"（khô 乾）也不能接 "kho"（燉）。
+  // 卡片有帶聲調的 nativeScript，而音檔文字跟它去掉聲調後一樣、帶聲調時不一樣 → 是別的字。
+  const toneless = s => String(s || "").normalize("NFD").replace(/[đĐ]/g, "d").replace(/\p{M}/gu, "").normalize("NFC");
+  const toneConflict = (w, it) => {
+    const ns = keyOf((lookup(w.text) || {}).nativeScript), c = keyOf(it.text);
+    return !!ns && ns !== c && toneless(ns) === toneless(c);
+  };
+  const cardsFor = it => (byText.get(keyOf(it.text)) || []).filter(w => !toneConflict(w, it));
+  const added = [], kept = [], toneFixed = [];
+  // 一次性修正：舊版已經把只差聲調的別字音檔接上去的卡片，換回原本的錄音（有 #手機錄音 備份就用備份，
+  // 沒有就拿掉），再把這張卡的「接過了」紀錄清掉，讓下面重新找對的老師音檔。
+  const TONEFIX_LS = "flashcard_class_audio_tonefix_v1";
+  if(!kvStore.getItem(lsKey(TONEFIX_LS))){
+    let ok = true;
+    for(const it of list){
+      if(!it || it.lang !== currentLang || !it.id) continue;
+      for(const w of byText.get(keyOf(it.text)) || []){
+        if(!toneConflict(w, it)) continue;
+        try{
+          const key = recKeyFor(w.text);
+          const old = await getUserRecording(key);
+          if(!old) continue;
+          const r = await fetch("class_audio/" + encodeURIComponent(it.file), { cache: "no-store" });
+          if(!r.ok){ ok = false; continue; }
+          const b = await r.arrayBuffer();
+          if(b.byteLength !== old.size) continue;
+          const backup = await getUserRecording(key + "#手機錄音");
+          if(backup){ await setUserRecording(key, backup); }
+          else{ await deleteUserRecording(key); useRecordingIds.delete(w.id); }
+          [...done].forEach(dk => { if(dk.endsWith("@" + w.id)) done.delete(dk); });
+          toneFixed.push(`${w.text}（${(lookup(w.text) || {}).nativeScript}）`);
+        }catch(e){ ok = false; }
+      }
+    }
+    if(toneFixed.length){ saveUseRecordingIds(); kvStore.setItem(lsKey(CLASS_AUDIO_DONE_LS), JSON.stringify([...done])); }
+    if(ok) kvStore.setItem(lsKey(TONEFIX_LS), "1");
+  }
   // 舊版遇到手機錄音是「保留並記成接過了」，所以全部重新檢查一次，把那些換掉。
   const RECHECK_LS = "flashcard_class_audio_recheck_v2";
   const recheck = !kvStore.getItem(lsKey(RECHECK_LS));
@@ -11114,7 +11160,7 @@ async function applyClassAudio(){
   for(const it of list){ if(it && it.lang === currentLang && it.id) lastIdOfKey.set(keyOf(it.text), it.id); }
   for(const it of list){
     if(!it || it.lang !== currentLang || !it.id) continue;
-    for(const w of byText.get(keyOf(it.text)) || []){
+    for(const w of cardsFor(it)){
       if(teacherAudioWant[w.text] && lastIdOfKey.get(keyOf(it.text)) !== it.id) continue;
       // 每張卡各記一筆「接過了」；舊版只記 it.id，那種的只在卡片還沒有錄音時補接，不再提示。
       const dk = `${it.id}@${w.id}`;
@@ -11134,7 +11180,7 @@ async function applyClassAudio(){
           if(b && b.byteLength === old.size) fromClass = true;
         }else if(old){
           for(const c of list){
-            if(!c || c.lang !== currentLang || keyOf(c.text) !== keyOf(it.text)) continue;
+            if(!c || c.lang !== currentLang || keyOf(c.text) !== keyOf(it.text) || toneConflict(w, c)) continue;
             const b = await clipBuf(c.file);
             if(b && b.byteLength === old.size){ fromClass = true; break; }
           }
@@ -11173,18 +11219,19 @@ async function applyClassAudio(){
   for(const it of list){
     if(!it || it.lang !== currentLang || !it.id || skip.has(it.id)) continue;
     const k = keyOf(it.text);
-    if(!k || (byText.get(k) || []).length || pendingInbox.has(k)) continue;
+    if(!k || cardsFor(it).length || pendingInbox.has(k)) continue;
     if(missingByKey.has(k)){ missingByKey.get(k).ids.push(it.id); continue; }
     const m = { text: it.text, group: it.group || "", ids: [it.id] };
     missingByKey.set(k, m); missing.push(m);
   }
-  if(!added.length && !kept.length && !missing.length) return;
-  if(added.length){ saveUseRecordingIds(); renderList(); }
+  if(!added.length && !kept.length && !missing.length && !toneFixed.length) return;
+  if(added.length || toneFixed.length){ saveUseRecordingIds(); renderList(); }
   const bar = document.createElement("div");
   bar.style.cssText = "background:var(--card); border:2px solid var(--accent2); border-radius:12px; padding:10px 12px; margin:0 0 12px; display:flex; gap:8px; align-items:flex-start; flex-wrap:wrap;";
   const msg = document.createElement("div");
   msg.style.cssText = "flex:1 1 220px; white-space:pre-wrap;";
   msg.textContent = [
+    toneFixed.length ? `🔧 修正 ${toneFixed.length} 個接錯的老師音檔（之前接到只差聲調的別的字）：${toneFixed.join("、")}` : "",
     added.length ? `🎙️ 加了 ${added.length} 個老師上課的錄音（已設成 ★ 用我的錄音）：${added.join("、")}` : "",
     kept.length ? `其中 ${kept.length} 個原本是手機錄的，換成老師的乾淨音檔了（舊的有留備份）：${kept.join("、")}` : "",
     missing.length ? `🆕 老師錄音裡還有 ${missing.length} 個字沒有卡片：${missing.map(it => it.text).join("、")}` : ""
