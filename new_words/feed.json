@@ -2143,6 +2143,110 @@
      "zh": "你覺得那間店怎麼樣？"
     }
    ]
+  },
+  {
+   "id": "newwords-id-20261209",
+   "lang": "id",
+   "group": "20261209",
+   "title": "9 Dec 新單字",
+   "items": [
+    {
+     "term": "tertarik",
+     "zh": "感興趣"
+    },
+    {
+     "term": "sejarah",
+     "zh": "歷史"
+    },
+    {
+     "term": "memotret",
+     "zh": "拍照"
+    },
+    {
+     "term": "sepeda motor",
+     "zh": "機車"
+    },
+    {
+     "term": "berenang",
+     "zh": "游泳"
+    },
+    {
+     "term": "badai",
+     "zh": "暴風雨"
+    },
+    {
+     "term": "sepak bola",
+     "zh": "足球"
+    },
+    {
+     "term": "budaya",
+     "zh": "文化"
+    },
+    {
+     "term": "acara",
+     "zh": "活動；節目"
+    },
+    {
+     "term": "pelajaran",
+     "zh": "課程；一課"
+    },
+    {
+     "term": "terlihat",
+     "zh": "看起來；可看見"
+    },
+    {
+     "term": "hobi",
+     "zh": "嗜好"
+    },
+    {
+     "term": "membantu",
+     "zh": "幫助"
+    },
+    {
+     "term": "mencoba",
+     "zh": "嘗試"
+    },
+    {
+     "term": "akhir pekan",
+     "zh": "週末"
+    },
+    {
+     "term": "hidangan",
+     "zh": "菜餚；一道菜"
+    },
+    {
+     "term": "berbeda",
+     "zh": "不同"
+    },
+    {
+     "term": "daerah",
+     "zh": "地區"
+    },
+    {
+     "term": "masa depan",
+     "zh": "未來"
+    },
+    {
+     "term": "Dia tertarik sama sejarah.",
+     "zh": "他對歷史感興趣。"
+    },
+    {
+     "term": "Musik itu menarik.",
+     "zh": "音樂很有趣。"
+    },
+    {
+     "term": "Buku ini lebih menarik daripada buku itu.",
+     "zh": "這本書比那本書有趣。"
+    },
+    {
+     "term": "Jangan keluar saat hujan.",
+     "zh": "下雨時別出門。"
+    },
+    {
+     "term": "Jangan lupa membawa payung.",
+     "zh": "別忘了帶傘。"
+    }
+   ]
   }
  ]
 }
