@@ -183,6 +183,29 @@
   .diff-chip.diff-E{border-color:var(--accent2); color:var(--accent2);}
   .diff-chip.diff-M{border-color:#c9a227; color:#c9a227;}
   .diff-chip.diff-H{border-color:var(--danger); color:var(--danger);}
+  .autoplay-panel input[type=number]{min-width:0; flex:0 0 auto;}
+  .today{border:2px solid var(--accent); border-radius:16px; padding:14px; margin:0 0 14px; background:color-mix(in srgb, var(--accent) 8%, var(--bg)); line-height:1.7;}
+  .today-title{font-weight:700; font-size:1.1rem; margin-bottom:8px;}
+  .today-btns{display:flex; gap:10px; flex-wrap:wrap; margin-bottom:8px;}
+  .today-btns button{flex:1 1 220px; font-size:1.15rem; padding:16px; border-radius:12px;}
+  .today .usage-note{font-style:normal; font-size:0.85rem;}
+  .today-more > summary{cursor:pointer; color:var(--muted); font-size:0.8rem; margin-top:6px;}
+  .folds{display:grid; grid-template-columns:repeat(4, 1fr); gap:8px; margin-bottom:14px;}
+  @media (max-width:520px){ .folds{grid-template-columns:repeat(2, 1fr);} }
+  .fold{border:1px solid var(--border); border-radius:12px; background:var(--card); min-width:0;}
+  .folds .fold[open]{grid-column:1 / -1;}
+  .fold > summary{cursor:pointer; padding:11px 14px; font-weight:600; list-style:none; user-select:none;}
+  .fold > summary::-webkit-details-marker{display:none;}
+  .fold > summary::after{content:" ▾"; color:var(--muted);}
+  .fold[open] > summary::after{content:" ▴";}
+  .fold > summary.on{color:var(--accent);}
+  .fold-body{padding:4px 14px 12px;}
+  .fold-body .note{margin:0 0 12px;}
+  .fold-body .actions{margin-bottom:14px;}
+  #foldFilter{margin-bottom:14px;}
+  .lang-more > summary{cursor:pointer; list-style:none; font-size:0.9rem; padding:9px 14px; border-radius:10px; border:1px solid var(--border); background:var(--card); color:var(--muted);}
+  .lang-more > summary::-webkit-details-marker{display:none;}
+  .lang-more .toolbar{margin:8px 0 0;}
   .count{font-size:0.85rem; color:var(--muted); margin-bottom:10px;}
   .actions{display:flex; gap:10px; flex-wrap:wrap;}
   .hidden{display:none !important;}
@@ -238,40 +261,87 @@
   <div class="toolbar">
     <button class="lang-btn" data-lang="id">🇮🇩 印尼文</button>
     <button class="lang-btn" data-lang="vi">🇻🇳 越南文</button>
-    <button class="lang-btn" data-lang="th">🇹🇭 泰文</button>
-    <button class="lang-btn" data-lang="ja">🇯🇵 日文</button>
-    <button class="lang-btn" data-lang="ko">🇰🇷 韓文</button>
-    <button class="lang-btn" data-lang="yue">🇭🇰 粵語</button>
-    <button class="lang-btn" data-lang="arz">🇪🇬 埃及阿拉伯文</button>
     <button class="lang-btn" data-lang="en">🇺🇸 英文</button>
+    <details class="lang-more" id="langMore">
+      <summary>更多</summary>
+      <div class="toolbar">
+      <button class="lang-btn" data-lang="th">🇹🇭 泰文</button> <button class="lang-btn" data-lang="ja">🇯🇵 日文</button> <button class="lang-btn" data-lang="ko">🇰🇷 韓文</button> <button class="lang-btn" data-lang="yue">🇭🇰 粵語</button> <button class="lang-btn" data-lang="arz">🇪🇬 埃及阿拉伯文</button>
+      </div>
+    </details>
   </div>
-  <div class="toolbar hidden" id="thaiAlphabetBar">
+
+  <!-- ===== 首頁 ===== 今天 → 四個摺疊選單 → 單字表 -->
+  <div id="screen-select">
+    <div id="triagePlanBox" class="today">
+      <div class="today-title">📅 今天</div>
+      <div class="today-btns">
+        <button class="secondary" id="btnSrsDue">▶️ ① 今天該複習的</button>
+        <button class="primary" id="btnSrsNew">▶️ ② 今天新的</button>
+      </div>
+      <div id="triagePlanInfo" class="usage-note" style="white-space:pre-line;"></div>
+      <details class="today-more">
+        <summary>說明／重排計劃</summary>
+        <div class="usage-note">新字順序：A1模糊 → A1不會 → A2模糊 → A2不會。<br>看中文說出來 → 翻面 → 按 ✅／🟡／❌。🟡❌ 的卡這一輪會再出現，直到答對。✅ 的卡下次隔 1→3→7→14→30 天，30 天後還會就畢業。</div>
+        <div style="margin-top:8px;"><button id="btnTriagePlanCreate"></button></div>
+      </details>
+    </div>
+
+    <div class="folds">
+      <details class="fold" id="foldPractice">
+        <summary>🎯 練習</summary>
+        <div class="fold-body">
+        <div class="actions" id="mainActions">
+      <button class="primary" id="btnStartCards">開始 Flash Card 複習</button>
+      <button id="btnCardDirection"></button>
+      <button class="secondary" id="btnStartQuiz">開始測驗（英文選印尼文）</button>
+      <button class="secondary" id="btnStartWrite">✍️ 中翻印尼文（AI 出句、AI 批改）</button>
+      <button class="secondary" id="btnStartListen">🏃 跑步聽力模式</button>
+      <button class="secondary hidden" id="btnResumeListen">▶️ 繼續上次跑步進度</button>
+      <button class="secondary" id="btnStartTriage">🗂️ 快速分類（看中文說出來：已會／模糊／不會）</button>
+      <button class="secondary hidden" id="btnStartSpellCards">🔤 埃及拼字 Flash Card（給單字，回想怎麼拼）</button>
+    </div>
+        <div class="toolbar">
+        <input type="number" id="randomCount" min="1" step="1" value="30" style="max-width:90px; flex:0 0 auto;">
+        <button id="btnRandomSelect">🎲 隨機選這麼多個來練習</button>
+        </div>
+        <div class="toolbar">
+        <label for="thinkPause" style="align-self:center;">思考停頓秒數</label>
+        <input type="number" id="thinkPause" min="1" max="15" value="3" style="max-width:70px; flex:0 0 auto;">
+        </div>
+        <div class="toolbar">
+        <label for="listenRangeFrom" style="align-self:center;">跑步模式複習範圍（照編號，兩個都填才生效；都留空就用已勾選的字）：</label>
+      <input type="number" id="listenRangeFrom" placeholder="從" min="1" step="1" style="max-width:90px; flex:0 0 auto;">
+      <span style="align-self:center;">～</span>
+      <input type="number" id="listenRangeTo" placeholder="到" min="1" step="1" style="max-width:90px; flex:0 0 auto;">
+      <select id="listenDifficultyFilter" class="hidden">
+        <option value="">全部難度</option>
+        <option value="S">S 超簡單</option>
+        <option value="E">E 簡單</option>
+        <option value="M">M 中等</option>
+        <option value="H">H 困難</option>
+        <option value="none">未標記</option>
+      </select>
+        </div>
+        <div class="toolbar hidden" id="thaiAlphabetBar">
     <button id="btnToggleThaiAlphabet">📖 泰文子音／母音對照表</button>
     <button id="btnStartThaiAlphaCards">🗂 泰文子音 Flash Card</button>
   </div>
-  <div class="list hidden" id="thaiAlphabetPanel" style="padding:14px;"></div>
-  <div class="toolbar hidden" id="viAlphabetBar">
-    <button id="btnToggleViAlphabet">📖 越南文母音／子音對照表</button>
-    <span class="vi-final-legend">尾音（南部）：<span class="vi-final-c">t</span> 唸 c　<span class="vi-final-p">c／t</span> 嘴唇閉起來</span>
-  </div>
-  <div class="list hidden" id="viAlphabetPanel" style="padding:14px;"></div>
-  <div class="toolbar hidden" id="arabicAlphabetBar">
+        <div class="list hidden" id="thaiAlphabetPanel" style="padding:14px;"></div>
+        <div class="toolbar hidden" id="viAlphabetBar">
+        <button id="btnToggleViAlphabet">📖 越南文母音／子音對照表</button>
+      </div>
+        <div class="list hidden" id="viAlphabetPanel" style="padding:14px;"></div>
+        <div class="toolbar hidden" id="arabicAlphabetBar">
     <button id="btnToggleArabicAlphabet">📖 埃及阿拉伯字母表（含 Franco 拼法）</button>
     <button id="btnStartArabicAlphaCards">🗂 阿拉伯字母 Flash Card</button>
   </div>
-  <div class="list hidden" id="arabicAlphabetPanel" style="padding:14px;"></div>
-  <div class="toolbar">
-    <button id="btnJumpToActions">⬇ 跳到最下面（開始 Flash Card／測驗／跑步模式）</button>
-    <input type="number" id="jumpToIdInput" placeholder="編號" min="1" step="1" style="max-width:90px; flex:0 0 auto;">
-    <button id="btnJumpToId">🔎 跳到這個編號的字</button>
-    <button id="btnRegenerateAudioById">🔄 清除這個編號的發音快取並重新生成</button>
-  </div>
-  <div class="sub">從單字清單勾選要複習的內容，開始 Flashcard 或測驗</div>
-
-  <!-- ===== 選字畫面 ===== -->
-  <div id="screen-select">
-    <!-- 常用：貼文字轉換 → 補生成缺的翻譯 → 搜尋，放最上面 -->
-    <div class="toolbar hidden" id="convertBar">
+        <div class="list hidden" id="arabicAlphabetPanel" style="padding:14px;"></div>
+        </div>
+      </details>
+      <details class="fold" id="foldImport">
+        <summary>📥 匯入</summary>
+        <div class="fold-body">
+        <div class="toolbar hidden" id="convertBar">
       <span class="filewrap"><button id="btnImportConvertTh">📥 匯入並自動生成資料（新增不覆蓋）</button><input type="file" id="fileInputConvertTh" accept=".txt,.md"></span>
       <label style="display:flex; align-items:center; gap:6px; flex:0 0 auto;">
         <input type="checkbox" id="forceReconvert">
@@ -288,35 +358,87 @@
       <input type="text" id="convertGroupName" placeholder="📁 分組名稱（預設今天日期，可改可清空）" title="預設自動填今天日期，例如 20261118" style="flex:0 0 200px;">
       <input type="text" id="convertCategoryName" placeholder="🏷️ 類別名稱（可留空，例：common expression）" style="flex:0 0 220px;">
     </div>
-    <div class="toolbar hidden" id="convertPasteBar" style="align-items:flex-start;">
+        <div class="toolbar hidden" id="convertPasteBar" style="align-items:flex-start;">
       <textarea id="convertPasteInput" placeholder="也可以直接貼上文字（不限幾行），不用先存成檔案再匯入。要貼中文的話，勾上面那個「貼上的內容含中文」" rows="4" style="flex:1 1 260px;"></textarea>
       <button id="btnImportConvertPaste">📥 轉換貼上的文字</button>
       <label class="filebtn" for="classInboxInput" style="flex:0 0 auto;">📚 匯入講義收件匣</label>
       <input type="file" id="classInboxInput" accept=".json,application/json">
     </div>
-    <div class="note hidden" id="convertResultStatus" style="white-space:pre-wrap; user-select:text;"></div>
-    <div class="toolbar">
-      <button id="btnJumpToActions2">⬇ 跳到最下面（開始 Flash Card／測驗／跑步模式）</button>
+        <div class="note hidden" id="convertResultStatus" style="white-space:pre-wrap; user-select:text;"></div>
+        <div class="toolbar">
+        <button id="btnGenerate">✨ AI 自動生成缺少的翻譯</button>
+        <button id="btnGenerateAll">🚀 全部生成例句＋發音（出發前先跑一輪，離線也能用）</button>
+        </div>
+        <div class="note">會依序處理目前勾選的每個字：補上例句、把發音（含中文意思的發音）都先生成好存起來。已經生成過的字會自動跳過，不會重複花錢。字多的話會跑很久，建議連 WiFi、出發前先跑完。</div>
+        </div>
+      </details>
+      <details class="fold" id="foldCopy">
+        <summary>📋 複製</summary>
+        <div class="fold-body">
+        <div class="toolbar quiz-copy-bar">
+        <button class="primary quiz-copy" id="btnCopyZhForQuiz">📝 複製中文意思來測驗</button>
+        </div>
+        <div class="toolbar" id="pendingSyncBar">
+      <button id="btnCopyPending">📋 複製目前顯示的單字</button>
+      <button id="btnCopyVisibleForAIReview">📖 複製目前顯示的單字（給 AI 帶我複習）</button>
+      <button id="btnCopyVisibleForAI">🤖 複製目前顯示的單字（給 AI 出題）</button>
+      <button id="btnCopyMnemonicWant">🙋 複製想要諧音的字</button>
+      <button id="btnCopyTeacherAudioWant">🧑‍🏫 複製想要老師音檔的字</button>
     </div>
+        </div>
+      </details>
+      <details class="fold" id="foldSettings">
+        <summary>⚙️ 設定</summary>
+        <div class="fold-body">
+        <div class="toolbar">
+        <button id="btnExportBackup">💾 匯出全部語言資料備份</button>
+        <button id="btnShareBackup">📤 分享備份（AirDrop 到 Mac）</button>
+        <span class="filewrap"><span class="filebtn" id="btnImportBackupTrigger">📥 選擇備份檔還原</span><input type="file" id="fileInputBackup" accept=".json,application/json"></span>
+        </div>
+        <div class="note hidden" id="restorePanel" style="white-space:pre-wrap; user-select:text; border:1px solid var(--accent); border-radius:10px; padding:10px 12px;"></div>
+        <div class="note">備份涵蓋所有語言的單字表、翻譯、例句、聲調標記、⚠️ 待複習標記、已學會進度等，存成一個 JSON 檔下載。也包含你自己的錄音。不含 API Key（安全考量，換裝置要自己重新輸入）。還原會直接覆蓋目前資料（錄音是同一個字的才會被蓋掉，其他錄音保留），請小心操作。手機換到 Mac：手機按「📤 分享備份」選 AirDrop 傳到 Mac（檔案會在「下載項目」），再到 Mac Safari 按「📥 選擇備份檔還原」選那個檔。</div>
+        <div class="toolbar">
+        <label for="voiceSource" style="align-self:center;">發音來源（單字表、Flash Card、測驗、跑步模式全部通用）</label>
+      <select id="voiceSource">
+        <option value="system">電腦內建語音（免費）</option>
+        <option value="gpt" selected>GPT 語音（OpenAI TTS，需要 API Key，發音較準）</option>
+      </select>
+        </div>
+        <div class="toolbar">
+        <input type="password" id="apiKeyInput" placeholder="Anthropic API Key (sk-ant-...)">
+        <button id="btnSaveKey">儲存 Key</button>
+        </div>
+        <div class="note">Key 只會存在這台電腦的瀏覽器裡（localStorage），不會上傳到別的地方。用來讓 AI 幫新單字自動生成翻譯和測驗句。</div>
+        <div class="toolbar">
+        <input type="password" id="openaiKeyInput" placeholder="OpenAI API Key (sk-...)">
+        <button id="btnSaveOpenaiKey">儲存 Key</button>
+        </div>
+        <div class="note">用於「跑步聽力模式」把單字轉成真正的音檔（存在這台電腦，同一個字只會生成一次，之後重播不再花錢）。</div>
+        <div class="toolbar">
+        <button id="btnDedupByMeaning">🧹 合併真正重複的字（拼法不同但背後同一個字）</button>
+        <button id="btnRenumber">🔢 重新編號（讓編號連續）</button>
+        </div>
+        <div class="toolbar">
+        <input type="number" id="jumpToIdInput" placeholder="編號" min="1" step="1" style="max-width:90px; flex:0 0 auto;">
+        <button id="btnJumpToId">🔎 跳到這個編號的字</button>
+        <button id="btnRegenerateAudioById">🔄 清除這個編號的發音快取並重新生成</button>
+        </div>
+        <div class="toolbar">
+        <button id="btnGenerateAllNativeTones" class="hidden">ก 全部生成泰文字母聲調標記</button>
+        <button id="btnJaKanjiBackfill" class="hidden">🈶 幫舊字補上漢字寫法（日文）</button>
+        <button id="btnIdPronBackfill" class="hidden" title="唸 ə 的 e 會標成紅色，要靠每個字的 KBBI 標音判斷；舊字沒有標音的話用這個補">🔴 幫舊字補 e 的發音（印尼文）</button>
+        <button id="btnIdPronRecheck" class="hidden" title="AI 標音時漏標 é 的話，那個 e 會被誤標成紅色（例如 sehat）。這個會請 AI 用比較嚴格的方式重查所有目前有紅色 e 的字">🔁 重新檢查紅色 e（印尼文）</button>
+        <div id="chunkReview" class="hidden"></div>
+        </div>
+        </div>
+      </details>
+    </div>
+    <div class="list hidden" id="dedupReviewPanel" style="padding:14px;"></div>
+
     <div class="toolbar">
-      <button id="btnGenerate">✨ AI 自動生成缺少的翻譯</button>
       <input type="text" id="wordSearch" placeholder="搜尋目前語言、中文或英文..." style="flex:1 1 140px;">
-      <input type="text" id="wordSearch2" placeholder="＋第二個搜尋（兩批一起顯示）" style="flex:1 1 140px;">
-    </div>
-    <div class="toolbar quiz-copy-bar">
-      <button class="primary quiz-copy" id="btnCopyZhForQuiz">📝 複製中文意思來測驗</button>
-    </div>
-    <div class="toolbar hidden" id="compactReadBar">
-      <button id="btnCompactRead">📃 精簡閱讀模式</button>
-    </div>
-    <div class="toolbar hidden" id="fptViBar" style="flex-wrap:wrap;">
-      <label style="display:flex; align-items:center; gap:6px; flex:0 0 auto;">
-        <input type="checkbox" id="fptViEnabled">
-        越南文改用 <b>南部腔 TTS（ElevenLabs）</b>
-      </label>
-      <input type="text" id="fptVoice" placeholder="ElevenLabs voice ID" style="flex:1 1 200px;">
-      <input type="text" id="fptProxyUrl" placeholder="Cloudflare Worker 網址 https://...workers.dev" style="flex:1 1 240px;">
-      <span class="note" style="flex:1 1 100%; margin:2px 0 0;">照 <code>elevenlabs-tts-proxy.worker.js</code> 部署一個 Cloudflare Worker（ElevenLabs key 放 Worker secret <code>XI_API_KEY</code>），把網址貼在上面、voice ID 那格填你在 ElevenLabs 挑／克隆的越南語 voice。音檔會永久快取。</span>
+        <select id="groupFilter" title="只顯示某個自訂分組（通常是日期／課次）"><option value="">📁 全部分組</option></select>
+        <select id="groupFilter2" class="hidden" title="同時再顯示另一個分組（兩組的字一起列出來）"><option value="">➕ 再加一組</option></select>
     </div>
     <div class="toolbar autoplay-panel">
       <button id="btnListAutoplay">▶️ 依序播放發音</button>
@@ -349,83 +471,35 @@
         🔁 循環播放
       </label>
     </div>
-
-    <div class="toolbar">
-      <label class="filebtn" id="btnImport" for="fileInput">匯入 / 更新單字檔 (.txt/.md)</label>
-      <input type="file" id="fileInput" accept=".txt,.md">
-      <button id="btnAll">全選</button>
-      <button id="btnNone">全不選</button>
-      <button id="btnDedupByMeaning">🧹 合併真正重複的字（拼法不同但背後同一個字）</button>
-      <button id="btnRenumber">🔢 重新編號（讓編號連續）</button>
+    <div class="toolbar hidden" id="compactReadBar">
+      <button id="btnCompactRead">📃 精簡閱讀模式</button>
     </div>
-    <div class="list hidden" id="dedupReviewPanel" style="padding:14px;"></div>
-    <div class="toolbar">
-      <button id="btnExportBackup">💾 匯出全部語言資料備份</button>
-      <button id="btnShareBackup">📤 分享備份（AirDrop 到 Mac）</button>
-      <span class="filewrap"><span class="filebtn" id="btnImportBackupTrigger">📥 選擇備份檔還原</span><input type="file" id="fileInputBackup" accept=".json,application/json"></span>
-    </div>
-    <div class="note hidden" id="restorePanel" style="white-space:pre-wrap; user-select:text; border:1px solid var(--accent); border-radius:10px; padding:10px 12px;"></div>
-    <div class="note">備份涵蓋所有語言的單字表、翻譯、例句、聲調標記、⚠️ 待複習標記、已學會進度等，存成一個 JSON 檔下載。也包含你自己的錄音。不含 API Key（安全考量，換裝置要自己重新輸入）。還原會直接覆蓋目前資料（錄音是同一個字的才會被蓋掉，其他錄音保留），請小心操作。手機換到 Mac：手機按「📤 分享備份」選 AirDrop 傳到 Mac（檔案會在「下載項目」），再到 Mac Safari 按「📥 選擇備份檔還原」選那個檔。</div>
-    <div class="toolbar" id="pendingSyncBar">
-      <button id="btnCopyPending">📋 複製目前顯示的單字</button>
-      <button id="btnCopyVisibleForAIReview">📖 複製目前顯示的單字（給 AI 帶我複習）</button>
-      <button id="btnCopyVisibleForAI">🤖 複製目前顯示的單字（給 AI 出題）</button>
-      <button id="btnCopyMnemonicWant">🙋 複製想要諧音的字</button>
-      <button id="btnCopyTeacherAudioWant">🧑‍🏫 複製想要老師音檔的字</button>
-    </div>
-    <div class="toolbar">
-      <input type="number" id="randomCount" min="1" step="1" value="30" style="max-width:90px; flex:0 0 auto;">
-      <button id="btnRandomSelect">🎲 隨機選這麼多個來練習</button>
-    </div>
-    <div class="toolbar">
-      <input type="password" id="apiKeyInput" placeholder="Anthropic API Key (sk-ant-...)">
-      <button id="btnSaveKey">儲存 Key</button>
-    </div>
-    <div class="note">Key 只會存在這台電腦的瀏覽器裡（localStorage），不會上傳到別的地方。用來讓 AI 幫新單字自動生成翻譯和測驗句。</div>
-    <div class="toolbar">
-      <input type="password" id="openaiKeyInput" placeholder="OpenAI API Key (sk-...)">
-      <button id="btnSaveOpenaiKey">儲存 Key</button>
-    </div>
-    <div class="note">用於「跑步聽力模式」把單字轉成真正的音檔（存在這台電腦，同一個字只會生成一次，之後重播不再花錢）。</div>
-    <div class="toolbar">
-      <button id="btnGenerateAll">🚀 全部生成例句＋發音（出發前先跑一輪，離線也能用）</button>
-      <button id="btnGenerateAllNativeTones" class="hidden">ก 全部生成泰文字母聲調標記</button>
-      <button id="btnJaKanjiBackfill" class="hidden">🈶 幫舊字補上漢字寫法（日文）</button>
-      <button id="btnIdPronBackfill" class="hidden" title="唸 ə 的 e 會標成紅色，要靠每個字的 KBBI 標音判斷；舊字沒有標音的話用這個補">🔴 幫舊字補 e 的發音（印尼文）</button>
-      <button id="btnIdPronRecheck" class="hidden" title="AI 標音時漏標 é 的話，那個 e 會被誤標成紅色（例如 sehat）。這個會請 AI 用比較嚴格的方式重查所有目前有紅色 e 的字">🔁 重新檢查紅色 e（印尼文）</button>
-      <div id="chunkReview" class="hidden"></div>
-    </div>
-    <div class="note">幫已經有完整資料、但還沒有口語/難易度標籤（是這個功能上線後才有的欄位）的舊單字補上標籤，不會動到原本已經正確的意思/例句/測驗題。</div>
-    <div class="note">會依序處理目前勾選的每個字：補上例句、把發音（含中文意思的發音）都先生成好存起來。已經生成過的字會自動跳過，不會重複花錢。字多的話會跑很久，建議連 WiFi、出發前先跑完。</div>
-    <div class="toolbar">
-      <button id="btnToggleSelectedOnly">只顯示已選取</button>
-      <button id="btnTogglePronFlagOnly">⚠️ 只顯示 ⚠️ 標記</button>
-      <button id="btnClearPronFlags" class="hidden">🧹 清除全部 ⚠️ 標記</button>
-      <button id="btnToggleNumbersOnly">🔢 只顯示數字</button>
-      <button id="btnSortNumbersAsc" class="hidden">🔢 數字由小到大排</button>
-      <button id="btnToggleGreetingsOnly" class="hidden">👋 只顯示問候／客套話</button>
-      <button id="btnToggleSentencesOnly">💬 只顯示句子</button>
-      <button id="btnToggleNonSentencesOnly">🔤 只顯示非句子</button>
-      <button id="btnToggleWeekdaysOnly">📅 只顯示星期</button>
-      <button id="btnToggleTimeAdvOnly">⏰ 只顯示時間副詞</button>
-      <button id="btnToggleConjOnly">🧷 只顯示連接詞</button>
-      <button id="btnToggleDegFreqOnly">📊 只顯示程度／頻率副詞</button>
-      <button id="btnToggleVerbOnly">🏃 只顯示動詞</button>
-      <button id="btnToggleReduplOnly" class="hidden">🔁 只顯示疊字</button>
-      <select id="groupFilter" title="只顯示某個自訂分組（通常是日期／課次）"><option value="">📁 全部分組</option></select>
-      <select id="groupFilter2" class="hidden" title="同時再顯示另一個分組（兩組的字一起列出來）"><option value="">➕ 再加一組</option></select>
-      <button id="btnRenameGroup" class="hidden" title="把目前篩選的這個分組改名（每個字的其他分組不動）">✏️ 改分組名稱</button>
-      <button id="btnAssignGroup">📁 把勾選的字加入分組…</button>
-      <select id="categoryFilter" title="只顯示某個自訂類別（例如 common expression／conversation）"><option value="">🏷️ 全部類別</option></select>
-      <button id="btnAssignCategory">🏷️ 把勾選的字加入類別…</button>
-      <select id="vowelFilter" class="hidden" title="只顯示含有某個複合母音的卡（例如 ươ：thường、được、người），可以再點某一個字"><option value="">🔤 全部母音</option></select>
-      <select id="grammarFilter" class="hidden" title="只顯示用到某個文法的句子（時態、問句、比較…）"><option value="">📐 全部文法</option></select>
-      <button id="btnToggleHiddenOnly">🙈 顯示隱藏的</button>
-      <button id="btnToggleNewlyImportedOnly">🆕 只顯示剛匯入的單字</button>
-      <button id="btnSortAZ">🔤 A→Z 排序</button>
-      <button id="btnSortCefr">📊 難易度排序</button>
-      <button id="btnSortNewest">🆕 新單字在後</button>
-      <select id="difficultyFilter" class="hidden">
+    <details class="fold" id="foldFilter">
+      <summary id="foldFilterLabel">🔎 篩選／排序</summary>
+      <div class="fold-body">
+        <div class="toolbar">
+        <button id="btnToggleSelectedOnly">只顯示已選取</button>
+        <button id="btnTogglePronFlagOnly">⚠️ 只顯示 ⚠️ 標記</button>
+        <button id="btnClearPronFlags" class="hidden">🧹 清除全部 ⚠️ 標記</button>
+        <button id="btnToggleNewlyImportedOnly">🆕 只顯示剛匯入的單字</button>
+        <button id="btnToggleHiddenOnly">🙈 顯示隱藏的</button>
+        <button id="btnToggleSentencesOnly">💬 只顯示句子</button>
+        <button id="btnToggleNonSentencesOnly">🔤 只顯示非句子</button>
+        <button id="btnToggleVerbOnly">🏃 只顯示動詞</button>
+        <button id="btnToggleNumbersOnly">🔢 只顯示數字</button>
+        <button id="btnSortNumbersAsc" class="hidden">🔢 數字由小到大排</button>
+        <button id="btnToggleGreetingsOnly" class="hidden">👋 只顯示問候／客套話</button>
+        <button id="btnToggleWeekdaysOnly">📅 只顯示星期</button>
+        <button id="btnToggleTimeAdvOnly">⏰ 只顯示時間副詞</button>
+        <button id="btnToggleConjOnly">🧷 只顯示連接詞</button>
+        <button id="btnToggleDegFreqOnly">📊 只顯示程度／頻率副詞</button>
+        <button id="btnToggleReduplOnly" class="hidden">🔁 只顯示疊字</button>
+        </div>
+        <div class="toolbar">
+        <select id="categoryFilter" title="只顯示某個自訂類別（例如 common expression／conversation）"><option value="">🏷️ 全部類別</option></select>
+        <select id="vowelFilter" class="hidden" title="只顯示含有某個複合母音的卡（例如 ươ：thường、được、người），可以再點某一個字"><option value="">🔤 全部母音</option></select>
+        <select id="grammarFilter" class="hidden" title="只顯示用到某個文法的句子（時態、問句、比較…）"><option value="">📐 全部文法</option></select>
+        <select id="difficultyFilter" class="hidden">
         <option value="">全部難度</option>
         <option value="S">S 超簡單</option>
         <option value="E">E 簡單</option>
@@ -433,44 +507,24 @@
         <option value="H">H 困難</option>
         <option value="none">未標記</option>
       </select>
-    </div>
+        </div>
+        <div class="toolbar">
+        <button id="btnSortAZ">🔤 A→Z 排序</button>
+        <button id="btnSortCefr">📊 難易度排序</button>
+        <button id="btnSortNewest">🆕 新單字在後</button>
+        </div>
+        <div class="toolbar">
+        <button id="btnAll">全選</button>
+        <button id="btnNone">全不選</button>
+        <button id="btnAssignGroup">📁 把勾選的字加入分組…</button>
+        <button id="btnRenameGroup" class="hidden" title="把目前篩選的這個分組改名（每個字的其他分組不動）">✏️ 改分組名稱</button>
+        <button id="btnAssignCategory">🏷️ 把勾選的字加入類別…</button>
+        </div>
+      </div>
+    </details>
+    <div class="note hidden" id="viFinalLegend" style="margin:0 0 10px;"><span class="vi-final-legend">尾音（南部）：<span class="vi-final-c">t</span> 唸 c　<span class="vi-final-p">c／t</span> 嘴唇閉起來</span></div>
     <div class="count" id="selCount"></div>
     <div class="list" id="wordList"></div>
-    <div class="toolbar">
-      <label for="thinkPause" style="align-self:center;">思考停頓秒數</label>
-      <input type="number" id="thinkPause" min="1" max="15" value="3" style="max-width:70px; flex:0 0 auto;">
-    </div>
-    <div class="toolbar">
-      <label for="voiceSource" style="align-self:center;">發音來源（單字表、Flash Card、測驗、跑步模式全部通用）</label>
-      <select id="voiceSource">
-        <option value="system">電腦內建語音（免費）</option>
-        <option value="gpt" selected>GPT 語音（OpenAI TTS，需要 API Key，發音較準）</option>
-      </select>
-    </div>
-    <div class="toolbar">
-      <label for="listenRangeFrom" style="align-self:center;">跑步模式複習範圍（照編號，兩個都填才生效；都留空就用已勾選的字）：</label>
-      <input type="number" id="listenRangeFrom" placeholder="從" min="1" step="1" style="max-width:90px; flex:0 0 auto;">
-      <span style="align-self:center;">～</span>
-      <input type="number" id="listenRangeTo" placeholder="到" min="1" step="1" style="max-width:90px; flex:0 0 auto;">
-      <select id="listenDifficultyFilter" class="hidden">
-        <option value="">全部難度</option>
-        <option value="S">S 超簡單</option>
-        <option value="E">E 簡單</option>
-        <option value="M">M 中等</option>
-        <option value="H">H 困難</option>
-        <option value="none">未標記</option>
-      </select>
-    </div>
-    <div class="actions" id="mainActions">
-      <button class="primary" id="btnStartCards">開始 Flash Card 複習</button>
-      <button id="btnCardDirection"></button>
-      <button class="secondary" id="btnStartQuiz">開始測驗（英文選印尼文）</button>
-      <button class="secondary" id="btnStartWrite">✍️ 中翻印尼文（AI 出句、AI 批改）</button>
-      <button class="secondary" id="btnStartListen">🏃 跑步聽力模式</button>
-      <button class="secondary hidden" id="btnResumeListen">▶️ 繼續上次跑步進度</button>
-      <button class="secondary" id="btnStartTriage">🗂️ 快速分類（看中文說出來：已會／模糊／不會）</button>
-      <button class="secondary hidden" id="btnStartSpellCards">🔤 埃及拼字 Flash Card（給單字，回想怎麼拼）</button>
-    </div>
   </div>
 
   <!-- ===== Flash Card 畫面 ===== -->
@@ -556,16 +610,6 @@
       <div class="actions" style="margin-top:10px;">
         <button class="secondary" id="btnTriageSelectWeak">☑️ 把「模糊＋不會」設成勾選（拿去一般 Flash Card 複習）</button>
         <button class="secondary" id="btnTriageCopyWeak">📋 複製「模糊＋不會」清單</button>
-      </div>
-      <div id="triagePlanBox" style="margin-top:16px; padding:12px; border:1px solid var(--border); border-radius:10px; line-height:1.7;">
-        <div style="font-weight:700;">📅 每日計劃（A1模糊 → A1不會 → A2模糊 → A2不會）</div>
-        <div id="triagePlanInfo" class="usage-note" style="white-space:pre-line;"></div>
-        <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin-top:8px;">
-          <button class="secondary" id="btnSrsDue">▶️ ① 今天該複習的</button>
-          <button class="primary" id="btnSrsNew">▶️ ② 今天新的</button>
-        </div>
-        <div class="usage-note" style="margin-top:6px;">看中文說出來 → 翻面 → 按 ✅／🟡／❌。🟡❌ 的卡這一輪會再出現，直到答對。✅ 的卡下次隔 1→3→7→14→30 天，30 天後還會就畢業。</div>
-        <div style="margin-top:8px;"><button id="btnTriagePlanCreate"></button></div>
       </div>
     </div>
     <div id="triagePlay" class="hidden">
@@ -1239,9 +1283,6 @@ function updateLangButtons(){
   // 不是只有其他語言才需要，所以每種語言都顯示。
   document.getElementById("convertBar").classList.remove("hidden");
   document.getElementById("convertPasteBar").classList.remove("hidden");
-  // 全部語言統一只用「匯入並自動生成資料」——其他語言本來就沒有「跟著來源
-  // 刪除」這個能力也一樣用得好好的，代表這不是必要功能，印尼文沒必要特例。
-  document.getElementById("btnImport").classList.add("hidden");
   document.getElementById("btnImportConvertTh").textContent = `📥 匯入並自動生成${L().label}資料（新增不覆蓋）`;
   document.getElementById("thaiAlphabetBar").classList.toggle("hidden", currentLang !== "th");
   if(currentLang !== "th") document.getElementById("thaiAlphabetPanel").classList.add("hidden");
@@ -1261,7 +1302,7 @@ function updateLangButtons(){
   // 這段在頁面剛載入時就會跑，那時精簡模式的變數還沒宣告好（let 有 TDZ），
   // 讀不到就先跳過，等下面宣告完會自己更新一次按鈕文字。
   try{ updateCompactReadLabel(); }catch(e){}
-  document.getElementById("fptViBar").classList.toggle("hidden", currentLang !== "vi");
+  document.getElementById("viFinalLegend").classList.toggle("hidden", currentLang !== "vi");
   document.getElementById("btnStartSpellCards").classList.toggle("hidden", currentLang !== "arz");
 }
 function writeBtnLabel(){ return `✍️ 中翻${L().label}（AI 出句、AI 批改）`; }
@@ -1300,8 +1341,6 @@ function getSpeechText(w){
   if(currentLang === "ja") return stripJaFurigana((data && data.nativeScript) || "") || (data && data.nativeScript) || w.text;
   if(currentLang === "vi"){
     const ns = ((data && data.nativeScript) || w.text).trim();
-    // ElevenLabs 是專門的多語言引擎，不會把 to／ba 當英文唸，不需要「đó」載體。
-    if(fptViActive("vi")) return ns;
     // 一兩個字母、又完全沒有越南文變音符號（例：to、ba、me、la、ma…）很容易被
     // TTS 當成英文唸。後面掛一個帶變音符號的越南文口語尾巴「đó」，逼 TTS 進
     // 越南語模式——會多聽到一個「đó」，但目標字的發音會對。三個字母以上的字
@@ -1369,23 +1408,6 @@ async function speak(text, btn, langOverride, recordingOverrideKey, instructions
   // 語言的設定去唸別種語言的文字。
   const info = langOverride ? LANG_INFO[langOverride] : L();
   const voiceSource = document.getElementById("voiceSource").value;
-  // 越南文開了「南部腔 TTS」：不管「發音來源」選什麼，都走 proxy 產的音檔
-  // （字母表的 forceSystemVoice 例外，那個還是走電腦內建語音）。
-  if(!forceSystemVoice && fptViActive(langOverride || currentLang)){
-    const audioEl = document.getElementById("listenAudio");
-    audioEl.src = SILENT_AUDIO_DATA_URI;
-    audioEl.play().then(() => { audioEl.pause(); audioEl.currentTime = 0; }).catch(() => {});
-    if(btn){ btn.disabled = true; btn.classList.add('speaking'); }
-    try{
-      const blob = await withTimeout(getWordAudioBlobFor(langOverride || currentLang, text), 30000, "語音逾時（30 秒）");
-      if(myGeneration === speakGeneration) await playAudioBlob(blob);
-    }catch(e){
-      if(myGeneration === speakGeneration) alert("越南文語音失敗：" + e.message);
-    }finally{
-      if(btn){ btn.disabled = false; btn.classList.remove('speaking'); }
-    }
-    return myGeneration === speakGeneration;
-  }
   // 字母表那種「單獨一個字母/音」的播放寫死用電腦內建語音——實測比 GPT 準，GPT
   // 對孤立字母常常亂唸。forceSystemVoice=true 時不管「發音來源」選什麼都走內建語音。
   if(voiceSource === "gpt" && !forceSystemVoice){
@@ -1561,65 +1583,6 @@ async function deleteCachedAudio(key){
 }
 function ttsCacheKey(text, instructions){ return `${TTS_MODEL}::${instructions || ""}::${text}`; }
 
-// ---- 越南文南部腔 TTS（ElevenLabs，透過使用者自架的 Cloudflare Worker proxy）----
-// proxy URL、voice ID、開關都存在 localStorage（全語言共用一份設定，但只對越南文生效）。
-const FPT_PROXY_URL_LS = "flashcard_vitts_proxy_url_v1";
-const FPT_VOICE_LS = "flashcard_vitts_voice_v1";
-const FPT_VI_ENABLED_LS = "flashcard_vitts_enabled_v1";
-// 網址前面不小心多打了字（例如「二https://...」）會被當成相對路徑、打到 github.io 變 404：
-// 從第一個 http(s):// 開始取，前面多的字都丟掉。
-function cleanProxyUrl(v){ v = String(v || "").trim(); const i = v.search(/https?:\/\//i); return i > 0 ? v.slice(i) : v; }
-function fptProxyUrl(){ try{ return cleanProxyUrl(kvStore.getItem(FPT_PROXY_URL_LS)); }catch(e){ return ""; } }
-function fptVoice(){ try{ return (kvStore.getItem(FPT_VOICE_LS) || "").trim(); }catch(e){ return ""; } }
-function fptViActive(lang){
-  if((lang || currentLang) !== "vi") return false;
-  try{ if(kvStore.getItem(FPT_VI_ENABLED_LS) !== "1") return false; }catch(e){ return false; }
-  return !!fptProxyUrl() && !!fptVoice();
-}
-const _fptInflight = new Map();
-// 一次只發一個請求、每個之間至少隔 300ms，避免瞬間打一堆（依序播放快轉時）。
-// 已在快取裡的字不受影響（不排隊）。
-let _fptChain = Promise.resolve();
-let _fptLastAt = 0;
-function _fptQueued(fn){
-  const run = _fptChain.then(async () => {
-    const wait = 300 - (Date.now() - _fptLastAt);
-    if(wait > 0) await new Promise(r => setTimeout(r, wait));
-    try{ return await fn(); }
-    finally{ _fptLastAt = Date.now(); }
-  });
-  _fptChain = run.catch(() => {});
-  return run;
-}
-async function getFptViAudioBlob(text){
-  const voice = fptVoice();
-  const cacheKey = `fpt-vi2::${voice}::${text}`; // v2：Worker 換了 voice_settings（stability 拉高），舊快取跳過重生
-  let cached = null;
-  try{ cached = await getCachedAudio(cacheKey); }catch(e){}
-  if(cached) return cached;
-  if(_fptInflight.has(cacheKey)) return _fptInflight.get(cacheKey);
-  const p = _fptQueued(async () => {
-    // 排到隊了再檢查一次快取——排隊等待期間可能已經被別的呼叫產好了
-    try{ const c2 = await getCachedAudio(cacheKey); if(c2) return c2; }catch(e){}
-    const base = fptProxyUrl();
-    if(!base) throw new Error("還沒設定 proxy 網址");
-    if(!voice) throw new Error("還沒填 ElevenLabs voice ID");
-    const url = base.replace(/\/+$/, "") + "/?text=" + encodeURIComponent(text) + "&voice=" + encodeURIComponent(voice);
-    const res = await fetch(url);
-    const ct = (res.headers.get("content-type") || "").toLowerCase();
-    if(!res.ok || ct.includes("application/json")){
-      let msg = `HTTP ${res.status}` + (res.status === 404 ? `：Worker 網址找不到（${base}）` : "");
-      try{ const j = await res.json(); if(j && j.error) msg = j.error; }catch(e){}
-      throw new Error(msg);
-    }
-    const blob = await res.blob();
-    try{ await setCachedAudio(cacheKey, blob); }catch(e){}
-    return blob;
-  });
-  _fptInflight.set(cacheKey, p);
-  try{ return await p; }
-  finally{ _fptInflight.delete(cacheKey); }
-}
 // GPT 語音常常把越南文的 "qu" 照英文直覺唸成 /kw/（例如把 "quan" 唸成英文
 // 名字 Quan），就算 instructions 裡已經寫明越南文 qu = /w/ 也一樣——純文字
 // 指示對「整個拼法剛好撞到英文既有詞」這種情況不太可靠。所以送去 TTS 的字串
@@ -1660,31 +1623,11 @@ function respellForTTS(lang, text){
   if(lang === "id") return idRespellForTTS(text);
   return text;
 }
-// 給越南文的字/句子取「該用哪個引擎產出的音檔」——南部腔開著就走 proxy，否則走 OpenAI。
-// 南部腔 proxy 失敗（例如 Worker 網址 404、額度用完）時，不要跳 alert 卡住依序播放：
-// 改用原本的 GPT 語音唸，畫面下方跳一次小提示（每次打開頁面只提示一次）。
-let _fptFailNoticeShown = false;
-function showFptFallbackNotice(err){
-  console.warn("南部腔語音失敗，改用原本語音", err);
-  if(_fptFailNoticeShown) return;
-  _fptFailNoticeShown = true;
-  const d = document.createElement("div");
-  d.textContent = "南部腔語音失敗（" + (err && err.message ? err.message : err) + "），先改用原本語音唸。";
-  d.style.cssText = "position:fixed;left:50%;bottom:110px;transform:translateX(-50%);z-index:99999;max-width:90vw;padding:10px 14px;border-radius:10px;background:#7a3b00;color:#fff;font-size:14px;box-shadow:0 2px 10px rgba(0,0,0,.4)";
-  document.body.appendChild(d);
-  setTimeout(() => d.remove(), 7000);
-}
 async function getWordAudioBlobFor(lang, text){
-  if(fptViActive(lang)){
-    try{ return await getFptViAudioBlob(text); }
-    catch(e){ showFptFallbackNotice(e); }
-  }
   return getTTSAudioBlob(respellForTTS(lang, text), (LANG_INFO[lang] || {}).ttsInstructions);
 }
 function prefetchWordAudio(lang, text){
   if(!text) return;
-  // 南部腔用 proxy，就不預抓了（省額度），等真的要播時再抓。
-  if(fptViActive(lang)) return;
   prefetchTTSAudio(respellForTTS(lang, text), (LANG_INFO[lang] || {}).ttsInstructions);
 }
 
@@ -5374,12 +5317,10 @@ function jumpToWordObj(target){
     // 不然回去之後篩選會被清空、變成顯示全部單字，不是原本選的那個難度。
     jumpBackFilters = {
       search: document.getElementById("wordSearch").value,
-      search2: document.getElementById("wordSearch2").value,
       difficulty: document.getElementById("difficultyFilter").value,
       showSelectedOnly, showPronFlagOnly, showNewlyImportedOnly
     };
     document.getElementById("wordSearch").value = "";
-    document.getElementById("wordSearch2").value = "";
     document.getElementById("difficultyFilter").value = "";
     if(showSelectedOnly){
       showSelectedOnly = false;
@@ -5411,7 +5352,6 @@ document.getElementById("btnJumpBack").addEventListener("click", (e) => {
   e.preventDefault();
   if(jumpBackFilters){
     document.getElementById("wordSearch").value = jumpBackFilters.search;
-    document.getElementById("wordSearch2").value = jumpBackFilters.search2 || "";
     document.getElementById("difficultyFilter").value = jumpBackFilters.difficulty;
     if(jumpBackFilters.showSelectedOnly){
       showSelectedOnly = true;
@@ -5433,16 +5373,6 @@ document.getElementById("btnJumpBack").addEventListener("click", (e) => {
   if(jumpBackY !== null) window.scrollTo({ top: jumpBackY, behavior: "smooth" });
   document.getElementById("btnJumpBack").classList.add("hidden");
   jumpBackY = null;
-});
-// 單字表一長，開始 Flash Card／測驗／跑步模式的按鈕就要捲很久才到得了，
-// 在最上面放一個直接跳過去的按鈕，不用每次都捲過整個單字表。
-["btnJumpToActions", "btnJumpToActions2"].forEach(id => {
-  const b = document.getElementById(id);
-  if(b) b.addEventListener("click", (e) => {
-    e.preventDefault();
-    const actions = document.getElementById("mainActions");
-    if(actions) actions.scrollIntoView({ behavior: "smooth", block: "start" });
-  });
 });
 function doJumpToIdInput(){
   const id = Number(document.getElementById("jumpToIdInput").value);
@@ -7236,8 +7166,6 @@ function getVisibleWords(){
     return allWords.filter(w => newlyImportedIds.has(w.id) && !hiddenIds.has(w.id));
   }
   const query = foldForSearch(document.getElementById("wordSearch").value.trim());
-  const q2El = document.getElementById("wordSearch2");
-  const query2 = q2El ? foldForSearch(q2El.value.trim()) : "";
   const diffFilter = document.getElementById("difficultyFilter").value;
   // ignoreGroup：選了分組又在搜尋時，另外用「不看分組」再找一次（見最下面）。
   const passes = (w, ignoreGroup) => {
@@ -7265,7 +7193,7 @@ function getVisibleWords(){
       const d = getDifficulty(w.text);
       if(diffFilter === "none" ? d !== null : d !== diffFilter) return false;
     }
-    if(!query && !query2) return true;
+    if(!query) return true;
     const data = lookup(w.text);
     // 也比對背後的原生文字（越南文/泰文等顯示的就是這個）、📝 筆記、AI 補的
     // 搜尋關鍵字（近義詞），這樣「待會見」用「再見」也搜得到。整串一起用
@@ -7273,14 +7201,14 @@ function getVisibleWords(){
     const haystack = foldForSearch(`${w.text} ${data && data.nativeScript ? data.nativeScript : ""} ${data ? data.zh : ""} ${data ? data.en : ""} ${data && data.searchKeywords ? data.searchKeywords : ""} ${getWordNote(w.text)}`);
     // 兩個搜尋框：任一個命中就顯示（OR），空的那個忽略——方便同時把兩批字
     // 擺在一起看/搬。
-    return (query && haystack.includes(query)) || (query2 && haystack.includes(query2));
+    return haystack.includes(query);
   };
   const list = allWords.filter(w => passes(w, false));
   sortVisibleList(list);
   // 選了分組又在搜尋：分組以外符合的字也要找得到，排在這個分組的前面
   // （畫面上會標出它們實際在哪個分組）。
   outsideGroupSearchIds = new Set();
-  if(groupFilter && (query || query2)){
+  if(groupFilter && query){
     const inList = new Set(list.map(w => w.id));
     const outside = allWords.filter(w => !inList.has(w.id) && passes(w, true));
     sortVisibleList(outside);
@@ -8716,7 +8644,7 @@ function renderCompactList(el, words){
 // showPronFlagOnly／showNewlyImportedOnly 這種本來就會忽略搜尋框的模式），
 // 就順便給一個「➕ 新增這個字」按鈕，不用切去別的畫面手動加。
 function renderEmptyState(el){
-  const q = (document.getElementById("wordSearch").value.trim() || document.getElementById("wordSearch2").value.trim());
+  const q = document.getElementById("wordSearch").value.trim();
   const searchActive = q && !showHiddenOnly && !showPronFlagOnly && !showNewlyImportedOnly;
   const box = document.createElement("div");
   box.className = "item empty-msg";
@@ -8758,7 +8686,7 @@ function renderEmptyState(el){
         // 搜尋框換成實際存進去的字，馬上看得到它
         const finalText = convertedMap[q.toLowerCase()];
         if(finalText){
-          ["wordSearch", "wordSearch2"].forEach(id => { const el = document.getElementById(id); if(el && el.value.trim()) el.value = finalText; });
+          document.getElementById("wordSearch").value = finalText;
         }
         renderList();
         return;
@@ -9087,7 +9015,6 @@ document.getElementById("btnRandomSelect").onclick = () => {
   renderList();
 };
 document.getElementById("wordSearch").addEventListener("input", renderList);
-document.getElementById("wordSearch2").addEventListener("input", renderList);
 function updateCompactReadLabel(){
   const btn = document.getElementById("btnCompactRead");
   if(!btn) return;
@@ -9101,24 +9028,6 @@ document.getElementById("btnCompactRead").addEventListener("click", () => {
   renderList();
 });
 updateCompactReadLabel();
-// 南部腔 TTS（ElevenLabs）設定：載入已存的值 + 綁定變更
-try{
-  document.getElementById("fptProxyUrl").value = cleanProxyUrl(kvStore.getItem(FPT_PROXY_URL_LS));
-  document.getElementById("fptVoice").value = kvStore.getItem(FPT_VOICE_LS) || "";
-  document.getElementById("fptViEnabled").checked = kvStore.getItem(FPT_VI_ENABLED_LS) === "1";
-}catch(e){}
-document.getElementById("fptProxyUrl").addEventListener("change", (e) => {
-  try{ kvStore.setItem(FPT_PROXY_URL_LS, cleanProxyUrl(e.target.value)); }catch(err){}
-});
-document.getElementById("fptVoice").addEventListener("change", (e) => {
-  try{ kvStore.setItem(FPT_VOICE_LS, e.target.value.trim()); }catch(err){}
-});
-document.getElementById("fptViEnabled").addEventListener("change", (e) => {
-  try{ kvStore.setItem(FPT_VI_ENABLED_LS, e.target.checked ? "1" : "0"); }catch(err){}
-  if(e.target.checked && (!fptProxyUrl() || !fptVoice())){
-    alert("要先填「Cloudflare Worker 網址」跟「ElevenLabs voice ID」，南部腔才會生效。");
-  }
-});
 document.getElementById("difficultyFilter").addEventListener("change", renderList);
 document.getElementById("btnToggleSelectedOnly").addEventListener("click", (e) => {
   showSelectedOnly = !showSelectedOnly;
@@ -9754,8 +9663,8 @@ async function runListAutoplay(){
     const reps = autoplayReps();
     // 背景先把「這個字的中文」跟「下一個字的發音 + 中文」都生成好丟進快取，
     // 免得唸完外語要唸中文時卡在等現生成（有時 2-3 秒，尤其新字、或 FPT）。
-    // 用 GPT 語音或 FPT 南部腔時才有意義（電腦內建語音是即時的）。
-    if(document.getElementById("voiceSource").value === "gpt" || fptViActive("vi")){
+    // 用 GPT 語音時才有意義（電腦內建語音是即時的）。
+    if(document.getElementById("voiceSource").value === "gpt"){
       const wantZh = document.getElementById("autoplayIncludeZh").checked;
       if(wantZh){
         const zhNow = (lookup(w.text) || {}).zh;
@@ -10117,10 +10026,6 @@ function extractLineWithScripts(raw, nonWordRe, hasWordRe){
   return s;
 }
 
-function extractIndonesianLine(raw){
-  return extractLineWithScripts(raw, nonWordCharRe(), hasWordCharRe());
-}
-
 // 「匯入並自動生成資料」來源語言不限，不能只認目前目標語言允許的文字腳本
 // （那組規則是給「內容已經是目標語言」的一般匯入用的）。這裡放寬：泰文、
 // 韓文諺文、日文假名、拉丁字母固定允許（這些跟中文字不會搞混，可以放心開）。
@@ -10148,55 +10053,6 @@ function hasWordCharReConvert(){
 function extractConvertSourceLine(raw){
   return extractLineWithScripts(raw, nonWordCharReConvert(), hasWordCharReConvert());
 }
-
-document.getElementById("fileInput").addEventListener("change", (e) => {
-  const file = e.target.files[0];
-  if(!file) return;
-  const reader = new FileReader();
-  reader.onload = (ev) => {
-    const lines = ev.target.result.split(/\r?\n/);
-    const parsed = [];
-    const seen = new Set();
-    let autoId = 0;
-    lines.forEach(line => {
-      const cleaned = extractIndonesianLine(line);
-      if(cleaned === null) return;
-      const key = cleaned.toLowerCase();
-      if(seen.has(key)) return;
-      seen.add(key);
-      autoId++;
-      parsed.push({ id: autoId, text: cleaned });
-    });
-    if(parsed.length === 0){
-      alert(`沒有解析到任何${L().label}單字，請確認檔案內容。`);
-      return;
-    }
-    // 從例句加的字（source: "sentence"）只存在 App 本機、還沒被加進 Obsidian，
-    // 如果這次匯入的內容裡沒有它們，就自動保留下來，不要被整批取代沖掉。
-    // 一旦哪次匯入內容裡真的出現同一個字了（代表你已手動加回 Obsidian），
-    // 就會走一般匯入路徑、不再帶 source 標記，自動視為「已同步」。
-    const pendingSentenceWords = allWords.filter(w => w.source === "sentence" && !seen.has(w.text.toLowerCase()));
-    let nextId = parsed.length;
-    pendingSentenceWords.forEach(w => {
-      nextId++;
-      parsed.push({ id: nextId, text: w.text, source: "sentence" });
-    });
-    allWords = parsed;
-    saveWordList(allWords);
-    selected = new Set(allWords.map(w => w.id));
-    saveSelected();
-    cardMasteredIds = new Set();
-    quizMasteredIds = new Set();
-    saveCardMastered();
-    saveQuizMastered();
-    renderList();
-    const pendingNote = pendingSentenceWords.length
-      ? `（其中 ${pendingSentenceWords.length} 個是之前從例句加的、還沒同步進 Obsidian，已自動保留）`
-      : "";
-    alert(`已匯入 ${parsed.length} 個項目。${pendingNote}`);
-  };
-  reader.readAsText(file, "UTF-8");
-});
 
 // alert() 一關掉內容就不見了，之後想回頭看/截圖給我除錯都沒辦法。這裡同時把
 // 結果訊息寫進畫面上一個不會自動消失的區塊，一直留著到下次轉換才會被換掉。
@@ -12119,7 +11975,7 @@ function triagePlanRender(){
   const has = !!triagePlan;
   dueBtn.classList.toggle("hidden", !has); newBtn.classList.toggle("hidden", !has);
   createBtn.textContent = has ? "🔄 用現在的分類結果重排新字順序（已練的進度保留）" : "📅 用現在的分類結果建立計劃";
-  if(!has){ info.textContent = "還沒有計劃。分類做完之後按下面的按鈕建立。"; return; }
+  if(!has){ info.textContent = "還沒有計劃。先到「🎯 練習」做快速分類，做完按下面的按鈕建立。"; document.querySelector(".today-more").open = true; return; }
   const order = srsPlanOrder();
   const grad = order.filter(([t]) => srsData[t] && srsData[t].grad).length;
   const learning = order.filter(([t]) => srsData[t] && !srsData[t].grad).length;
@@ -12140,6 +11996,7 @@ function triagePlanRender(){
 }
 function srsStart(list, kind){
   if(!list.length) return;
+  showScreen("triage");
   srsMode = true; srsKind = kind; srsFailed = new Set();
   triageSession = shuffleArr(list.slice());
   triageIdx = 0; triageHistory = []; triageDictList = [];
@@ -12187,8 +12044,10 @@ function srsFinish(){
   const left = triageSession.length - triageIdx;
   srsMode = false;
   triageOpenSetup();
+  showScreen("select"); // 每日計劃在首頁，練完回首頁
+  window.scrollTo(0, 0);
   const done = r.known + r.fuzzy + r.unknown;
-  if(done) alert(`${kind}${left > 0 ? "（中途結束）" : "完成 🎉"}\n第一次就答對 ${triageSession.length ? new Set(triageSession.map(w => w.text)).size - srsFailed.size : 0} 張，要再練的 ${srsFailed.size} 張（明天會再出現）。`);
+  if(done) alert(`${kind}${left > 0 ? "（中途結束）" : "完成 🎉"}\n第一次就答對 ${triageSession.length ? new Set(triageSession.slice(0, triageIdx).map(w => w.text)).size - srsFailed.size : 0} 張，要再練的 ${srsFailed.size} 張（明天會再出現）。`);
 }
 document.getElementById("btnTriagePlanCreate").onclick = () => {
   const plan = triagePlanBuild();
@@ -12588,7 +12447,7 @@ async function runListenLoop(){
       // 不用先開「用我的錄音」開關，也就不用幫它生成 AI 語音。
       let recBlob = null;
       try{ recBlob = await getUserRecording(recKeyFor(w.text)); }catch(e){ /* 讀不到就照舊用 AI 語音 */ }
-      if(voiceSource === "gpt" || fptViActive(currentLang)){
+      if(voiceSource === "gpt"){
         document.getElementById("listenProgress").textContent = `第 ${listenIndex + 1} / ${listenSession.length} 個（生成語音中...）`;
         if(!recBlob) idBlob = await withTimeout(getWordAudioBlobFor(currentLang, getSpeechText(w)), 30000, "語音生成逾時，可能是網路或瀏覽器卡住");
         zhBlob = await withTimeout(getTTSAudioBlob(zhForSpeech(data.zh), TTS_INSTRUCTIONS_ZH), 20000, "語音生成逾時（20 秒），可能是網路或瀏覽器卡住");
@@ -12768,12 +12627,29 @@ function showScreen(name){
   });
   if(name === "select"){
     renderList();
+    triagePlanRender();
     updateResumeListenBtn();
   }
 }
 
 renderList();
 updateResumeListenBtn();
+triagePlanRender();
+// 頁面開著過了午夜再回來：今天該複習的張數要重算
+document.addEventListener("visibilitychange", () => { if(!document.hidden) triagePlanRender(); });
+// 目前語言在「更多」裡面的話，先打開
+document.getElementById("langMore").open = !!document.querySelector("#langMore .lang-btn.primary");
+// 篩選收起來時，標題寫出開了幾個，免得忘記自己有開篩選
+function updateFilterFoldLabel(){
+  const f = document.getElementById("foldFilter");
+  const n = f.querySelectorAll('button.primary[id^="btnToggle"]').length + [...f.querySelectorAll("select")].filter(x => x.value).length;
+  document.getElementById("foldFilterLabel").textContent = n ? `🔎 篩選／排序（開了 ${n} 個）` : "🔎 篩選／排序";
+  document.getElementById("foldFilterLabel").classList.toggle("on", n > 0);
+}
+new MutationObserver(updateFilterFoldLabel).observe(document.getElementById("wordList"), { childList: true });
+document.getElementById("foldFilter").addEventListener("click", () => setTimeout(updateFilterFoldLabel, 0));
+document.getElementById("foldFilter").addEventListener("change", () => setTimeout(updateFilterFoldLabel, 0));
+updateFilterFoldLabel();
 // 匯入的「📁 分組名稱」預設自動填今天日期（例：20261118），不用每次自己打。
 // 自己改過（或清空）就不再動；頁面開著過了午夜，回到頁面時換成新的日期。
 (function(){
