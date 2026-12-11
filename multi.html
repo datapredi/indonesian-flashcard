@@ -279,6 +279,7 @@
         <button class="primary" id="btnSrsNew">▶️ ② 今天新的</button>
       </div>
       <div id="triagePlanInfo" class="usage-note" style="white-space:pre-line;"></div>
+      <div id="syncStatusHome" class="usage-note"></div>
       <details class="today-more">
         <summary>說明／重排計劃</summary>
         <div class="usage-note">新字順序：A1模糊 → A1不會 → A2模糊 → A2不會。<br>看中文說出來 → 翻面 → 按 ✅／🟡／❌。🟡❌ 的卡這一輪會再出現，直到答對。✅ 的卡下次隔 1→3→7→14→30 天，30 天後還會就畢業。</div>
@@ -390,6 +391,12 @@
       <details class="fold" id="foldSettings">
         <summary>⚙️ 設定</summary>
         <div class="fold-body">
+        <div class="note"><b>☁️ 手機／Mac 同步</b>（越南文、印尼文）　<span id="syncStatus"></span></div>
+        <div class="toolbar">
+        <input type="password" id="syncTokenInput" autocomplete="off" placeholder="貼上 GitHub 金鑰 (github_pat_...)">
+        <button id="btnSyncConnect">連線</button>
+        <button id="btnSyncNow">🔄 馬上同步</button>
+        </div>
         <div class="toolbar">
         <button id="btnExportBackup">💾 匯出全部語言資料備份</button>
         <button id="btnShareBackup">📤 分享備份（AirDrop 到 Mac）</button>
@@ -12033,6 +12040,7 @@ function srsRate(s){
     srsData[w.text] = { box: 1, due: srsAddDays(1), intro: e && e.intro ? e.intro : today };
     triageSession.push(w);
   }
+  if(srsData[w.text]) srsData[w.text].at = Date.now();
   saveSrs();
   triageResult[s]++;
   triageIdx++;
@@ -12674,6 +12682,337 @@ updateFilterFoldLabel();
   fill();
   document.addEventListener("visibilitychange", () => { if(!document.hidden) fill(); });
   window.addEventListener("focus", fill);
+})();
+// ================= ☁️ 手機／Mac 同步（越南文＋印尼文） =================
+// 資料放在 GitHub 私人 repo，每個語言兩個檔：<lang>-progress.json（複習進度，常變）、
+// <lang>-content.json（單字表、翻譯、標記，大、少變）。金鑰只存在這台裝置，不進備份。
+// 每個檔記住「上次同步時的樣子」(base)，跟這台、雲端做三方合併：哪邊改了就用哪邊；
+// 同一張卡兩邊都練過，用最後一次練的。用編號當 key 的標記先換成用單字文字當 key 再合併，
+// 兩台各自加字、編號撞到也不會標錯字。錄音、勾選、卡片方向每台各自的，不同步。
+(function setupSync(){
+  const API = "https://api.github.com/repos/datapredi/flashcard-sync/";
+  const TOKEN = "flashcard_sync_token_v1", BASE = "flashcard_sync_base_v1_", PREJOIN = "flashcard_sync_prejoin_v1";
+  const LANGS = ["vi", "id"], FILES = LANGS.flatMap(l => [l + "-content", l + "-progress"]);
+  const PROGRESS = [SRS_LS, TRIAGE_LS, TRIAGE_PLAN_LS];
+  const ID_SETS = [MASTERED_CARDS_LS, MASTERED_QUIZ_LS, PRON_FLAG_LS, TEACHER_FLAG_LS, HIDDEN_LS];
+  const ID_MAPS = [COLOR_FLAG_LS, WORD_GROUP_LS, WORD_CATEGORY_LS, WORD_GRAMMAR_LS, WORD_LINKS_LS];
+  const LOCAL_ONLY = [SELECTED_LS, USE_RECORDING_LS, CARD_DIRECTION_LS];
+  const basesOf = f => f.endsWith("progress") ? PROGRESS : BACKUP_PER_LANG_BASES.filter(b => !PROGRESS.includes(b) && !LOCAL_ONLY.includes(b));
+  const langOf = f => f.slice(0, 2);
+  const $ = id => document.getElementById(id);
+  const J = JSON.stringify;
+  const isDict = x => !!x && typeof x === "object" && !Array.isArray(x);
+  const read = k => { try{ return JSON.parse(kvStore.getItem(k)); }catch(e){ return null; } };
+  const token = () => kvStore.getItem(TOKEN) || "";
+  const isMobile = /iPhone|iPad|iPod|Android/.test(navigator.userAgent) || (/Mac/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+  const keyFile = new Map();
+  FILES.forEach(f => basesOf(f).forEach(b => keyFile.set(lsKeyForLang(b, langOf(f)), f)));
+
+  // ---- 讀出這台的資料（編號 → 單字文字） ----
+  function canon(f){
+    const lang = langOf(f), out = {};
+    const list = read(lsKeyForLang(LS_KEY, lang)) || [], idText = new Map(list.map(w => [String(w.id), w.text]));
+    basesOf(f).forEach(b => {
+      let v = read(lsKeyForLang(b, lang));
+      if(b === LS_KEY){ v = {}; list.forEach(w => { v[w.text] = w; }); }
+      else if(ID_SETS.includes(b)){ const o = {}; (Array.isArray(v) ? v : []).forEach(id => { const t = idText.get(String(id)); if(t !== undefined) o[t] = 1; }); v = o; }
+      else if(ID_MAPS.includes(b)){
+        const o = {};
+        Object.keys(v || {}).forEach(id => {
+          const t = idText.get(id); if(t === undefined) return;
+          o[t] = b === WORD_LINKS_LS ? (v[id] || []).map(x => idText.get(String(x))).filter(x => x !== undefined) : v[id];
+        });
+        v = o;
+      }
+      if(v !== null && v !== undefined && !(isDict(v) && !Object.keys(v).length)) out[b] = v;
+    });
+    return out;
+  }
+  // ---- 合併 ----
+  const practiced = e => {          // 這張卡最後一次練的時間
+    if(e.grad) return Infinity;
+    if(e.at) return e.at;
+    if(!e.due) return 0;
+    const [y, m, d] = e.due.split("-").map(Number);
+    return new Date(y, m - 1, d - SRS_INTERVALS[Math.min(e.box || 1, 5)]).getTime();
+  };
+  function pick(b, l, r){           // 兩邊都改了同一筆
+    if(l === undefined) return r;
+    if(r === undefined) return l;
+    if(b === SRS_LS) return practiced(l) > practiced(r) ? l : r;
+    if(b === TRIAGE_LS) return (l.t || 0) > (r.t || 0) ? l : r;
+    if(b === LS_KEY) return r;
+    return l;
+  }
+  const same = (a, b) => a === b || J(a) === J(b);
+  function merge1(b, o, l, r){
+    if(same(l, r)) return r;
+    if(isDict(l || {}) && isDict(r || {}) && isDict(o || {}) && b !== TRIAGE_PLAN_LS){
+      const out = {}; o = o || {}; l = l || {}; r = r || {};
+      new Set([...Object.keys(r), ...Object.keys(l)]).forEach(k => {
+        const v = same(l[k], r[k]) ? r[k] : same(o[k], l[k]) ? r[k] : same(o[k], r[k]) ? l[k] : pick(b, l[k], r[k]);
+        if(v !== undefined) out[k] = v;
+      });
+      return out;
+    }
+    return same(o, l) ? r : same(o, r) ? l : pick(b, l, r);
+  }
+  function mergeFile(f, base, local, remote){
+    const out = {};
+    basesOf(f).forEach(b => {
+      let v;
+      if(base) v = merge1(b, base[b], local[b], remote[b]);
+      // 第一次加入：單字、標記用雲端的；複習進度、分類取較新的
+      else v = b === SRS_LS || b === TRIAGE_LS ? merge1(b, {}, local[b], remote[b]) : remote[b];
+      if(v !== undefined && !(isDict(v) && !Object.keys(v).length)) out[b] = v;
+    });
+    // 兩台各自加字、編號撞到：雲端的字編號不動，這台的字換新編號（每次合併結果都一樣）
+    const words = out[LS_KEY], cloud = remote[LS_KEY] || {};
+    if(words){
+      let next = Math.max(0, ...Object.values(words).map(w => w.id)) + 1;
+      const used = new Set(Object.keys(words).filter(t => cloud[t]).map(t => words[t].id));
+      Object.keys(words).forEach(t => {
+        if(cloud[t]) return;
+        if(used.has(words[t].id)) words[t] = Object.assign({}, words[t], { id: next++ });
+        used.add(words[t].id);
+      });
+    }
+    return out;
+  }
+  function eqData(f, a, c){
+    return basesOf(f).every(b => {
+      const x = a[b], y = c[b];
+      if(isDict(x) && isDict(y)){ const kx = Object.keys(x); return kx.length === Object.keys(y).length && kx.every(k => same(x[k], y[k])); }
+      return same(x, y);
+    });
+  }
+  // 保險：資料突然少很多（讀壞、被清掉），不要把它同步出去
+  function guard(f, from, to, where){
+    basesOf(f).forEach(b => {
+      if(b !== LS_KEY && b !== SRS_LS && b !== TRIAGE_LS && b !== CUSTOM_DB_LS) return;
+      const n = Object.keys(from[b] || {}).length, m = Object.keys(to[b] || {}).length;
+      if(n - m > 20 && m < n * 0.8) throw new Error(`${where}的${langOf(f) === "vi" ? "越南文" : "印尼文"}資料突然少很多（${n} → ${m}），先不同步，請跟 Claude 說`);
+    });
+  }
+  // ---- 寫回這台（單字文字 → 編號） ----
+  function materialize(f, data){
+    const lang = langOf(f), listKey = lsKeyForLang(LS_KEY, lang);
+    const put = (k, v) => { const s = J(v); if(kvStore.getItem(k) !== s) kvStore.setItem(k, s); };
+    if(f.endsWith("progress")){
+      PROGRESS.forEach(b => { if(data[b] !== undefined) put(lsKeyForLang(b, lang), data[b]); else if(kvStore.getItem(lsKeyForLang(b, lang)) !== null) kvStore.removeItem(lsKeyForLang(b, lang)); });
+      if(lang === currentLang){
+        // 一定要複製一份：data 同時是「上次同步的樣子」，直接共用會被之後的練習改到
+        const c = JSON.parse(J(data));
+        srsData = c[SRS_LS] || {}; triageData = c[TRIAGE_LS] || {}; triagePlan = c[TRIAGE_PLAN_LS] || null;
+        triagePlanRender();
+      }
+      return;
+    }
+    const oldList = read(listKey) || [], words = data[LS_KEY] || {};
+    const order = oldList.map(w => w.text).filter(t => words[t]);
+    const seen = new Set(order);
+    Object.keys(words).forEach(t => { if(!seen.has(t)) order.push(t); });
+    let next = Math.max(0, ...Object.values(words).map(w => w.id)) + 1;
+    const used = new Set(), list = order.map(t => {
+      const w = Object.assign({}, words[t], { text: t });
+      if(used.has(w.id)) w.id = next++;
+      used.add(w.id);
+      return w;
+    }).sort((a, b) => a.id - b.id);
+    const textId = new Map(list.map(w => [w.text, w.id]));
+    const oldText = new Map(oldList.map(w => [w.id, w.text]));
+    [SELECTED_LS, USE_RECORDING_LS].forEach(b => {
+      const k = lsKeyForLang(b, lang), v = read(k);
+      if(Array.isArray(v)) put(k, v.map(id => textId.get(oldText.get(id))).filter(x => x !== undefined));
+    });
+    put(listKey, list);
+    basesOf(f).forEach(b => {
+      if(b === LS_KEY) return;
+      const k = lsKeyForLang(b, lang);
+      let v = data[b];
+      if(ID_SETS.includes(b)) v = Object.keys(v || {}).map(t => textId.get(t)).filter(x => x !== undefined);
+      else if(ID_MAPS.includes(b)){
+        const o = {};
+        Object.keys(v || {}).forEach(t => { const id = textId.get(t); if(id !== undefined) o[id] = b === WORD_LINKS_LS ? v[t].map(x => textId.get(x)).filter(x => x !== undefined) : v[t]; });
+        v = o;
+      }
+      if(v === undefined){ if(kvStore.getItem(k) !== null) kvStore.removeItem(k); }
+      else if((ID_SETS.includes(b) || ID_MAPS.includes(b)) && kvStore.getItem(k) === null && !Object.keys(v).length) return;
+      else put(k, v);
+    });
+  }
+  // ---- GitHub ----
+  async function gh(path, opt = {}){
+    const ctl = new AbortController(), timer = setTimeout(() => ctl.abort(), 60000);
+    try{
+      const r = await fetch(API + path, { method: opt.method || "GET", body: opt.body, cache: "no-store", signal: ctl.signal,
+        headers: { Authorization: "Bearer " + token(), Accept: opt.raw ? "application/vnd.github.raw+json" : "application/vnd.github+json" } });
+      if(r.ok) return opt.raw ? await r.text() : await r.json();
+      const err = new Error(r.status === 401 ? "金鑰失效或貼錯，請重新貼" : r.status === 403 || r.status === 404 ? "金鑰沒有這個 repo 的讀寫權限" : "GitHub 錯誤 " + r.status);
+      err.status = r.status;
+      throw err;
+    }catch(e){
+      if(!e.status) e.offline = true;
+      throw e;
+    }finally{ clearTimeout(timer); }
+  }
+  function b64(s){
+    const u = new TextEncoder().encode(s); let o = "";
+    for(let i = 0; i < u.length; i += 32768) o += String.fromCharCode.apply(null, u.subarray(i, i + 32768));
+    return btoa(o);
+  }
+  async function putFile(f, data, sha){
+    const body = { message: f + (isMobile ? " 手機" : " Mac"), content: b64(J({ v: 1, keys: data })) };
+    if(sha) body.sha = sha;
+    return (await gh(`contents/${f}.json`, { method: "PUT", body: J(body) })).content.sha;
+  }
+  // ---- 同步 ----
+  const baseCache = {}, dirty = new Set(FILES), checked = new Set();
+  const getBase = f => f in baseCache ? baseCache[f] : (baseCache[f] = read(BASE + f));
+  function setBase(f, sha, data){ baseCache[f] = { sha, data }; kvStore.setItem(BASE + f, J(baseCache[f])); }
+  let running = false, again = false, againForce = false, applying = false, timer = null, firstDirtyAt = 0;
+  let touched = false, openedAt = Date.now(), reloadWaiting = false;
+  ["pointerdown", "keydown"].forEach(ev => document.addEventListener(ev, () => { touched = true; }, true));
+  function mayReload(){
+    let last = 0;
+    try{ last = Number(sessionStorage.getItem("__syncReloadAt")) || 0; }catch(e){}
+    return !touched && Date.now() - openedAt < 20000 && Date.now() - last > 60000 && !$("screen-select").classList.contains("hidden");
+  }
+  function status(msg){
+    $("syncStatus").textContent = msg; $("syncStatusHome").textContent = token() ? msg : "";
+  }
+  function showReloadBar(){
+    if($("syncBar")) return;
+    const b = document.createElement("button");
+    b.id = "syncBar"; b.className = "primary";
+    b.textContent = "☁️ 另一台有新資料，點這裡更新";
+    b.style.cssText = "position:fixed;left:12px;right:12px;bottom:16px;z-index:9999;padding:12px;font-size:16px;";
+    b.onclick = () => { b.remove(); run(true); };
+    document.body.appendChild(b);
+  }
+  async function pass(force){
+    const map = {};
+    (await gh("contents/?ref=main")).forEach(x => { map[x.name.replace(/\.json$/, "")] = x.sha; });
+    const hasCloud = FILES.some(f => map[f]), joined = FILES.some(f => getBase(f));
+    if(!hasCloud && isMobile && !joined) throw new Error("雲端還沒有資料，請先在 Mac 貼金鑰");
+    reloadWaiting = false;
+    let needReload = false;
+    for(const f of FILES){
+      const base = getBase(f), sha = map[f];
+      if(checked.has(f) && !dirty.has(f) && base && base.sha === sha) continue;
+      let remote = null;
+      if(sha) remote = base && base.sha === sha ? base.data : JSON.parse(await gh("git/blobs/" + sha, { raw: true })).keys;
+      else if(base) throw new Error("雲端的檔案不見了，先不同步，請跟 Claude 說");
+      // 從這裡到寫回這台都沒有 await，不會跟使用者的操作打架
+      const local = canon(f);
+      if(base) guard(f, base.data, local, "這台");
+      if(base && remote) guard(f, base.data, remote, "雲端");
+      const merged = remote ? mergeFile(f, base && base.data, local, remote) : local;
+      if(!eqData(f, merged, local)){
+        const reload = f.endsWith("content") && langOf(f) === currentLang;
+        if(reload && !force && !mayReload()){ reloadWaiting = true; showReloadBar(); continue; }
+        applying = true;
+        try{ materialize(f, merged); }finally{ applying = false; }
+        if(reload){ needReload = true; overlay(); }
+      }
+      if(needReload && base) break;   // 先重新整理，開起來再上傳
+      dirty.delete(f);
+      try{
+        const newSha = remote && eqData(f, merged, remote) ? sha : await putFile(f, merged, sha);
+        if(!base || base.sha !== newSha) setBase(f, newSha, merged);
+        checked.add(f);
+      }catch(e){ dirty.add(f); throw e; }
+    }
+    if(needReload){
+      try{ sessionStorage.setItem("__syncReloadAt", String(Date.now())); }catch(e){}
+      await kvStore.flushAll(60000);
+      location.reload();
+      return true;
+    }
+    return false;
+  }
+  function overlay(){
+    const d = document.createElement("div");
+    d.id = "syncOverlay";
+    d.style.cssText = "position:fixed;inset:0;z-index:100000;background:rgba(0,0,0,.55);color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;";
+    d.textContent = "☁️ 更新中…";
+    document.body.appendChild(d);
+  }
+  async function run(force){
+    if(!token()) return;
+    if(running){ again = true; againForce = againForce || !!force; return; }
+    running = true; clearTimeout(timer); timer = null; firstDirtyAt = 0;
+    status("☁️ 同步中…");
+    try{
+      for(let i = 0; ; i++){
+        try{ if(await pass(force)) return; break; }
+        catch(e){ if((e.status === 409 || e.status === 422) && i < 4){ await new Promise(r => setTimeout(r, 1000 * (i + 1))); continue; } throw e; }
+      }
+      const t = new Date();
+      status(reloadWaiting ? "☁️ 另一台有新資料，還沒更新" : `☁️ 已同步 ${t.getHours()}:${String(t.getMinutes()).padStart(2, "0")}`);
+    }catch(e){
+      console.warn("同步失敗", e);
+      if($("syncOverlay")){ // 已經寫進這台、只是還沒上傳：照樣重新整理，開起來再傳
+        await kvStore.flushAll(60000).catch(() => {});
+        location.reload();
+        return;
+      }
+      status(e.offline ? "☁️ 連不上網路，進度先存在這台，連上會自動補傳" : "⚠️ 同步失敗：" + e.message);
+      if(e.offline) timer = setTimeout(() => run(), 60000);
+    }finally{
+      running = false;
+      if(again){ const f = againForce; again = againForce = false; if(f) run(true); else schedule(3000); }
+    }
+  }
+  function schedule(ms){
+    if(!token()) return;
+    if(!firstDirtyAt) firstDirtyAt = Date.now();
+    clearTimeout(timer);
+    timer = setTimeout(() => run(), Math.max(0, Math.min(ms, firstDirtyAt + 60000 - Date.now())));
+  }
+  // 有存檔就排隊上傳
+  ["setItem", "removeItem"].forEach(fn => {
+    const orig = kvStore[fn];
+    kvStore[fn] = function(k, v){
+      const f = keyFile.get(k), changed = f && !applying && kvStore.getItem(k) !== (fn === "setItem" ? String(v) : null);
+      orig.call(kvStore, k, v);
+      if(changed){ dirty.add(f); schedule(f.endsWith("progress") ? 8000 : 20000); }
+    };
+  });
+  document.addEventListener("visibilitychange", () => {
+    if(document.hidden){ if(dirty.size) run(); }
+    else { touched = false; openedAt = Date.now(); run(); }
+  });
+  window.addEventListener("online", () => run());
+
+  // ---- 設定 ----
+  $("btnSyncConnect").onclick = async () => {
+    const t = $("syncTokenInput").value.trim();
+    if(!t){ alert("先貼上金鑰。"); return; }
+    const before = token();
+    kvStore.setItem(TOKEN, t);
+    const btn = $("btnSyncConnect"); btn.disabled = true;
+    try{
+      status("☁️ 檢查金鑰…");
+      const names = (await gh("contents/?ref=main")).map(x => x.name);
+      const hasCloud = FILES.some(f => names.includes(f + ".json")), joined = FILES.some(f => getBase(f));
+      if(!hasCloud && isMobile) throw new Error("雲端還沒有資料，請先在 Mac 貼金鑰");
+      if(hasCloud && !joined){
+        if(!confirm("要把這台的越南文、印尼文單字換成雲端的嗎？\n複習進度會合併，同一張卡用比較新的。")) { kvStore.setItem(TOKEN, before); status("已取消"); return; }
+        const snap = {}; keyFile.forEach((f, k) => { const v = kvStore.getItem(k); if(v !== null) snap[k] = v; });
+        kvStore.setItem(PREJOIN, J(snap));   // 加入前的樣子，萬一要救
+      }
+      $("syncTokenInput").value = "";
+      await run(true);
+    }catch(e){
+      kvStore.setItem(TOKEN, before);
+      status("⚠️ " + (e.offline ? "連不上網路" : e.message));
+    }finally{ btn.disabled = false; }
+  };
+  $("btnSyncNow").onclick = () => { FILES.forEach(f => dirty.add(f)); run(true); };
+  status(token() ? "☁️ 準備同步…" : "還沒設定");
+  if(token()) document.getElementById("syncTokenInput").placeholder = "金鑰已存好（要換才重貼）";
+  setTimeout(() => run(), 300);
 })();
 window.__mainScriptDone = true;
 </script>
