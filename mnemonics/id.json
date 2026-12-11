@@ -1,8 +1,10 @@
 {
-"version": 5,
+"version": 6,
+"baseVersion": 5,
 "note": "印尼文諧音（自己挑的 2026-11-15、11-18；Claude 代選 295 個 2026-11-18）",
 "group": "💡 諧音",
 "items": [
+{"text": "kenapa", "custom": "Ken + apa：Ken，什麼（apa）？", "zh": "為什麼", "v": 6},
 {"text": "semuanya", "custom": "師母啊娘：師母跟阿娘全部到齊（開頭 se 唸很輕）", "zh": "全部、大家"},
 {"text": "kembalian", "custom": "跟爸里安：零錢跟爸爸拿回來才安心（開頭 kem 唸很輕）", "zh": "找的零錢"},
 {"text": "totalnya", "custom": "偷他娘：偷他娘的錢，總共多少？", "zh": "總共"},

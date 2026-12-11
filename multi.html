@@ -618,6 +618,7 @@
         <div class="usage-note" id="triageGroupLabel"></div>
         <div class="front" id="triageFront" style="font-size:1.9rem;"></div>
         <div class="back hidden" id="triageBack" style="font-size:1.9rem; font-weight:700;"></div>
+        <div class="hidden" id="triageMnemonic" style="font-size:1.1rem; margin-top:10px; line-height:1.5;"></div>
         <div class="usage-note" id="triageHint">點卡片（或空白鍵）翻面</div>
       </div>
       <div class="nav" id="triageRateRow" style="visibility:hidden;">
@@ -11197,7 +11198,11 @@ async function applyMnemonicImport(){
   }catch(e){ return; }
   if(!data || !Array.isArray(data.items)) return;
   const ver = Number(data.version) || 1;
-  if(Number(kvStore.getItem(lsKey(MNEMONIC_IMPORT_DONE_LS)) || 0) >= ver) return;
+  const doneVer = Number(kvStore.getItem(lsKey(MNEMONIC_IMPORT_DONE_LS)) || 0);
+  if(doneVer >= ver) return;
+  // 只匯入上次之後新增的（每筆可標 v；沒標的算 baseVersion），不重跑舊的：使用者刪掉的不會跑回來
+  const baseVer = Number(data.baseVersion) || Infinity;
+  data.items = data.items.filter(it => it && (Number(it.v) || baseVer) > doneVer);
   const keyOf = s => String(s || "").normalize("NFC").toLowerCase().replace(/[^\p{L}\p{M}\p{N}]+/gu, " ").trim();
   const byKey = new Map();
   allWords.forEach(w => { const k = keyOf(String(w.text).replace(/\s*\(\d+\)$/, "")); if(k && !byKey.has(k)) byKey.set(k, w.text); });
@@ -11746,6 +11751,10 @@ function triageRenderCard(){
   const back = document.getElementById("triageBack");
   back.textContent = triageAnswer(w);
   back.classList.add("hidden");
+  // 記憶點（自己的諧音／拆字）：翻面才顯示
+  const mn = document.getElementById("triageMnemonic");
+  mn.textContent = mnemonicSummary(w.text);
+  mn.classList.add("hidden");
   document.getElementById("triageHint").classList.remove("hidden");
   document.getElementById("triageRateRow").style.visibility = "hidden";
 }
@@ -11756,6 +11765,7 @@ function triageFlip(){
   if(triageFlipped) return;
   triageFlipped = true;
   document.getElementById("triageBack").classList.remove("hidden");
+  document.getElementById("triageMnemonic").classList.remove("hidden");
   document.getElementById("triageHint").classList.add("hidden");
   document.getElementById("triageRateRow").style.visibility = "visible";
   triageSpeak(triageSession[triageIdx]);
