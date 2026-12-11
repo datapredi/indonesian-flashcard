@@ -1,9 +1,12 @@
 {
-"version": 3,
+"version": 4,
 "baseVersion": 2,
 "note": "越南文諧音（自己挑的 2026-11-18）",
 "group": "💡 諧音",
 "items": [
+{"text": "co ngon khong", "custom": "có（有）+ ngon（好吃）+ không（嗎）→ 有好吃嗎？", "zh": "好吃嗎", "v": 4},
+{"text": "doi roi", "custom": "餓了嘴巴張大，帽子掉了 → 是 o，不是 ô", "zh": "餓了", "v": 4},
+{"text": "Bữa nay anh ăn cơm gà.", "custom": "Bữa nay = hôm nay（南部口語）", "zh": "今天我吃雞肉飯。", "v": 4},
 {"text": "Mat (2)", "custom": "Matt：Matt 很涼爽（聲調往上）", "zh": "涼爽", "v": 3},
 {"text": "sấm to", "custom": "閃多：閃電一多，雷聲就很大", "zh": "打雷聲很大"},
 {"text": "giật mình", "custom": "要命（南部 gi 唸 y：yựt mìn）：嚇一跳，嚇得要命", "zh": "嚇一跳"},

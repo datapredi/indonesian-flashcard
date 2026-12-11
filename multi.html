@@ -11214,7 +11214,8 @@ async function applyMnemonicImport(){
     const text = exact ? exact.text : byKey.get(keyOf(it.text));
     const key = text || it.text;
     const cur = mnemonicCache[key] || {};
-    if(cur.custom && cur.custom !== it.custom){ kept.push(key); continue; }
+    // old＝要換掉的舊版本；跟現在的一樣才換，使用者自己改過的不動
+    if(cur.custom && cur.custom !== it.custom && cur.custom !== it.old){ kept.push(key); continue; }
     mnemonicCache[key] = Object.assign({}, cur, { custom: it.custom });
     if(text) added.push(key); else notInList.push(it.text);
   }
