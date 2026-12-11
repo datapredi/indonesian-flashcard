@@ -1,8 +1,10 @@
 {
-"version": 2,
+"version": 3,
+"baseVersion": 2,
 "note": "越南文諧音（自己挑的 2026-11-18）",
 "group": "💡 諧音",
 "items": [
+{"text": "Mat (2)", "custom": "Matt：Matt 很涼爽（聲調往上）", "zh": "涼爽", "v": 3},
 {"text": "sấm to", "custom": "閃多：閃電一多，雷聲就很大", "zh": "打雷聲很大"},
 {"text": "giật mình", "custom": "要命（南部 gi 唸 y：yựt mìn）：嚇一跳，嚇得要命", "zh": "嚇一跳"},
 {"text": "đau bụng", "custom": "倒蹦：肚子痛到倒在地上亂蹦", "zh": "肚子痛"},
