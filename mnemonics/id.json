@@ -1,5 +1,5 @@
 {
-"version": 9,
+"version": 10,
 "baseVersion": 5,
 "note": "印尼文諧音（自己挑的 2026-11-15、11-18；Claude 代選 295 個 2026-11-18）",
 "group": "💡 諧音",
@@ -231,7 +231,7 @@
 {"text": "Laki-laki", "custom": "拉ㄎㄧ拉ㄎㄧ：男人拉ㄎㄧ拉ㄎㄧ扛東西", "zh": "男人"},
 {"text": "menemukan", "custom": "麼呢木乾：找到了！是麼呢？是木乾", "zh": "找到"},
 {"text": "angin", "custom": "骯金：風吹來骯髒的金", "zh": "風"},
-{"text": "Harga", "custom": "Har + ga → 看到價格：「哈？」「嘎！」", "zh": "價格", "old": "哈嘎：價格太貴，哈嘎！", "v": 7},
+{"text": "Harga", "custom": "H 想成 How much：講「多少錢」。看到價錢牌：「哈？嘎！」", "zh": "價格", "old": "Har + ga → 看到價格：「哈？」「嘎！」", "v": 10},
 {"text": "menurut", "custom": "麼怒路：根據他的說法，麼怒的路不能走", "zh": "根據；依照"},
 {"text": "paling umum", "custom": "八令・屋母：最普遍的就是八個令屋母", "zh": "最普遍的"},
 {"text": "tas", "custom": "他斯：這包包是他斯的", "zh": "包包"},
