@@ -7446,5 +7446,45 @@
   "file": "vi-fix1210-1.m4a",
   "from": "11/2 0:19",
   "group": "20261102"
+ },
+ {
+  "id": "vi-fix1212-1",
+  "lang": "vi",
+  "text": "Thứ 5",
+  "file": "vi-fix1212-1.m4a",
+  "from": "11/2 9:03 上課",
+  "group": "20261102"
+ },
+ {
+  "id": "vi-fix1212-2",
+  "lang": "vi",
+  "text": "Thứ 3",
+  "file": "vi-fix1212-2.m4a",
+  "from": "11/2 8:45 上課",
+  "group": "20261102"
+ },
+ {
+  "id": "vi-fix1212-3",
+  "lang": "vi",
+  "text": "Thứ tư",
+  "file": "vi-fix1212-3.m4a",
+  "from": "11/2 8:52 上課",
+  "group": "20261102"
+ },
+ {
+  "id": "vi-fix1212-4",
+  "lang": "vi",
+  "text": "Thứ 6",
+  "file": "vi-fix1212-4.m4a",
+  "from": "11/2 9:13 上課",
+  "group": "20261102"
+ },
+ {
+  "id": "vi-fix1212-5",
+  "lang": "vi",
+  "text": "Thứ 7",
+  "file": "vi-fix1212-5.m4a",
+  "from": "11/2 9:32 上課",
+  "group": "20261102"
  }
 ]
