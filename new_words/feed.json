@@ -2335,6 +2335,30 @@
      "zh": "那道菜看起來很吸引人。"
     }
    ]
+  },
+  {
+   "id": "newwords-vi-shots-20261211",
+   "lang": "vi",
+   "group": "20261211",
+   "title": "11 Dec 截圖新單字",
+   "items": [
+    {
+     "term": "hủ tiếu",
+     "zh": "粿條湯（南部河粉）"
+    },
+    {
+     "term": "bánh tráng",
+     "zh": "米紙"
+    },
+    {
+     "term": "mì Quảng",
+     "zh": "廣南麵（峴港招牌）"
+    },
+    {
+     "term": "bánh tráng cuốn thịt heo",
+     "zh": "豬肉米紙捲"
+    }
+   ]
   }
  ]
 }
