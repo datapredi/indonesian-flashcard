@@ -11952,8 +11952,10 @@ try{ srsData = JSON.parse(kvStore.getItem(lsKey(SRS_LS))) || {}; }catch(e){ srsD
 function saveSrs(){ kvStore.setItem(lsKey(SRS_LS), JSON.stringify(srsData)); }
 let srsMode = false, srsFailed = new Set(), srsKind = "";
 function triageLocalDate(d){ return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; }
-function srsToday(){ return triageLocalDate(new Date()); }
-function srsAddDays(n){ const d = new Date(); d.setDate(d.getDate() + n); return triageLocalDate(d); }
+const SRS_DAY_START_HOUR = 4; // 跟 Anki 一樣：凌晨 4 點前還算前一天
+function srsNow(){ const d = new Date(); d.setHours(d.getHours() - SRS_DAY_START_HOUR); return d; }
+function srsToday(){ return triageLocalDate(srsNow()); }
+function srsAddDays(n){ const d = srsNow(); d.setDate(d.getDate() + n); return triageLocalDate(d); }
 function triagePlanBuild(){
   const words = allWords.filter(w => !hiddenIds.has(w.id));
   const stages = TRIAGE_PLAN_STAGES.map(st => ({
@@ -12001,7 +12003,7 @@ function triagePlanRender(){
   const due = srsDueWords();
   const nw = srsNewWords(due.length);
   const [y, m, d] = triagePlan.start.split("-").map(Number);
-  const dayN = Math.floor((new Date(new Date().getFullYear(), new Date().getMonth(), new Date().getDate()) - new Date(y, m - 1, d)) / 86400000) + 1;
+  const nowD = srsNow(); const dayN = Math.round((new Date(nowD.getFullYear(), nowD.getMonth(), nowD.getDate()) - new Date(y, m - 1, d)) / 86400000) + 1;
   const stageNow = nw.length ? nw[0].label : (notYet ? "" : "全部開始了");
   info.textContent =
     `${dayN >= 1 ? `第 ${dayN} 天｜` : ""}🎓 已畢業 ${grad}　📖 學習中 ${learning}　⏳ 還沒開始 ${notYet}\n` +
