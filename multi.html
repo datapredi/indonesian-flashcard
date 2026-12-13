@@ -10808,6 +10808,10 @@ async function importYtInboxBatchInner(batch){
     if(cur.includes(it.example)) return;
     setWordNote(mapped, cur ? `${cur}\n${line}` : line);
   });
+  if((batch.auto || String(batch.id).startsWith("newwords-")) && Array.isArray(batch.items) && typeof srsAddExtra === "function"){
+    srsAddExtra(batch.items.map(it => convertedMap[String(it.term).toLowerCase()] || it.term));
+    try{ triagePlanRender(); }catch(e){}
+  }
   removeYtInboxBatch(batch.id);
   markInboxDone(batch.id);
   renderList();
@@ -11982,10 +11986,25 @@ function triagePlanBuild(){
   if(start.getHours() >= 18) start.setDate(start.getDate() + 1);
   return { start: triageLocalDate(start), stages };
 }
+// 計劃建好之後才自動匯入的字（每堂課新單字、截圖勾選加卡、口說卡住的句子）：本來就是還不會的，
+// 不用先快速分類，直接排在「今天新的」最前面（最新加入的先）；熟不熟由之後的複習決定。2026-12-13。
+const SRS_EXTRA_LS = "flashcard_srs_extra_v1";
+let srsExtra = [];
+try{ srsExtra = JSON.parse(kvStore.getItem(lsKey(SRS_EXTRA_LS))) || []; }catch(e){ srsExtra = []; }
+function srsAddExtra(texts){
+  let changed = false;
+  texts.forEach(t => { if(t && !srsExtra.includes(t)){ srsExtra.push(t); changed = true; } });
+  if(!changed) return;
+  kvStore.setItem(lsKey(SRS_EXTRA_LS), JSON.stringify(srsExtra));
+  if(!triagePlan){ triagePlan = { start: srsToday(), stages: [] }; kvStore.setItem(lsKey(TRIAGE_PLAN_LS), JSON.stringify(triagePlan)); }
+}
 function srsPlanOrder(){
-  if(!triagePlan) return [];
-  if(triagePlan.stages) return triagePlan.stages.flatMap(st => st.words.map(t => [t, st.label]));
-  return (triagePlan.days || []).flatMap(d => d.words.map(t => [t, d.stage])); // 舊版（批次）格式
+  const planned = !triagePlan ? [] : triagePlan.stages
+    ? triagePlan.stages.flatMap(st => st.words.map(t => [t, st.label]))
+    : (triagePlan.days || []).flatMap(d => d.words.map(t => [t, d.stage])); // 舊版（批次）格式
+  const inPlan = new Set(planned.map(([t]) => t));
+  const extra = srsExtra.filter(t => !inPlan.has(t)).reverse().map(t => [t, "新加入"]);
+  return extra.concat(planned);
 }
 function srsWordMap(){ return new Map(allWords.filter(w => !hiddenIds.has(w.id)).map(w => [w.text, w])); }
 function srsDueWords(){
