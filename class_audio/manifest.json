@@ -7533,5 +7533,13 @@
   "text": "telur rebus",
   "file": "id-tts-telur-rebus.m4a",
   "from": "Gemini 語音（rebus 的 e 唸輕，Matt 選的）"
+ },
+ {
+  "id": "id-7dec-betul",
+  "lang": "id",
+  "text": "betul",
+  "file": "id-7dec-betul.m4a",
+  "from": "12/7 29:55 上課",
+  "group": "20261207"
  }
 ]
