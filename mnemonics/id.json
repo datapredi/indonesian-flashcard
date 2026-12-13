@@ -1,5 +1,5 @@
 {
-"version": 11,
+"version": 12,
 "baseVersion": 5,
 "note": "印尼文諧音（自己挑的 2026-11-15、11-18；Claude 代選 295 個 2026-11-18）",
 "group": "💡 諧音",
@@ -344,6 +344,7 @@
 {"text": "pergi keluar", "custom": "伯幾・哥路哇：外出伯幾哥，路上哇", "zh": "外出"},
 {"text": "cuci piring", "custom": "揪幾・比令：洗碗揪幾個，比令", "zh": "洗碗"},
 {"text": "nol", "custom": "回答幾個？N＝None，一個都沒有＝0。念：No加L，挪了", "v": 11},
-{"text": "kalian", "custom": "回答誰？kamu的ka加連(lian)：你連一群人＝你們。念：咖・里安", "v": 11}
+{"text": "kalian", "custom": "回答誰？kamu的ka加連(lian)：你連一群人＝你們。念：咖・里安", "v": 11},
+{"text": "tadi pagi", "custom": "回答什麼時候？T＝Time剛過去，pagi像爬起：早上剛爬起＝今早。念：搭弟・爬起", "v": 12}
 ]
 }
