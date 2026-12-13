@@ -2365,6 +2365,42 @@
    "lang": "en",
    "op": "clear",
    "title": "清空英文卡，改放每日口說卡住的句子"
+  },
+  {
+   "id": "speak-stuck-20261213",
+   "lang": "en",
+   "group": "20261213",
+   "title": "2026-12-13 口說卡住的句子",
+   "items": [
+    {
+     "term": "Does this happen in other countries too?",
+     "zh": "別的國家也會這樣嗎？"
+    },
+    {
+     "term": "Then you go to another city by domestic flight or bus.",
+     "zh": "然後你搭國內線或巴士去另一個城市"
+    },
+    {
+     "term": "Maybe Hanoi has four seasons.",
+     "zh": "河內可能有四季"
+    },
+    {
+     "term": "They give you vegetables on the side. You can put them into the soup.",
+     "zh": "他們會另外給你一盤菜，可以放進湯裡"
+    },
+    {
+     "term": "Yeah, but cooked is good too. If you cook it, it's delicious.",
+     "zh": "對，但煮熟的也好吃"
+    },
+    {
+     "term": "I forgot what it's called. I went to Hokkaido.",
+     "zh": "我忘記那裡叫什麼了。我去了北海道"
+    },
+    {
+     "term": "There are a lot of white people there.",
+     "zh": "那裡有很多白人"
+    }
+   ]
   }
  ]
 }
