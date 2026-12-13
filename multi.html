@@ -11773,7 +11773,7 @@ document.getElementById("btnTriageGo").onclick = () => {
 function triageRenderCard(){
   const w = triageSession[triageIdx];
   triageFlipped = false;
-  document.getElementById("triageProgress").textContent = srsMode ? `${srsKind}：剩 ${triageSession.length - triageIdx} 張（要再練的會排回後面）　✅ ${triageResult.known}　🟡 ${triageResult.fuzzy}　❌ ${triageResult.unknown}` : `第 ${triageIdx + 1} / ${triageSession.length} 張　（✅ ${triageResult.known}　🟡 ${triageResult.fuzzy}　❌ ${triageResult.unknown}）`;
+  document.getElementById("triageProgress").textContent = srsMode ? `${srsKind}：剩 ${triageSession.length - triageIdx} 張（每張一次，不熟的練完再處理）　✅ ${triageResult.known}　🟡 ${triageResult.fuzzy}　❌ ${triageResult.unknown}` : `第 ${triageIdx + 1} / ${triageSession.length} 張　（✅ ${triageResult.known}　🟡 ${triageResult.fuzzy}　❌ ${triageResult.unknown}）`;
   document.getElementById("triageGroupLabel").textContent = wordGroupsLabel(w.id);
   document.getElementById("triageFront").textContent = triageMeaning(w);
   const back = document.getElementById("triageBack");
@@ -12117,7 +12117,7 @@ function srsRate(s){
   triageHistory.push({ text: w.text, prev: e ? Object.assign({}, e) : null, failedHad: srsFailed.has(w.text), lenBefore: triageSession.length, s });
   const today = srsToday();
   if(srsKind === "再練"){   // 不熟的字加了記憶點再練一輪：只練，不動複習排程（明天照原本的排）
-    if(s !== "known"){ srsFailed.add(w.text); triageSession.push(w); }
+    if(s !== "known") srsFailed.add(w.text);   // 每張只考一次，不熟的留給 g 的記憶點＋下一輪再練
     triageResult[s]++; triageIdx++;
     if(triageIdx >= triageSession.length) srsFinish(); else triageRenderCard();
     return;
@@ -12131,7 +12131,7 @@ function srsRate(s){
   }else{
     srsFailed.add(w.text);
     srsData[w.text] = { box: 1, due: srsAddDays(1), intro: e && e.intro ? e.intro : today };
-    triageSession.push(w);
+    // 2026-12-13 使用者：不用練到最後都「已會」→ 每張只考一次，不再排回後面；不熟的列在首頁給 g 想記憶點、🔁 再練
   }
   if(srsData[w.text]) srsData[w.text].at = Date.now();
   saveSrs();
