@@ -11988,8 +11988,8 @@ function triagePlanBuild(){
 }
 // 計劃建好之後才自動匯入的字（每堂課新單字、截圖勾選加卡、口說卡住的句子）：本來就是還不會的，
 // 不用先快速分類，直接排在「今天新的」最前面（最新加入的先）；熟不熟由之後的複習決定。2026-12-13。
-const SRS_EXTRA_LS = "flashcard_srs_extra_v1";
-let srsExtra = [];
+var SRS_EXTRA_LS = "flashcard_srs_extra_v1";
+var srsExtra = [];
 try{ srsExtra = JSON.parse(kvStore.getItem(lsKey(SRS_EXTRA_LS))) || []; }catch(e){ srsExtra = []; }
 function srsAddExtra(texts){
   let changed = false;
@@ -12048,7 +12048,57 @@ function triagePlanRender(){
   dueBtn.disabled = !due.length;
   newBtn.textContent = nw.length ? `▶️ ② 今天新的（${nw.length} 張）` : "② 今天沒有新的了 ✅";
   newBtn.disabled = !nw.length;
+  if(due.length && nw.length){ newBtn.textContent = `② 先做完 ① 再開始新的（${nw.length} 張）`; newBtn.disabled = true; }   // 每天先舊後新
+  srsWeakRender();
 }
+// ===== 練完一輪：不熟的字 → 複製給 g 想記憶點 → g 傳回來自動更新 💡 → 🔁 再練這幾個（2026-12-13）=====
+// 用 var：triagePlanRender 可能在這幾行執行之前就被呼叫（let 會 TDZ 讓整個主程式掛掉，2026-10-31 出過事）
+var SRS_WEAK_LS = "flashcard_srs_weak_v1";
+var srsWeak = null;
+try{ srsWeak = JSON.parse(kvStore.getItem(lsKey(SRS_WEAK_LS))) || null; }catch(e){ srsWeak = null; }
+var G_HOOK_RULE = "每個字 1 到 2 個記憶點，照你 harga 那樣分兩層：第一層（一定要有）讓他理解：先想這個字在句子裡回答什麼問題，再找一個字母連到他本來就熟的英文或中文，例：harga 的 H ＝ How much，講多少錢。字母法會很硬的字，就改用拆字、人名、他會的字。第二層（有好的才加，不要硬湊）幫他唸出聲音：「哈？嘎！」。兩層寫在同一行。每行 40 字以內、繁體中文，不要用單引號和直線符號。越南文用南部音。";
+var srsWeakPoll = null;
+function srsWeakRender(){
+  document.getElementById("srsWeakBox")?.remove();
+  if(!srsWeak || !srsWeak.words || !srsWeak.words.length) return;
+  const map = srsWordMap();
+  const words = srsWeak.words.map(t => map.get(t)).filter(Boolean);
+  if(!words.length) return;
+  const info = document.getElementById("triagePlanInfo");
+  if(!info) return;
+  const box = document.createElement("div");
+  box.id = "srsWeakBox";
+  box.style.cssText = "border:2px solid var(--accent2); border-radius:12px; padding:10px 12px; margin:10px 0; display:flex; flex-wrap:wrap; gap:8px; align-items:center;";
+  const msg = document.createElement("div");
+  msg.style.cssText = "flex:1 1 220px;";
+  msg.textContent = `🤔 剛剛「${srsWeak.kind}」不熟的 ${words.length} 個：${words.slice(0, 6).map(w => w.text).join("、")}${words.length > 6 ? "…" : ""}`;
+  const copy = document.createElement("button");
+  copy.textContent = "📋 複製給 g 想記憶點";
+  copy.onclick = async () => {
+    const rows = words.map((w, i) => { const d = lookup(w.text) || {}; const cur = (mnemonicCache[w.text] || {}).custom; return `${i + 1}. ${w.text} = ${d.zh || ""}${cur ? `（現在用的：${cur}）` : ""}`; }).join("\n");
+    const txt = `【想記憶點】Matt 剛練完${L().label}（${srsWeak.kind}），這 ${words.length} 個不熟，請你幫他想記憶點。\n${G_HOOK_RULE}\n\n${rows}\n\n想好直接跑這個指令，一個字一個單引號參數，格式「單字|記憶點」：\nclaude-job 記憶點 live-${currentLang} '${words[0].text}|記憶點' …\nc 檢查後會直接更新到單字卡，不用轉給 Matt。`;
+    try{ await navigator.clipboard.writeText(txt); copy.textContent = "✅ 已複製，貼給 g"; }
+    catch(e){ prompt("複製失敗，請手動複製：", txt); }
+    // g 傳回來後 mnemonics/<lang>.json 會換版本：每 20 秒看一次，最多 15 分鐘，抓到就匯入（會跳「已匯入 N 個諧音」）
+    clearInterval(srsWeakPoll);
+    const t0 = Date.now();
+    srsWeakPoll = setInterval(() => {
+      if(Date.now() - t0 > 15 * 60000){ clearInterval(srsWeakPoll); return; }
+      applyMnemonicImport().catch(() => {});
+    }, 20000);
+  };
+  const again = document.createElement("button");
+  again.className = "primary";
+  again.textContent = `🔁 再練這 ${words.length} 個`;
+  again.onclick = () => srsStart(words, "再練");
+  const close = document.createElement("button");
+  close.textContent = "✖";
+  close.title = "不用了";
+  close.onclick = () => { srsWeak = null; kvStore.removeItem(lsKey(SRS_WEAK_LS)); box.remove(); };
+  box.append(msg, copy, again, close);
+  info.after(box);
+}
+setTimeout(() => { try{ srsWeakRender(); }catch(e){} }, 0);
 function srsStart(list, kind){
   if(!list.length) return;
   showScreen("triage");
@@ -12066,6 +12116,12 @@ function srsRate(s){
   const e = srsData[w.text] || null;
   triageHistory.push({ text: w.text, prev: e ? Object.assign({}, e) : null, failedHad: srsFailed.has(w.text), lenBefore: triageSession.length, s });
   const today = srsToday();
+  if(srsKind === "再練"){   // 不熟的字加了記憶點再練一輪：只練，不動複習排程（明天照原本的排）
+    if(s !== "known"){ srsFailed.add(w.text); triageSession.push(w); }
+    triageResult[s]++; triageIdx++;
+    if(triageIdx >= triageSession.length) srsFinish(); else triageRenderCard();
+    return;
+  }
   if(s === "known"){
     if(!srsFailed.has(w.text)){
       if(!e) srsData[w.text] = { box: 1, due: srsAddDays(1), intro: today };
@@ -12103,6 +12159,11 @@ function srsFinish(){
   showScreen("select"); // 每日計劃在首頁，練完回首頁
   window.scrollTo(0, 0);
   const done = r.known + r.fuzzy + r.unknown;
+  if(done && srsFailed.size){
+    srsWeak = { kind, at: srsToday(), words: [...srsFailed] };
+    kvStore.setItem(lsKey(SRS_WEAK_LS), JSON.stringify(srsWeak));
+  }else if(done && kind === "再練"){ srsWeak = null; kvStore.removeItem(lsKey(SRS_WEAK_LS)); }
+  srsWeakRender();
   if(done) alert(`${kind}${left > 0 ? "（中途結束）" : "完成 🎉"}\n第一次就答對 ${triageSession.length ? new Set(triageSession.slice(0, triageIdx).map(w => w.text)).size - srsFailed.size : 0} 張，要再練的 ${srsFailed.size} 張（明天會再出現）。`);
 }
 document.getElementById("btnTriagePlanCreate").onclick = () => {
