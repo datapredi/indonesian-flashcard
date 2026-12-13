@@ -10944,8 +10944,20 @@ async function applyNewWordsFeed(){
     data = await r.json();
   }catch(e){ return; }
   const done = inboxDoneIds(), inbox = readYtInbox();
+  // 一次性清空某語言全部卡片：feed 裡 {"id":..., "lang":"en", "op":"clear"}。
+  // 切到那個語言（切換會重新載入頁面）時執行一次；每台裝置各自做（英文卡不在雲端同步裡）。
+  for(const b of (data && Array.isArray(data.batches) ? data.batches : [])){
+    if(!b || b.op !== "clear" || !b.id || b.lang !== currentLang || done.has(b.id)) continue;
+    const n = allWords.length;
+    allWords = [];
+    selected.clear(); cardMasteredIds.clear(); quizMasteredIds.clear();
+    saveWordList(allWords); saveSelected(); saveCardMastered(); saveQuizMastered();
+    markInboxDone(b.id); done.add(b.id);
+    try{ renderList(); }catch(e){}
+    console.log(`已清空 ${currentLang} 的 ${n} 張卡（${b.id}）`);
+  }
   const fresh = (data && Array.isArray(data.batches) ? data.batches : [])
-    .filter(b => b && b.id && b.lang && Array.isArray(b.items) && !done.has(b.id) && !inbox.some(x => x.id === b.id));
+    .filter(b => b && b.id && b.lang && b.op !== "clear" && Array.isArray(b.items) && !done.has(b.id) && !inbox.some(x => x.id === b.id));
   if(!fresh.length) return;
   writeYtInbox(inbox.concat(fresh));
   showYtInboxBanner();
