@@ -1,5 +1,5 @@
 {
-"version": 12,
+"version": 13,
 "baseVersion": 5,
 "note": "印尼文諧音（自己挑的 2026-11-15、11-18；Claude 代選 295 個 2026-11-18）",
 "group": "💡 諧音",
@@ -259,7 +259,7 @@
 {"text": "terkuat", "custom": "得古阿：最強的得古阿（拿冠軍）", "zh": "最強的"},
 {"text": "kurang dari", "custom": "古朗・達里：少於古朗達里的錢", "zh": "少於"},
 {"text": "trotoar", "custom": "多多阿：人行道上人多多阿", "zh": "人行道"},
-{"text": "kacamata", "custom": "回答戴什麼看？kaca玻璃加mata眼睛＝眼鏡。念：卡恰・媽搭", "zh": "眼鏡", "old": "卡加・媽塔：眼睛（mata）的玻璃（kaca）＝眼鏡", "v": 11},
+{"text": "kacamata", "custom": "回答戴什麼看？mata是眼睛，眼睛前的kaca玻璃。念：卡恰！媽搭上眼鏡", "zh": "眼鏡", "old": "回答戴什麼看？kaca玻璃加mata眼睛＝眼鏡。念：卡恰・媽搭", "v": 13},
 {"text": "sempurna", "custom": "森普爾那：完美的森林普爾那", "zh": "完美"},
 {"text": "teh jahe", "custom": "茶・加嘿：薑茶加嘿", "zh": "薑茶"},
 {"text": "es cendol", "custom": "珍多冰：就是珍多", "zh": "珍多冰（椰奶綠粉條甜品）"},
