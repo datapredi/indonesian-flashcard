@@ -1,5 +1,5 @@
 {
-"version": 10,
+"version": 11,
 "baseVersion": 5,
 "note": "印尼文諧音（自己挑的 2026-11-15、11-18；Claude 代選 295 個 2026-11-18）",
 "group": "💡 諧音",
@@ -172,8 +172,8 @@
 {"text": "anggur", "custom": "昂故：葡萄串昂起頭故意掛高", "zh": "葡萄"},
 {"text": "sayuran", "custom": "沙由蘭：蔬菜沙拉由蘭姐做", "zh": "蔬菜"},
 {"text": "dalam", "custom": "達郎：箱子裡面躲了一個達郎", "zh": "在……裡面；深的；內部"},
-{"text": "payung", "custom": "拜用：下雨了，拜託用雨傘", "zh": "雨傘"},
-{"text": "kunci", "custom": "棍擠：鑰匙像小棍子擠進鎖孔", "zh": "鑰匙"},
+{"text": "payung", "custom": "回答用什麼擋雨？P＝Protect保護你不淋雨。念：拜用，拜託用傘", "zh": "雨傘", "old": "拜用：下雨了，拜託用雨傘", "v": 11},
+{"text": "kunci", "custom": "回答用什麼開門？K＝Key鑰匙。念：棍七，小棍插進鎖孔", "zh": "鑰匙", "old": "棍擠：鑰匙像小棍子擠進鎖孔", "v": 11},
 {"text": "setengah", "custom": "捨等啊：蛋糕捨不得，等啊，只吃一半", "zh": "一半"},
 {"text": "lewat", "custom": "咧挖：路過工地，看人咧挖地", "zh": "經過；通過；經由"},
 {"text": "aman", "custom": "阿曼：阿曼這個國家很安全", "zh": "安全的"},
@@ -259,7 +259,7 @@
 {"text": "terkuat", "custom": "得古阿：最強的得古阿（拿冠軍）", "zh": "最強的"},
 {"text": "kurang dari", "custom": "古朗・達里：少於古朗達里的錢", "zh": "少於"},
 {"text": "trotoar", "custom": "多多阿：人行道上人多多阿", "zh": "人行道"},
-{"text": "kacamata", "custom": "卡加・媽塔：眼睛（mata）的玻璃（kaca）＝眼鏡", "zh": "眼鏡"},
+{"text": "kacamata", "custom": "回答戴什麼看？kaca玻璃加mata眼睛＝眼鏡。念：卡恰・媽搭", "zh": "眼鏡", "old": "卡加・媽塔：眼睛（mata）的玻璃（kaca）＝眼鏡", "v": 11},
 {"text": "sempurna", "custom": "森普爾那：完美的森林普爾那", "zh": "完美"},
 {"text": "teh jahe", "custom": "茶・加嘿：薑茶加嘿", "zh": "薑茶"},
 {"text": "es cendol", "custom": "珍多冰：就是珍多", "zh": "珍多冰（椰奶綠粉條甜品）"},
@@ -338,10 +338,12 @@
 {"text": "lada", "custom": "辣大：胡椒辣大", "zh": "胡椒"},
 {"text": "jahe", "custom": "加嘿：薑加一點嘿", "zh": "薑"},
 {"text": "udan", "custom": "烏蛋：下雨烏雲像蛋（爪哇語，印尼文是 hujan）", "zh": "雨"},
-{"text": "gosok gigi", "custom": "勾縮・擠擠：刷牙時嘴勾縮，牙膏擠擠", "zh": "刷牙"},
+{"text": "gosok gigi", "custom": "回答早上做什麼？gosok搓，gigi牙＝刷牙。念：勾縮・給給", "zh": "刷牙", "old": "勾縮・擠擠：刷牙時嘴勾縮，牙膏擠擠", "v": 11},
 {"text": "ganti baju", "custom": "甘地・八救：換衣服的甘地八救", "zh": "換衣服"},
 {"text": "renang", "custom": "冷囊：游泳水好冷囊", "zh": "游泳"},
 {"text": "pergi keluar", "custom": "伯幾・哥路哇：外出伯幾哥，路上哇", "zh": "外出"},
-{"text": "cuci piring", "custom": "揪幾・比令：洗碗揪幾個，比令", "zh": "洗碗"}
+{"text": "cuci piring", "custom": "揪幾・比令：洗碗揪幾個，比令", "zh": "洗碗"},
+{"text": "nol", "custom": "回答幾個？N＝None，一個都沒有＝0。念：No加L，挪了", "v": 11},
+{"text": "kalian", "custom": "回答誰？kamu的ka加連(lian)：你連一群人＝你們。念：咖・里安", "v": 11}
 ]
 }
