@@ -10958,9 +10958,12 @@ async function applyNewWordsFeed(){
   }
   const fresh = (data && Array.isArray(data.batches) ? data.batches : [])
     .filter(b => b && b.id && b.lang && b.op !== "clear" && Array.isArray(b.items) && !done.has(b.id) && !inbox.some(x => x.id === b.id));
-  if(!fresh.length) return;
-  writeYtInbox(inbox.concat(fresh));
-  showYtInboxBanner();
+  if(fresh.length){ writeYtInbox(inbox.concat(fresh)); showYtInboxBanner(); }
+  // 標了 "auto": true 的批次（使用者自己勾選的，例如口說卡住的句子）不用再按「匯入」：切到那個語言就自動匯入
+  for(const b of readYtInbox()){
+    if(!b.auto || b.lang !== currentLang || !getApiKey() || inboxImporting) continue;
+    if(!(await importYtInboxBatch(b))) break;
+  }
 }
 async function applyClassAudio(){
   let list;
