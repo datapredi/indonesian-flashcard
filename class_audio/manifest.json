@@ -7526,5 +7526,12 @@
   "file": "id-fix1213-1.m4a",
   "from": "11/23 43:41 上課",
   "group": "20261123"
+ },
+ {
+  "id": "id-tts-telur-rebus",
+  "lang": "id",
+  "text": "telur rebus",
+  "file": "id-tts-telur-rebus.m4a",
+  "from": "Gemini 語音（rebus 的 e 唸輕，Matt 選的）"
  }
 ]
