@@ -2402,6 +2402,134 @@
     }
    ],
    "auto": true
+  },
+  {
+   "id": "newwords-id-20261214",
+   "lang": "id",
+   "group": "20261214",
+   "title": "14 Dec 新單字",
+   "items": [
+    {
+     "term": "satu setengah jam",
+     "zh": "一個半小時"
+    },
+    {
+     "term": "ingat",
+     "zh": "記得"
+    },
+    {
+     "term": "kali lalu",
+     "zh": "上一次"
+    },
+    {
+     "term": "terakhir",
+     "zh": "最後的、最近一次的"
+    },
+    {
+     "term": "cek kesehatan",
+     "zh": "健康檢查"
+    },
+    {
+     "term": "kesehatan",
+     "zh": "健康"
+    },
+    {
+     "term": "kamar tidur",
+     "zh": "臥室"
+    },
+    {
+     "term": "lantai",
+     "zh": "地板、樓層"
+    },
+    {
+     "term": "langit-langit",
+     "zh": "天花板"
+    },
+    {
+     "term": "sunscreen",
+     "zh": "防曬乳"
+    },
+    {
+     "term": "jas hujan",
+     "zh": "雨衣"
+    },
+    {
+     "term": "selama",
+     "zh": "在……期間、持續……"
+    },
+    {
+     "term": "ambil foto",
+     "zh": "拍照"
+    },
+    {
+     "term": "cuaca buruk",
+     "zh": "壞天氣"
+    },
+    {
+     "term": "buruk",
+     "zh": "糟糕的、差的"
+    },
+    {
+     "term": "kalo engga",
+     "zh": "不然、否則（口語，kalau tidak）"
+    },
+    {
+     "term": "seafood",
+     "zh": "海鮮"
+    },
+    {
+     "term": "asam urat",
+     "zh": "尿酸，口語也指痛風"
+    },
+    {
+     "term": "asam",
+     "zh": "酸的、酸"
+    },
+    {
+     "term": "urat",
+     "zh": "筋、血管"
+    },
+    {
+     "term": "habisin",
+     "zh": "花光、用完（口語）"
+    },
+    {
+     "term": "tiap bulan",
+     "zh": "每個月"
+    },
+    {
+     "term": "peduli",
+     "zh": "在乎、關心"
+    },
+    {
+     "term": "nabung",
+     "zh": "存錢（口語，menabung）"
+    },
+    {
+     "term": "investasi",
+     "zh": "投資"
+    },
+    {
+     "term": "pensiun",
+     "zh": "退休"
+    },
+    {
+     "term": "uang pensiun",
+     "zh": "退休金"
+    },
+    {
+     "term": "emas",
+     "zh": "黃金"
+    },
+    {
+     "term": "bijaksana",
+     "zh": "明智的、有智慧的"
+    },
+    {
+     "term": "Jangan makan terlalu banyak seafood, kalo engga bisa asam urat.",
+     "zh": "別吃太多海鮮，不然可能會痛風。"
+    }
+   ]
   }
  ]
 }
