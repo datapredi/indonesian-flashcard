@@ -2530,6 +2530,226 @@
      "zh": "別吃太多海鮮，不然可能會痛風。"
     }
    ]
+  },
+  {
+   "id": "newwords-vi-20261215",
+   "lang": "vi",
+   "group": "20261215",
+   "title": "15 Dec 新單字",
+   "items": [
+    {
+     "term": "vẫn",
+     "zh": "還、仍然"
+    },
+    {
+     "term": "chỉ ... thôi",
+     "zh": "只……而已"
+    },
+    {
+     "term": "bị ho",
+     "zh": "咳嗽（生病）"
+    },
+    {
+     "term": "ho",
+     "zh": "咳嗽"
+    },
+    {
+     "term": "về lại",
+     "zh": "回到（回原本住的地方）"
+    },
+    {
+     "term": "rất mạnh",
+     "zh": "很強"
+    },
+    {
+     "term": "làm gì",
+     "zh": "做什麼"
+    },
+    {
+     "term": "giường",
+     "zh": "床"
+    },
+    {
+     "term": "dưới",
+     "zh": "下面、在……下"
+    },
+    {
+     "term": "giường trên",
+     "zh": "上鋪"
+    },
+    {
+     "term": "giường dưới",
+     "zh": "下鋪"
+    },
+    {
+     "term": "đặt",
+     "zh": "預訂"
+    },
+    {
+     "term": "nhà xe",
+     "zh": "巴士公司、巴士站點"
+    },
+    {
+     "term": "vé xe",
+     "zh": "車票"
+    },
+    {
+     "term": "số mấy",
+     "zh": "幾號"
+    },
+    {
+     "term": "chạy",
+     "zh": "跑；（車）開"
+    },
+    {
+     "term": "họ",
+     "zh": "他們"
+    },
+    {
+     "term": "không nói gì hết",
+     "zh": "什麼都沒說"
+    },
+    {
+     "term": "tới sớm",
+     "zh": "早到"
+    },
+    {
+     "term": "miễn phí",
+     "zh": "免費"
+    },
+    {
+     "term": "nữ",
+     "zh": "女"
+    },
+    {
+     "term": "nhà vệ sinh nam",
+     "zh": "男廁"
+    },
+    {
+     "term": "mấy",
+     "zh": "幾（個）"
+    },
+    {
+     "term": "mấy tiếng",
+     "zh": "幾個小時"
+    },
+    {
+     "term": "cuộc họp",
+     "zh": "會議"
+    },
+    {
+     "term": "họp",
+     "zh": "開會"
+    },
+    {
+     "term": "vào",
+     "zh": "進；到……裡"
+    },
+    {
+     "term": "thêm ... vào ...",
+     "zh": "把……加進……"
+    },
+    {
+     "term": "hạt chia",
+     "zh": "奇亞籽"
+    },
+    {
+     "term": "có thời gian",
+     "zh": "有時間"
+    },
+    {
+     "term": "còn thời gian",
+     "zh": "還有時間"
+    },
+    {
+     "term": "an toàn",
+     "zh": "安全"
+    },
+    {
+     "term": "Anh về lại Sài Gòn rồi.",
+     "zh": "我回到西貢了。"
+    },
+    {
+     "term": "Chiều nay anh sẽ quay lại Mũi Né.",
+     "zh": "今天下午我會回去美奈。"
+    },
+    {
+     "term": "Gió rất mạnh.",
+     "zh": "風很大。"
+    },
+    {
+     "term": "Chiều nay anh sẽ đi xe gì?",
+     "zh": "今天下午你要搭哪家的車？"
+    },
+    {
+     "term": "Lần trước anh cũng đi xe này.",
+     "zh": "上次我也是搭這家的車。"
+    },
+    {
+     "term": "Anh làm gì trên xe?",
+     "zh": "你在車上做什麼？"
+    },
+    {
+     "term": "Thỉnh thoảng anh dùng điện thoại hay máy tính.",
+     "zh": "有時候我用手機或電腦。"
+    },
+    {
+     "term": "Giường số mấy?",
+     "zh": "幾號床？"
+    },
+    {
+     "term": "Chiều nay mấy giờ xe chạy?",
+     "zh": "今天下午幾點發車？"
+    },
+    {
+     "term": "Anh phải tới nhà xe mấy giờ?",
+     "zh": "我得幾點到巴士站點？"
+    },
+    {
+     "term": "Họ không nói gì hết.",
+     "zh": "他們什麼都沒說。"
+    },
+    {
+     "term": "Họ thường nói phải tới sớm 15 phút.",
+     "zh": "他們通常說要提早 15 分鐘到。"
+    },
+    {
+     "term": "Họ cho nước miễn phí.",
+     "zh": "他們送免費的水。"
+    },
+    {
+     "term": "Nhà vệ sinh nam ở đây đúng không?",
+     "zh": "男廁在這裡，對嗎？"
+    },
+    {
+     "term": "Mấy tiếng rồi?",
+     "zh": "已經幾個小時了？"
+    },
+    {
+     "term": "Khách sạn cách nhà xe xa không?",
+     "zh": "飯店離巴士站點遠嗎？"
+    },
+    {
+     "term": "Khách sạn gần nhà xe.",
+     "zh": "飯店在巴士站點附近。"
+    },
+    {
+     "term": "Anh mua yến mạch này ở siêu thị ở Nha Trang.",
+     "zh": "這個燕麥是我在芽莊的超市買的。"
+    },
+    {
+     "term": "Anh có thêm gì vào yến mạch không?",
+     "zh": "你有在燕麥裡加什麼嗎？"
+    },
+    {
+     "term": "Anh ăn trưa chưa?",
+     "zh": "你吃午餐了沒？"
+    },
+    {
+     "term": "Chắc là sau cuộc họp, nếu còn thời gian thì anh sẽ ăn trưa.",
+     "zh": "大概開完會後，如果還有時間，我會吃午餐。"
+    }
+   ]
   }
  ]
 }
