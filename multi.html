@@ -275,8 +275,10 @@
     <div id="triagePlanBox" class="today">
       <div class="today-title">📅 今天</div>
       <div class="today-btns">
+        <button class="primary hidden" id="btnSrsLite">▶️ 今天的 10 張</button>
+        <div class="usage-note hidden" id="srsLiteMore">還有時間嗎？可以做長的：</div>
         <button class="secondary" id="btnSrsDue">▶️ ① 今天該複習的</button>
-        <button class="primary" id="btnSrsNew">▶️ ② 今天新的</button>
+        <button class="secondary" id="btnSrsNew">▶️ ② 今天新的</button>
       </div>
       <div id="triagePlanInfo" class="usage-note" style="white-space:pre-line;"></div>
       <div id="syncStatusHome" class="usage-note"></div>
@@ -12023,6 +12025,16 @@ function srsNewWords(dueCount){
   const pending = srsPlanOrder().filter(([t]) => !srsData[t] && map.has(t));
   return pending.slice(0, srsNewQuota(dueCount)).map(([t, label]) => ({ w: map.get(t), label }));
 }
+// 短版：每天預設只練 10 張，習慣不要斷（2026-12-16）。先出最久沒複習的，不夠才補新字。
+// 用 var／function：triagePlanRender 可能很早就被呼叫（避免 TDZ）
+var SRS_LITE = 10;
+var SRS_LITE_LS = "flashcard_srs_lite_day_v1";
+function srsLiteDone(){ try{ return kvStore.getItem(lsKey(SRS_LITE_LS)) === srsToday(); }catch(e){ return false; } }
+function srsLiteWords(due, nw){
+  const n = SRS_LITE || 10;
+  const old = due.slice().sort((a, b) => srsData[a.text].due < srsData[b.text].due ? -1 : srsData[a.text].due > srsData[b.text].due ? 1 : 0);
+  return old.concat(nw.map(x => x.w)).slice(0, n);
+}
 function triagePlanRender(){
   const info = document.getElementById("triagePlanInfo");
   const createBtn = document.getElementById("btnTriagePlanCreate");
@@ -12049,6 +12061,13 @@ function triagePlanRender(){
   newBtn.textContent = nw.length ? `▶️ ② 今天新的（${nw.length} 張）` : "② 今天沒有新的了 ✅";
   newBtn.disabled = !nw.length;
   if(due.length && nw.length){ newBtn.textContent = `② 先做完 ① 再開始新的（${nw.length} 張）`; newBtn.disabled = true; }   // 每天先舊後新
+  // 預設短版：先 10 張；做完問要不要做長的（①②）。2026-12-16
+  const lite = srsLiteWords(due, nw), liteBtn = document.getElementById("btnSrsLite"), liteDone = srsLiteDone();
+  liteBtn.classList.toggle("hidden", !lite.length);
+  liteBtn.className = liteDone ? "secondary" : "primary";
+  liteBtn.textContent = liteDone ? `✅ 今天做到了！再練 ${lite.length} 張？` : `▶️ 今天的 ${lite.length} 張（約 3 分鐘，做完就算完成）`;
+  if(!lite.length) liteBtn.classList.add("hidden");
+  document.getElementById("srsLiteMore").classList.toggle("hidden", !lite.length);
   srsWeakRender();
 }
 // ===== 練完一輪：不熟的字 → 複製給 g 想記憶點 → g 傳回來自動更新 💡 → 🔁 再練這幾個（2026-12-13）=====
@@ -12109,6 +12128,7 @@ function srsStart(list, kind){
   triageShowPart("triagePlay");
   triageRenderCard();
 }
+document.getElementById("btnSrsLite").onclick = () => { const due = srsDueWords(); srsStart(srsLiteWords(due, srsNewWords(due.length)), "今天的 10 張"); };
 document.getElementById("btnSrsDue").onclick = () => srsStart(srsDueWords(), "複習");
 document.getElementById("btnSrsNew").onclick = () => srsStart(srsNewWords(srsDueWords().length).map(x => x.w), "新的");
 function srsRate(s){
@@ -12163,6 +12183,7 @@ function srsFinish(){
     srsWeak = { kind, at: srsToday(), words: [...srsFailed] };
     kvStore.setItem(lsKey(SRS_WEAK_LS), JSON.stringify(srsWeak));
   }else if(done && kind === "再練"){ srsWeak = null; kvStore.removeItem(lsKey(SRS_WEAK_LS)); }
+  if(done && left <= 0 && kind !== "再練"){ kvStore.setItem(lsKey(SRS_LITE_LS), srsToday()); triagePlanRender(); }   // 完整做完一輪 = 今天做到了
   srsWeakRender();
   if(done) alert(`${kind}${left > 0 ? "（中途結束）" : "完成 🎉"}\n第一次就答對 ${triageSession.length ? new Set(triageSession.slice(0, triageIdx).map(w => w.text)).size - srsFailed.size : 0} 張，要再練的 ${srsFailed.size} 張（明天會再出現）。`);
 }
