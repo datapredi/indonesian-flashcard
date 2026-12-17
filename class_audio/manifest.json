@@ -7879,14 +7879,6 @@
   "group": "20261215"
  },
  {
-  "id": "vi-15dec-33",
-  "lang": "vi",
-  "text": "Anh về lại Sài Gòn rồi.",
-  "file": "vi-15dec-33.m4a",
-  "from": "12/15 1:46 上課",
-  "group": "20261215"
- },
- {
   "id": "vi-15dec-34",
   "lang": "vi",
   "text": "Chiều nay anh sẽ quay lại Mũi Né.",
@@ -7908,14 +7900,6 @@
   "text": "Chiều nay anh sẽ đi xe gì?",
   "file": "vi-15dec-36.m4a",
   "from": "12/15 9:12 上課",
-  "group": "20261215"
- },
- {
-  "id": "vi-15dec-37",
-  "lang": "vi",
-  "text": "Lần trước anh cũng đi xe này.",
-  "file": "vi-15dec-37.m4a",
-  "from": "12/15 12:17 上課",
   "group": "20261215"
  },
  {
@@ -8244,6 +8228,22 @@
   "text": "Anh có thêm gì vào yến mạch không?",
   "file": "vi-fix1217-2.m4a",
   "from": "12/15 46:25 上課（去掉停頓）",
+  "group": "20261215"
+ },
+ {
+  "id": "vi-fix1217-3",
+  "lang": "vi",
+  "text": "Anh về lại Sài Gòn rồi.",
+  "file": "vi-fix1217-3.m4a",
+  "from": "12/15 1:49＋1:34 上課（老師拼接）",
+  "group": "20261215"
+ },
+ {
+  "id": "vi-fix1217-4",
+  "lang": "vi",
+  "text": "Lần trước anh cũng đi xe này.",
+  "file": "vi-fix1217-4.m4a",
+  "from": "12/15 12:17＋12:57 上課（老師拼接）",
   "group": "20261215"
  }
 ]
