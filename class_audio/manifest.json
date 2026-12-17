@@ -7983,14 +7983,6 @@
   "group": "20261215"
  },
  {
-  "id": "vi-15dec-16",
-  "lang": "vi",
-  "text": "chạy",
-  "file": "vi-15dec-16.m4a",
-  "from": "12/15 23:27 上課",
-  "group": "20261215"
- },
- {
   "id": "vi-15dec-24",
   "lang": "vi",
   "text": "mấy tiếng",
@@ -8244,6 +8236,14 @@
   "text": "Lần trước anh cũng đi xe này.",
   "file": "vi-fix1217-4.m4a",
   "from": "12/15 12:17＋12:57 上課（老師拼接）",
+  "group": "20261215"
+ },
+ {
+  "id": "vi-fix1217-5",
+  "lang": "vi",
+  "text": "chạy",
+  "file": "vi-fix1217-5.m4a",
+  "from": "12/15 23:28 上課",
   "group": "20261215"
  }
 ]
