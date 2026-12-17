@@ -2982,6 +2982,230 @@
      "zh": "洗頭"
     }
    ]
+  },
+  {
+   "id": "newwords-vi-20261217",
+   "lang": "vi",
+   "group": "20261217",
+   "title": "17 Dec 新單字",
+   "items": [
+    {
+     "term": "không ngon",
+     "zh": "不好（睡不好／不好吃）"
+    },
+    {
+     "term": "thức khuya",
+     "zh": "熬夜"
+    },
+    {
+     "term": "thức",
+     "zh": "醒著、沒睡"
+    },
+    {
+     "term": "khuya",
+     "zh": "深夜"
+    },
+    {
+     "term": "hẹn hò",
+     "zh": "約會"
+    },
+    {
+     "term": "nhật ký",
+     "zh": "日記"
+    },
+    {
+     "term": "viết",
+     "zh": "寫"
+    },
+    {
+     "term": "viết nhật ký",
+     "zh": "寫日記"
+    },
+    {
+     "term": "những",
+     "zh": "（複數標記）那些"
+    },
+    {
+     "term": "những thứ",
+     "zh": "那些東西"
+    },
+    {
+     "term": "đọc",
+     "zh": "讀"
+    },
+    {
+     "term": "cho ý kiến",
+     "zh": "給意見"
+    },
+    {
+     "term": "đều",
+     "zh": "都"
+    },
+    {
+     "term": "phí",
+     "zh": "費用"
+    },
+    {
+     "term": "có phí",
+     "zh": "要付費"
+    },
+    {
+     "term": "đô",
+     "zh": "美元"
+    },
+    {
+     "term": "giúp",
+     "zh": "幫忙"
+    },
+    {
+     "term": "bận hơn",
+     "zh": "比較忙"
+    },
+    {
+     "term": "làm thêm",
+     "zh": "再多做（一些）"
+    },
+    {
+     "term": "vui",
+     "zh": "好玩、開心"
+    },
+    {
+     "term": "ngày càng",
+     "zh": "越來越"
+    },
+    {
+     "term": "ngoại ngữ",
+     "zh": "外語"
+    },
+    {
+     "term": "tương lai",
+     "zh": "未來"
+    },
+    {
+     "term": "trong tương lai",
+     "zh": "在未來"
+    },
+    {
+     "term": "trả lời",
+     "zh": "回答"
+    },
+    {
+     "term": "câu trả lời",
+     "zh": "答案"
+    },
+    {
+     "term": "câu hỏi",
+     "zh": "問題"
+    },
+    {
+     "term": "độc",
+     "zh": "毒"
+    },
+    {
+     "term": "nghe rồi",
+     "zh": "聽到了"
+    },
+    {
+     "term": "nhạc",
+     "zh": "音樂"
+    },
+    {
+     "term": "nghe nhạc",
+     "zh": "聽音樂"
+    },
+    {
+     "term": "ký tên",
+     "zh": "簽名"
+    },
+    {
+     "term": "loại nhạc",
+     "zh": "音樂類型"
+    },
+    {
+     "term": "phim",
+     "zh": "電影"
+    },
+    {
+     "term": "nhạc phim",
+     "zh": "電影配樂"
+    },
+    {
+     "term": "ngắn",
+     "zh": "短"
+    },
+    {
+     "term": "chán",
+     "zh": "無聊"
+    },
+    {
+     "term": "Hôm qua anh ngủ không ngon.",
+     "zh": "昨天我睡得不好。"
+    },
+    {
+     "term": "Một giờ hay hai giờ sáng.",
+     "zh": "凌晨一點或兩點。"
+    },
+    {
+     "term": "Mỗi tối anh hẹn hò với AI.",
+     "zh": "每天晚上我跟 AI 約會。"
+    },
+    {
+     "term": "Anh viết nhật ký mỗi ngày.",
+     "zh": "我每天寫日記。"
+    },
+    {
+     "term": "Anh nói AI đọc nhật ký của anh và cho ý kiến về những thứ anh viết.",
+     "zh": "我叫 AI 讀我的日記，對我寫的東西給意見。"
+    },
+    {
+     "term": "Những homestay ở đây rẻ và đẹp.",
+     "zh": "這裡的民宿又便宜又漂亮。"
+    },
+    {
+     "term": "Những người tới đây đều rất thích bánh này.",
+     "zh": "來這裡的人都很喜歡這個餅。"
+    },
+    {
+     "term": "100 đô 1 tháng hả?",
+     "zh": "一個月 100 美元喔？"
+    },
+    {
+     "term": "Anh cần dùng nhiều hơn.",
+     "zh": "我需要用更多。"
+    },
+    {
+     "term": "Anh sẽ tiếp tục làm thêm một chút sau khi học tiếng Việt.",
+     "zh": "學完越南文以後，我會繼續再做一點。"
+    },
+    {
+     "term": "Làm với AI rất vui.",
+     "zh": "跟 AI 一起做很好玩。"
+    },
+    {
+     "term": "AI ngày càng thông minh.",
+     "zh": "AI 越來越聰明。"
+    },
+    {
+     "term": "Trong tương lai, anh nghĩ là con người cần học ngoại ngữ không?",
+     "zh": "你覺得未來人類還需要學外語嗎？"
+    },
+    {
+     "term": "Nếu AI trả lời nhanh chắc là con người không cần học ngoại ngữ.",
+     "zh": "如果 AI 回答得很快，人類大概就不需要學外語了。"
+    },
+    {
+     "term": "Em cũng nghĩ vậy.",
+     "zh": "我也這麼想。"
+    },
+    {
+     "term": "Em thích coi phim.",
+     "zh": "我喜歡看電影。"
+    },
+    {
+     "term": "Em thích nghe nhạc phim.",
+     "zh": "我喜歡聽電影配樂。"
+    }
+   ]
   }
  ]
 }
