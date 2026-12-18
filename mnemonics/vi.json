@@ -1,5 +1,5 @@
 {
-"version": 4,
+"version": 5,
 "baseVersion": 2,
 "note": "越南文諧音（自己挑的 2026-11-18）",
 "group": "💡 諧音",
@@ -28,6 +28,30 @@
 {"text": "chung (2)", "custom": "蒸（漢越詞，就是「蒸」）", "zh": "蒸/燉"},
 {"text": "ngoài trời", "custom": "外天（trời＝天）：外面的天空下＝戶外", "zh": "戶外"},
 {"text": "Ăn chùa", "custom": "台語「按怎」（án-tsuánn）：白吃白喝還問「按怎？」", "zh": "白吃白喝；吃免費的"},
-{"text": "Chưa bao giờ", "custom": "差寶藥：從來沒有差過寶貴的藥", "zh": "從來沒有"}
+{"text": "Chưa bao giờ", "custom": "差寶藥：從來沒有差過寶貴的藥", "zh": "從來沒有"},
+{"text": "ky ten", "custom": "名字 tên 是你的 key，按下去就是簽名；唸：key 登", "v": 5},
+{"text": "Moi toi anh hen ho voi AI.", "custom": "mỗi 每 tối 晚，hẹn hò 約會像 hand hold 牽手，với 跟", "v": 5},
+{"text": "nghe roi", "custom": "nghe 聽，rồi＝了，聽了＝聽到了；唸：餓 roy", "v": 5},
+{"text": "lam them", "custom": "làm 做，thêm 加，像 ten more 再多十個；唸：爛 tem", "v": 5},
+{"text": "vui", "custom": "開心比個 V；南部 v 唸 y，vui 像 you 好開心", "v": 5},
+{"text": "loai nhac", "custom": "loại 類，L 像 list 分類清單；nhạc＝樂，音樂", "v": 5},
+{"text": "tra loi", "custom": "把話 lời 還 trả 回去就是回答；唸：查 樂", "v": 5},
+{"text": "ngay cang", "custom": "ngày 天，càng 更，一天比一天更＝越來越；唸：奈 剛", "v": 5},
+{"text": "trong tuong lai", "custom": "trong 像 中，在其中；tương lai＝將來，在將來", "v": 5},
+{"text": "tuong lai", "custom": "漢越詞：tương 將，lai 來＝將來；唸：疼 來", "v": 5},
+{"text": "phim", "custom": "phim＝film 電影，ph 唸 f；唸：fim", "v": 5},
+{"text": "Nhung nguoi toi day deu rat thich banh nay.", "custom": "người 人 tới 到 đây 這；đều＝都，thích＝喜歡 bánh 餅", "v": 5},
+{"text": "nhac", "custom": "漢越詞 nhạc＝樂，音樂的樂；唸：nyak", "v": 5},
+{"text": "ngoai ngu", "custom": "漢越詞：ngoại 外，ngữ 語＝外語；唸：外 女", "v": 5},
+{"text": "cau tra loi", "custom": "câu 句＋trả lời 回答＝回答的那句＝答案", "v": 5},
+{"text": "chan", "custom": "無聊到嘆一聲 chán，音像 嘆", "v": 5},
+{"text": "nhac phim", "custom": "nhạc 樂＋phim film＝電影的樂＝配樂，修飾放後面", "v": 5},
+{"text": "doc", "custom": "漢越詞 độc＝毒，台語 毒 也唸 tok", "v": 5},
+{"text": "Nhung homestay o day re va dep.", "custom": "ở đây 在這；rẻ 便宜像 reduced 降價；và 和；đẹp 漂亮", "v": 5},
+{"text": "Anh viet nhat ky moi ngay.", "custom": "nhật ký＝漢越 日記；viết＝寫 像 write；mỗi ngày 每天", "v": 5},
+{"text": "Mot gio hay hai gio sang.", "custom": "giờ 點鐘，hay＝或；sáng 早上，凌晨也算 sáng", "v": 5},
+{"text": "cau hoi", "custom": "câu 句＋hỏi 問，像 how＝問的句子＝問題", "v": 5},
+{"text": "nghe nhac", "custom": "nghe 聽＋nhạc 樂＝聽音樂", "v": 5},
+{"text": "ngan", "custom": "ngắn 的 ă 本來就是短 a，字自己就唸很短＝短", "v": 5}
 ]
 }
