@@ -3206,6 +3206,19 @@
      "zh": "我喜歡聽電影配樂。"
     }
    ]
+  },
+  {
+   "id": "speak-stuck-20261219",
+   "lang": "en",
+   "group": "20261219",
+   "title": "2026-12-19 口說卡住的句子",
+   "auto": true,
+   "items": [
+    {
+     "term": "I upgraded my plan because I use it a lot.",
+     "zh": "我升級了方案，因為我用得很多。"
+    }
+   ]
   }
  ]
 }
