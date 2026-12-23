@@ -1,3452 +1,3572 @@
 {
- "batches": [
-  {
-   "id": "newwords-vi-20261120",
-   "lang": "vi",
-   "group": "20261120",
-   "title": "20 Nov 新單字",
-   "items": [
-    {
-     "term": "Trái cây",
-     "zh": "水果"
-    },
-    {
-     "term": "gà nướng",
-     "zh": "烤雞"
-    },
-    {
-     "term": "bia",
-     "zh": "啤酒"
-    },
-    {
-     "term": "Dâu",
-     "zh": "草莓"
-    },
-    {
-     "term": "hồng",
-     "zh": "粉紅"
-    },
-    {
-     "term": "màu hồng",
-     "zh": "粉紅色"
-    },
-    {
-     "term": "Khoai lang",
-     "zh": "地瓜"
-    },
-    {
-     "term": "nhãn",
-     "zh": "龍眼"
-    },
-    {
-     "term": "vải",
-     "zh": "荔枝"
-    },
-    {
-     "term": "Cà chua",
-     "zh": "番茄"
-    },
-    {
-     "term": "cà chua bi",
-     "zh": "小番茄"
-    },
-    {
-     "term": "Ngon hơn",
-     "zh": "比較好吃"
-    },
-    {
-     "term": "hơi mắc",
-     "zh": "有點貴"
-    },
-    {
-     "term": "Sau đó",
-     "zh": "之後、然後"
-    },
-    {
-     "term": "Sau khi",
-     "zh": "在……之後（+動詞）"
-    },
-    {
-     "term": "Đi ngủ",
-     "zh": "去睡覺"
-    },
-    {
-     "term": "Ngủ dậy",
-     "zh": "起床"
-    },
-    {
-     "term": "Có thể",
-     "zh": "可以、可能"
-    },
-    {
-     "term": "bắt đầu",
-     "zh": "開始"
-    },
-    {
-     "term": "lúc nào",
-     "zh": "什麼時候"
-    },
-    {
-     "term": "lúc",
-     "zh": "時候；在（幾點）"
-    },
-    {
-     "term": "nào",
-     "zh": "哪、哪個"
-    },
-    {
-     "term": "đúng",
-     "zh": "對、正確"
-    },
-    {
-     "term": "từ",
-     "zh": "從"
-    },
-    {
-     "term": "xe",
-     "zh": "車"
-    },
-    {
-     "term": "cho",
-     "zh": "給；為了（讓…）"
-    },
-    {
-     "term": "mỗi",
-     "zh": "每"
-    },
-    {
-     "term": "dậy",
-     "zh": "起來"
-    },
-    {
-     "term": "tập",
-     "zh": "練習"
-    },
-    {
-     "term": "đồ",
-     "zh": "東西"
-    },
-    {
-     "term": "giờ sáng",
-     "zh": "早上／凌晨…點"
-    },
-    {
-     "term": "ba mươi",
-     "zh": "三十"
-    },
-    {
-     "term": "cả",
-     "zh": "整個、全部"
-    },
-    {
-     "term": "cả ngày",
-     "zh": "整天"
-    },
-    {
-     "term": "lúc nào cũng được",
-     "zh": "什麼時候都可以"
-    },
-    {
-     "term": "Thể",
-     "zh": "（có thể 的 thể，上唇上、下唇下）"
-    },
-    {
-     "term": "trả thẻ",
-     "zh": "刷卡付款"
-    },
-    {
-     "term": "trả tiền",
-     "zh": "付錢"
-    },
-    {
-     "term": "Tiền mặt",
-     "zh": "現金"
-    },
-    {
-     "term": "từ ... tới",
-     "zh": "從……到"
-    },
-    {
-     "term": "đi xe máy",
-     "zh": "騎機車"
-    },
-    {
-     "term": "cho nhanh",
-     "zh": "為了快"
-    },
-    {
-     "term": "cho tiện",
-     "zh": "為了方便"
-    },
-    {
-     "term": "Thuê",
-     "zh": "租、雇"
-    },
-    {
-     "term": "thuê xe máy",
-     "zh": "租機車"
-    },
-    {
-     "term": "Trả xe",
-     "zh": "還車"
-    },
-    {
-     "term": "hết",
-     "zh": "完、沒了"
-    },
-    {
-     "term": "Hết mưa rồi.",
-     "zh": "雨停了。"
-    },
-    {
-     "term": "chân gà",
-     "zh": "雞腳"
-    },
-    {
-     "term": "Hàng xóm",
-     "zh": "鄰居"
-    },
-    {
-     "term": "Hát",
-     "zh": "唱歌"
-    },
-    {
-     "term": "Khi anh đi siêu thị, anh thường mua gì?",
-     "zh": "你去超市的時候通常買什麼？"
-    },
-    {
-     "term": "Anh thường mua sữa, sữa đậu nành, nước, chuối, dưa hấu, đu đủ, táo, sầu riêng và bánh mì.",
-     "zh": "我通常買牛奶、豆漿、水、香蕉、西瓜、木瓜、蘋果、榴槤和麵包。"
-    },
-    {
-     "term": "Thỉnh thoảng anh mua gà nướng và bia.",
-     "zh": "有時候我買烤雞和啤酒。"
-    },
-    {
-     "term": "Sau khi đi gym, anh đi Starbucks.",
-     "zh": "去完健身房後，我去星巴克。"
-    },
-    {
-     "term": "Anh đi ngủ trễ, khoảng 1 hay 2 giờ sáng.",
-     "zh": "我很晚睡，大約凌晨一兩點。"
-    },
-    {
-     "term": "Anh ngủ dậy khoảng 9 giờ.",
-     "zh": "我大約九點起床。"
-    },
-    {
-     "term": "Anh có thể bắt đầu làm lúc nào cũng được đúng không?",
-     "zh": "你什麼時候開始工作都可以，對吧？"
-    },
-    {
-     "term": "Ở gym, anh trả thẻ được không?",
-     "zh": "在健身房可以刷卡嗎？"
-    },
-    {
-     "term": "Được. Chỉ trả thẻ thôi.",
-     "zh": "可以。只能刷卡。"
-    },
-    {
-     "term": "Anh mua đồ ăn ở gym phải trả tiền đúng không?",
-     "zh": "你在健身房買東西吃要付錢，對吧？"
-    },
-    {
-     "term": "Anh có thể đi bộ từ gym tới Starbucks được không?",
-     "zh": "你可以從健身房走路到星巴克嗎？"
-    },
-    {
-     "term": "Được. Đi bộ 30 phút.",
-     "zh": "可以。走路 30 分鐘。"
-    },
-    {
-     "term": "Nên là anh đi xe máy cho nhanh.",
-     "zh": "所以我騎機車比較快。"
-    },
-    {
-     "term": "Trả thẻ nhanh.",
-     "zh": "刷卡很快。"
-    },
-    {
-     "term": "Trả thẻ cho nhanh.",
-     "zh": "刷卡比較快（為了快就刷卡）。"
-    },
-    {
-     "term": "Ăn bánh mì cho nhanh.",
-     "zh": "吃麵包比較快（因為快所以吃麵包）。"
-    },
-    {
-     "term": "Đi xe máy tiện.",
-     "zh": "騎機車很方便。"
-    },
-    {
-     "term": "Đi xe máy cho tiện.",
-     "zh": "騎機車比較方便（為了方便騎機車）。"
-    },
-    {
-     "term": "Anh thuê xe máy 3 tuần thôi.",
-     "zh": "我只租機車三個星期。"
-    },
-    {
-     "term": "Anh phải trả xe ngày mai.",
-     "zh": "我明天得還車。"
-    },
-    {
-     "term": "Hôm nay anh tập gym mất khoảng một tiếng ba mươi phút.",
-     "zh": "今天我在健身房練了大約一個半小時。"
-    },
-    {
-     "term": "Anh thích ăn đồ nướng ở Việt Nam, ví dụ chân gà nướng ở Việt Nam.",
-     "zh": "我喜歡越南的燒烤，例如越南的烤雞腳。"
-    },
-    {
-     "term": "Anh thường ăn sáng nấm, gà và bơ ở gym hay quán cà phê.",
-     "zh": "我早餐通常在健身房或咖啡店吃菇、雞肉和酪梨。"
-    },
-    {
-     "term": "Thỉnh thoảng anh ăn bắp nướng ở biển ở Bali.",
-     "zh": "有時候我在峇里島的海邊吃烤玉米。"
-    },
-    {
-     "term": "Anh coi Netflix hay Apple TV mỗi tối.",
-     "zh": "我每天晚上看 Netflix 或 Apple TV。"
-    },
-    {
-     "term": "Anh nghe em không?",
-     "zh": "你聽得到我嗎？"
+  "batches": [
+    {
+      "id": "newwords-vi-20261120",
+      "lang": "vi",
+      "group": "20261120",
+      "title": "20 Nov 新單字",
+      "items": [
+        {
+          "term": "Trái cây",
+          "zh": "水果"
+        },
+        {
+          "term": "gà nướng",
+          "zh": "烤雞"
+        },
+        {
+          "term": "bia",
+          "zh": "啤酒"
+        },
+        {
+          "term": "Dâu",
+          "zh": "草莓"
+        },
+        {
+          "term": "hồng",
+          "zh": "粉紅"
+        },
+        {
+          "term": "màu hồng",
+          "zh": "粉紅色"
+        },
+        {
+          "term": "Khoai lang",
+          "zh": "地瓜"
+        },
+        {
+          "term": "nhãn",
+          "zh": "龍眼"
+        },
+        {
+          "term": "vải",
+          "zh": "荔枝"
+        },
+        {
+          "term": "Cà chua",
+          "zh": "番茄"
+        },
+        {
+          "term": "cà chua bi",
+          "zh": "小番茄"
+        },
+        {
+          "term": "Ngon hơn",
+          "zh": "比較好吃"
+        },
+        {
+          "term": "hơi mắc",
+          "zh": "有點貴"
+        },
+        {
+          "term": "Sau đó",
+          "zh": "之後、然後"
+        },
+        {
+          "term": "Sau khi",
+          "zh": "在……之後（+動詞）"
+        },
+        {
+          "term": "Đi ngủ",
+          "zh": "去睡覺"
+        },
+        {
+          "term": "Ngủ dậy",
+          "zh": "起床"
+        },
+        {
+          "term": "Có thể",
+          "zh": "可以、可能"
+        },
+        {
+          "term": "bắt đầu",
+          "zh": "開始"
+        },
+        {
+          "term": "lúc nào",
+          "zh": "什麼時候"
+        },
+        {
+          "term": "lúc",
+          "zh": "時候；在（幾點）"
+        },
+        {
+          "term": "nào",
+          "zh": "哪、哪個"
+        },
+        {
+          "term": "đúng",
+          "zh": "對、正確"
+        },
+        {
+          "term": "từ",
+          "zh": "從"
+        },
+        {
+          "term": "xe",
+          "zh": "車"
+        },
+        {
+          "term": "cho",
+          "zh": "給；為了（讓…）"
+        },
+        {
+          "term": "mỗi",
+          "zh": "每"
+        },
+        {
+          "term": "dậy",
+          "zh": "起來"
+        },
+        {
+          "term": "tập",
+          "zh": "練習"
+        },
+        {
+          "term": "đồ",
+          "zh": "東西"
+        },
+        {
+          "term": "giờ sáng",
+          "zh": "早上／凌晨…點"
+        },
+        {
+          "term": "ba mươi",
+          "zh": "三十"
+        },
+        {
+          "term": "cả",
+          "zh": "整個、全部"
+        },
+        {
+          "term": "cả ngày",
+          "zh": "整天"
+        },
+        {
+          "term": "lúc nào cũng được",
+          "zh": "什麼時候都可以"
+        },
+        {
+          "term": "Thể",
+          "zh": "（có thể 的 thể，上唇上、下唇下）"
+        },
+        {
+          "term": "trả thẻ",
+          "zh": "刷卡付款"
+        },
+        {
+          "term": "trả tiền",
+          "zh": "付錢"
+        },
+        {
+          "term": "Tiền mặt",
+          "zh": "現金"
+        },
+        {
+          "term": "từ ... tới",
+          "zh": "從……到"
+        },
+        {
+          "term": "đi xe máy",
+          "zh": "騎機車"
+        },
+        {
+          "term": "cho nhanh",
+          "zh": "為了快"
+        },
+        {
+          "term": "cho tiện",
+          "zh": "為了方便"
+        },
+        {
+          "term": "Thuê",
+          "zh": "租、雇"
+        },
+        {
+          "term": "thuê xe máy",
+          "zh": "租機車"
+        },
+        {
+          "term": "Trả xe",
+          "zh": "還車"
+        },
+        {
+          "term": "hết",
+          "zh": "完、沒了"
+        },
+        {
+          "term": "Hết mưa rồi.",
+          "zh": "雨停了。"
+        },
+        {
+          "term": "chân gà",
+          "zh": "雞腳"
+        },
+        {
+          "term": "Hàng xóm",
+          "zh": "鄰居"
+        },
+        {
+          "term": "Hát",
+          "zh": "唱歌"
+        },
+        {
+          "term": "Khi anh đi siêu thị, anh thường mua gì?",
+          "zh": "你去超市的時候通常買什麼？"
+        },
+        {
+          "term": "Anh thường mua sữa, sữa đậu nành, nước, chuối, dưa hấu, đu đủ, táo, sầu riêng và bánh mì.",
+          "zh": "我通常買牛奶、豆漿、水、香蕉、西瓜、木瓜、蘋果、榴槤和麵包。"
+        },
+        {
+          "term": "Thỉnh thoảng anh mua gà nướng và bia.",
+          "zh": "有時候我買烤雞和啤酒。"
+        },
+        {
+          "term": "Sau khi đi gym, anh đi Starbucks.",
+          "zh": "去完健身房後，我去星巴克。"
+        },
+        {
+          "term": "Anh đi ngủ trễ, khoảng 1 hay 2 giờ sáng.",
+          "zh": "我很晚睡，大約凌晨一兩點。"
+        },
+        {
+          "term": "Anh ngủ dậy khoảng 9 giờ.",
+          "zh": "我大約九點起床。"
+        },
+        {
+          "term": "Anh có thể bắt đầu làm lúc nào cũng được đúng không?",
+          "zh": "你什麼時候開始工作都可以，對吧？"
+        },
+        {
+          "term": "Ở gym, anh trả thẻ được không?",
+          "zh": "在健身房可以刷卡嗎？"
+        },
+        {
+          "term": "Được. Chỉ trả thẻ thôi.",
+          "zh": "可以。只能刷卡。"
+        },
+        {
+          "term": "Anh mua đồ ăn ở gym phải trả tiền đúng không?",
+          "zh": "你在健身房買東西吃要付錢，對吧？"
+        },
+        {
+          "term": "Anh có thể đi bộ từ gym tới Starbucks được không?",
+          "zh": "你可以從健身房走路到星巴克嗎？"
+        },
+        {
+          "term": "Được. Đi bộ 30 phút.",
+          "zh": "可以。走路 30 分鐘。"
+        },
+        {
+          "term": "Nên là anh đi xe máy cho nhanh.",
+          "zh": "所以我騎機車比較快。"
+        },
+        {
+          "term": "Trả thẻ nhanh.",
+          "zh": "刷卡很快。"
+        },
+        {
+          "term": "Trả thẻ cho nhanh.",
+          "zh": "刷卡比較快（為了快就刷卡）。"
+        },
+        {
+          "term": "Ăn bánh mì cho nhanh.",
+          "zh": "吃麵包比較快（因為快所以吃麵包）。"
+        },
+        {
+          "term": "Đi xe máy tiện.",
+          "zh": "騎機車很方便。"
+        },
+        {
+          "term": "Đi xe máy cho tiện.",
+          "zh": "騎機車比較方便（為了方便騎機車）。"
+        },
+        {
+          "term": "Anh thuê xe máy 3 tuần thôi.",
+          "zh": "我只租機車三個星期。"
+        },
+        {
+          "term": "Anh phải trả xe ngày mai.",
+          "zh": "我明天得還車。"
+        },
+        {
+          "term": "Hôm nay anh tập gym mất khoảng một tiếng ba mươi phút.",
+          "zh": "今天我在健身房練了大約一個半小時。"
+        },
+        {
+          "term": "Anh thích ăn đồ nướng ở Việt Nam, ví dụ chân gà nướng ở Việt Nam.",
+          "zh": "我喜歡越南的燒烤，例如越南的烤雞腳。"
+        },
+        {
+          "term": "Anh thường ăn sáng nấm, gà và bơ ở gym hay quán cà phê.",
+          "zh": "我早餐通常在健身房或咖啡店吃菇、雞肉和酪梨。"
+        },
+        {
+          "term": "Thỉnh thoảng anh ăn bắp nướng ở biển ở Bali.",
+          "zh": "有時候我在峇里島的海邊吃烤玉米。"
+        },
+        {
+          "term": "Anh coi Netflix hay Apple TV mỗi tối.",
+          "zh": "我每天晚上看 Netflix 或 Apple TV。"
+        },
+        {
+          "term": "Anh nghe em không?",
+          "zh": "你聽得到我嗎？"
+        }
+      ]
+    },
+    {
+      "id": "newwords-vi-20261116",
+      "lang": "vi",
+      "group": "20261116",
+      "title": "16 Nov 新單字",
+      "items": [
+        {
+          "term": "cái gì",
+          "zh": "什麼"
+        },
+        {
+          "term": "dừa xiêm",
+          "zh": "暹羅椰子（小椰子）"
+        },
+        {
+          "term": "rất là",
+          "zh": "非常、很"
+        },
+        {
+          "term": "miền",
+          "zh": "地區、區域"
+        },
+        {
+          "term": "bị",
+          "zh": "遭受（不好的事）"
+        },
+        {
+          "term": "bụng",
+          "zh": "肚子"
+        },
+        {
+          "term": "ở ngoài",
+          "zh": "在外面"
+        },
+        {
+          "term": "vỏ",
+          "zh": "殼、外皮"
+        },
+        {
+          "term": "rẻ hơn nhiều",
+          "zh": "便宜很多"
+        },
+        {
+          "term": "Anh chỉ thấy sầu riêng ở trong siêu thị thôi. Ở ngoài không thấy.",
+          "zh": "我只在超市裡看到榴槤，外面看不到。"
+        }
+      ]
+    },
+    {
+      "id": "newwords-id-20261123",
+      "lang": "id",
+      "group": "20261123",
+      "title": "23 Nov 新單字",
+      "items": [
+        {
+          "term": "setengah jam lalu",
+          "zh": "半小時前"
+        },
+        {
+          "term": "putusin",
+          "zh": "決定（口語，標準說法 memutuskan）"
+        },
+        {
+          "term": "tahun ini",
+          "zh": "今年"
+        },
+        {
+          "term": "hujan deras",
+          "zh": "大雨；下大雨（講義寫 hujan besar）"
+        },
+        {
+          "term": "barang",
+          "zh": "東西；物品"
+        },
+        {
+          "term": "lembap",
+          "zh": "潮濕（講義拼作 lembab）"
+        },
+        {
+          "term": "terdingin",
+          "zh": "最冷的"
+        },
+        {
+          "term": "menikmati",
+          "zh": "享受；欣賞"
+        },
+        {
+          "term": "Kapan cuaca terdingin di kota kamu?",
+          "zh": "你住的城市什麼時候最冷？"
+        },
+        {
+          "term": "Di mana tempat terbaik untuk menikmati cuaca cerah?",
+          "zh": "哪裡最適合享受晴天？"
+        },
+        {
+          "term": "Kamu buat apa waktu cuaca dingin banget?",
+          "zh": "天氣很冷時，你會做什麼？"
+        },
+        {
+          "term": "Kamu lebih suka hujan di pagi atau di sore?",
+          "zh": "你比較喜歡早上下雨還是傍晚下雨？"
+        }
+      ]
+    },
+    {
+      "id": "newwords-id-20261123b",
+      "lang": "id",
+      "group": "20261123",
+      "title": "23 Nov 新單字（補漏）",
+      "items": [
+        {
+          "term": "masker",
+          "zh": "口罩"
+        },
+        {
+          "term": "petani",
+          "zh": "農夫"
+        },
+        {
+          "term": "suhu",
+          "zh": "溫度"
+        },
+        {
+          "term": "kehujanan",
+          "zh": "被雨淋到"
+        },
+        {
+          "term": "main hujan",
+          "zh": "玩雨（＝hujan-hujanan）"
+        },
+        {
+          "term": "di rumah aja",
+          "zh": "就待在家裡"
+        },
+        {
+          "term": "waktu saya kecil",
+          "zh": "我小時候"
+        },
+        {
+          "term": "marahin",
+          "zh": "罵（某人）（口語，marah = 生氣）"
+        },
+        {
+          "term": "Berapa suhu di kota kamu sekarang?",
+          "zh": "你的城市現在幾度？"
+        },
+        {
+          "term": "Kapan terakhir kali kamu kehujanan?",
+          "zh": "你上次被雨淋是什麼時候？"
+        },
+        {
+          "term": "Kamu pernah main di hujan? Kapan?",
+          "zh": "你玩過雨嗎？什麼時候？"
+        },
+        {
+          "term": "Di mana kamu biasanya pergi waktu cuaca panas?",
+          "zh": "天氣熱的時候你通常去哪裡？"
+        }
+      ]
+    },
+    {
+      "id": "newwords-vi-20261123",
+      "lang": "vi",
+      "group": "20261123",
+      "title": "23 Nov 新單字",
+      "items": [
+        {
+          "term": "mực nước biển",
+          "zh": "海平面"
+        },
+        {
+          "term": "buổi tối",
+          "zh": "晚上"
+        },
+        {
+          "term": "độ",
+          "zh": "度（溫度）"
+        },
+        {
+          "term": "xung quanh",
+          "zh": "周圍"
+        },
+        {
+          "term": "cây",
+          "zh": "樹、植物"
+        },
+        {
+          "term": "may mắn",
+          "zh": "幸運"
+        },
+        {
+          "term": "may mắn là",
+          "zh": "幸好、幸運的是"
+        },
+        {
+          "term": "bị mắc mưa",
+          "zh": "被雨淋到"
+        },
+        {
+          "term": "mùa",
+          "zh": "季節"
+        },
+        {
+          "term": "mùa đông",
+          "zh": "冬天"
+        },
+        {
+          "term": "mùa mưa",
+          "zh": "雨季"
+        },
+        {
+          "term": "mùa khô",
+          "zh": "乾季"
+        },
+        {
+          "term": "khô",
+          "zh": "乾"
+        },
+        {
+          "term": "mát",
+          "zh": "涼爽"
+        },
+        {
+          "term": "chiều nay",
+          "zh": "今天下午"
+        },
+        {
+          "term": "bay đi",
+          "zh": "飛往"
+        },
+        {
+          "term": "sân bay",
+          "zh": "機場"
+        },
+        {
+          "term": "máy bay",
+          "zh": "飛機"
+        },
+        {
+          "term": "vé",
+          "zh": "票"
+        },
+        {
+          "term": "vé máy bay",
+          "zh": "機票"
+        },
+        {
+          "term": "xe buýt",
+          "zh": "公車"
+        },
+        {
+          "term": "đêm",
+          "zh": "夜晚"
+        },
+        {
+          "term": "chờ",
+          "zh": "等"
+        },
+        {
+          "term": "ngày mấy",
+          "zh": "幾號"
+        },
+        {
+          "term": "mỗi lần",
+          "zh": "每次"
+        },
+        {
+          "term": "đô Mỹ",
+          "zh": "美金"
+        },
+        {
+          "term": "sai",
+          "zh": "錯"
+        },
+        {
+          "term": "sai tên",
+          "zh": "名字錯了"
+        },
+        {
+          "term": "làm lại",
+          "zh": "重做"
+        },
+        {
+          "term": "kỳ",
+          "zh": "奇怪"
+        },
+        {
+          "term": "Kỳ quá vậy!",
+          "zh": "好奇怪喔！"
+        },
+        {
+          "term": "nghĩa",
+          "zh": "意思"
+        },
+        {
+          "term": "có nghĩa là gì",
+          "zh": "是什麼意思"
+        },
+        {
+          "term": "thầy bói",
+          "zh": "算命師"
+        },
+        {
+          "term": "còn nhỏ",
+          "zh": "小時候"
+        },
+        {
+          "term": "cũ",
+          "zh": "舊的、二手的"
+        },
+        {
+          "term": "tên cũ",
+          "zh": "舊名字"
+        },
+        {
+          "term": "số",
+          "zh": "號碼、數字"
+        },
+        {
+          "term": "nhiều thứ",
+          "zh": "很多東西"
+        },
+        {
+          "term": "Ở Phan Thiết buổi tối 28 độ C.",
+          "zh": "潘切晚上 28 度。"
+        },
+        {
+          "term": "Ở đây là 18 độ C.",
+          "zh": "這裡是 18 度。"
+        },
+        {
+          "term": "Em không ở trung tâm thành phố Bảo Lộc.",
+          "zh": "我不住在保祿市中心。"
+        },
+        {
+          "term": "Xung quanh là cây.",
+          "zh": "周圍都是樹。"
+        },
+        {
+          "term": "May mắn là wifi rất tốt.",
+          "zh": "幸好 wifi 很好。"
+        },
+        {
+          "term": "Mùa đông đang tới.",
+          "zh": "冬天快到了。"
+        },
+        {
+          "term": "Tháng 12 tới tháng 2 trời mát hơn.",
+          "zh": "12 月到 2 月天氣比較涼。"
+        },
+        {
+          "term": "Ở Phan Thiết có 2 mùa thôi: mùa mưa và mùa khô.",
+          "zh": "潘切只有兩個季節：雨季和乾季。"
+        },
+        {
+          "term": "Anh tới Jakarta chiều nay.",
+          "zh": "我今天下午到雅加達。"
+        },
+        {
+          "term": "Giống Sài Gòn bay đi Hà Nội.",
+          "zh": "就像從西貢飛河內一樣。"
+        },
+        {
+          "term": "Sân bay xa khách sạn.",
+          "zh": "機場離飯店很遠。"
+        },
+        {
+          "term": "Đi taxi hơn 1 tiếng, mắc.",
+          "zh": "搭計程車要一個多小時，很貴。"
+        },
+        {
+          "term": "Sau đó anh phải đi taxi từ khách sạn tới sân bay.",
+          "zh": "之後我得從飯店搭計程車到機場。"
+        },
+        {
+          "term": "Anh định đi Việt Nam ngày mấy?",
+          "zh": "你打算幾號去越南？"
+        },
+        {
+          "term": "Khi có visa anh sẽ mua vé máy bay đi Việt Nam.",
+          "zh": "拿到簽證後我會買去越南的機票。"
+        },
+        {
+          "term": "Anh trả bao nhiêu tiền cho visa Việt Nam?",
+          "zh": "你的越南簽證付了多少錢？"
+        },
+        {
+          "term": "Mỗi lần 25 đô Mỹ nhưng mà anh trả 2 lần vì lần đầu bị sai tên nên anh phải làm lại.",
+          "zh": "每次 25 美金，但我付了兩次，因為第一次名字錯了，所以得重辦。"
+        },
+        {
+          "term": "Tên của anh có 3 từ.",
+          "zh": "我的名字有三個字。"
+        },
+        {
+          "term": "Tên của anh có nghĩa là gì?",
+          "zh": "你的名字是什麼意思？"
+        },
+        {
+          "term": "Ba mẹ anh hỏi thầy bói và thầy bói nói 3 cái tên và ba mẹ chọn một cái.",
+          "zh": "我爸媽去問算命師，算命師給了三個名字，爸媽選了一個。"
+        },
+        {
+          "term": "Anh có thấy anh may mắn không?",
+          "zh": "你覺得自己幸運嗎？"
+        },
+        {
+          "term": "Em đổi tên khi còn nhỏ, 7 tuổi.",
+          "zh": "我小時候改了名字，七歲。"
+        },
+        {
+          "term": "Một lý do khác làm em đổi tên là vì em là số 1.",
+          "zh": "我改名的另一個原因是因為我是一號。"
+        },
+        {
+          "term": "Ngày mai anh sẽ đổi khách sạn vì anh muốn ở gần một mall khác.",
+          "zh": "明天我要換飯店，因為我想住在另一間 mall 附近。"
+        },
+        {
+          "term": "Anh không muốn đổi tên vì anh phải đổi nhiều thứ.",
+          "zh": "我不想改名，因為得改很多東西。"
+        },
+        {
+          "term": "Vì sao anh muốn đi mall đó?",
+          "zh": "你為什麼想去那間 mall？"
+        },
+        {
+          "term": "Có một quán Hongkong ở trong mall đó và anh muốn đi ăn ở đó.",
+          "zh": "那間 mall 裡有一家港式餐廳，我想去那裡吃。"
+        }
+      ]
+    },
+    {
+      "id": "newwords-id-20261118",
+      "lang": "id",
+      "group": "20261118",
+      "title": "18 Nov 新單字",
+      "items": [
+        {
+          "term": "setengah sepuluh",
+          "zh": "九點半"
+        },
+        {
+          "term": "beras biasa",
+          "zh": "一般的米"
+        },
+        {
+          "term": "kilo",
+          "zh": "公斤"
+        },
+        {
+          "term": "lima belas ribu",
+          "zh": "一萬五"
+        },
+        {
+          "term": "dua ratus ribu",
+          "zh": "二十萬"
+        },
+        {
+          "term": "porang",
+          "zh": "魔芋"
+        },
+        {
+          "term": "beras porang",
+          "zh": "魔芋米"
+        },
+        {
+          "term": "kuning",
+          "zh": "黃色"
+        },
+        {
+          "term": "lama",
+          "zh": "久"
+        },
+        {
+          "term": "belum",
+          "zh": "還沒"
+        },
+        {
+          "term": "tau",
+          "zh": "知道（口語）"
+        }
+      ]
+    },
+    {
+      "id": "newwords-vi-20261126",
+      "lang": "vi",
+      "group": "20261126",
+      "title": "26 Nov 新單字",
+      "items": [
+        {
+          "term": "gọi điện",
+          "zh": "打電話"
+        },
+        {
+          "term": "alo",
+          "zh": "喂（接電話）"
+        },
+        {
+          "term": "tới rồi",
+          "zh": "到了"
+        },
+        {
+          "term": "nha",
+          "zh": "喔、囉（語氣詞，軟化語氣）"
+        },
+        {
+          "term": "xuống",
+          "zh": "下去、下來"
+        },
+        {
+          "term": "xuống lầu",
+          "zh": "下樓"
+        },
+        {
+          "term": "vội",
+          "zh": "急、匆忙"
+        },
+        {
+          "term": "không vội",
+          "zh": "不急"
+        },
+        {
+          "term": "hơi lâu",
+          "zh": "有點久"
+        },
+        {
+          "term": "tên gì",
+          "zh": "叫什麼名字"
+        },
+        {
+          "term": "quên rồi",
+          "zh": "忘了"
+        },
+        {
+          "term": "để em",
+          "zh": "讓我（來）"
+        },
+        {
+          "term": "bếp",
+          "zh": "廚房"
+        },
+        {
+          "term": "chợ",
+          "zh": "市場"
+        },
+        {
+          "term": "không chắc",
+          "zh": "不確定"
+        },
+        {
+          "term": "chắc",
+          "zh": "確定；大概、應該"
+        },
+        {
+          "term": "đi nha",
+          "zh": "走吧、去囉"
+        },
+        {
+          "term": "rõ",
+          "zh": "清楚"
+        },
+        {
+          "term": "nghe rõ",
+          "zh": "聽得清楚"
+        },
+        {
+          "term": "vậy",
+          "zh": "呢（問句語氣詞）；這樣"
+        },
+        {
+          "term": "cao hơn",
+          "zh": "比較高"
+        },
+        {
+          "term": "lạnh quá",
+          "zh": "好冷"
+        },
+        {
+          "term": "ha",
+          "zh": "齁、吧（語氣詞）"
+        },
+        {
+          "term": "ngay",
+          "zh": "就在、正好"
+        },
+        {
+          "term": "xa lắm",
+          "zh": "很遠"
+        },
+        {
+          "term": "hồi chiều",
+          "zh": "今天下午稍早"
+        },
+        {
+          "term": "ướt",
+          "zh": "濕"
+        },
+        {
+          "term": "ướt hết",
+          "zh": "全濕了"
+        },
+        {
+          "term": "luôn",
+          "zh": "完全、直接（強調）"
+        },
+        {
+          "term": "chỗ khác",
+          "zh": "別的地方"
+        },
+        {
+          "term": "quận",
+          "zh": "區（行政區）"
+        },
+        {
+          "term": "thứ",
+          "zh": "東西、種類"
+        },
+        {
+          "term": "không mua gì",
+          "zh": "什麼都沒買"
+        },
+        {
+          "term": "ngoài",
+          "zh": "外面"
+        },
+        {
+          "term": "vali",
+          "zh": "行李箱"
+        },
+        {
+          "term": "balo",
+          "zh": "背包"
+        },
+        {
+          "term": "ký",
+          "zh": "公斤"
+        },
+        {
+          "term": "hành lý",
+          "zh": "行李"
+        },
+        {
+          "term": "nặng",
+          "zh": "重"
+        },
+        {
+          "term": "đi lâu",
+          "zh": "去很久"
+        },
+        {
+          "term": "bàn",
+          "zh": "桌子"
+        },
+        {
+          "term": "ghế",
+          "zh": "椅子"
+        },
+        {
+          "term": "cái bàn",
+          "zh": "一張桌子"
+        },
+        {
+          "term": "ra",
+          "zh": "出（往外移動）"
+        },
+        {
+          "term": "đi ra ngoài",
+          "zh": "出去外面"
+        },
+        {
+          "term": "lối ra",
+          "zh": "出口"
+        },
+        {
+          "term": "ma",
+          "zh": "鬼"
+        },
+        {
+          "term": "sợ ma",
+          "zh": "怕鬼"
+        },
+        {
+          "term": "muỗi",
+          "zh": "蚊子"
+        },
+        {
+          "term": "phiền",
+          "zh": "煩、打擾"
+        },
+        {
+          "term": "lên",
+          "zh": "上（往上移動）"
+        },
+        {
+          "term": "đi lên",
+          "zh": "上去"
+        },
+        {
+          "term": "lên núi",
+          "zh": "上山"
+        },
+        {
+          "term": "trước khi",
+          "zh": "在…之前"
+        },
+        {
+          "term": "bột đậu",
+          "zh": "豆粉"
+        },
+        {
+          "term": "Alo? Em nghe anh không?",
+          "zh": "喂？你聽得到我嗎？"
+        },
+        {
+          "term": "Xe tới rồi.",
+          "zh": "車到了。"
+        },
+        {
+          "term": "Chờ chút nha!",
+          "zh": "等一下喔！"
+        },
+        {
+          "term": "Em đang xuống lầu.",
+          "zh": "我正在下樓。"
+        },
+        {
+          "term": "Không vội.",
+          "zh": "不急。"
+        },
+        {
+          "term": "Xin lỗi anh, em xuống hơi lâu.",
+          "zh": "抱歉，我下來有點久。"
+        },
+        {
+          "term": "Nhà hàng này tên gì?",
+          "zh": "這家餐廳叫什麼名字？"
+        },
+        {
+          "term": "Em quên rồi!",
+          "zh": "我忘了！"
+        },
+        {
+          "term": "Để em coi điện thoại.",
+          "zh": "讓我看一下手機。"
+        },
+        {
+          "term": "Quán này gần chợ Bến Thành phải không?",
+          "zh": "這家店在濱城市場附近對吧？"
+        },
+        {
+          "term": "Em nghĩ là vậy… À không, em không chắc!",
+          "zh": "我想是吧…啊不，我不確定！"
+        },
+        {
+          "term": "Vậy mình đi nha!",
+          "zh": "那我們走吧！"
+        },
+        {
+          "term": "Em đang ở đâu vậy?",
+          "zh": "你現在在哪裡呀？"
+        },
+        {
+          "term": "Dạ nghe rõ!",
+          "zh": "聽得很清楚！"
+        },
+        {
+          "term": "Bảo Lộc cao hơn mực nước biển nhiều lắm.",
+          "zh": "保祿比海平面高很多。"
+        },
+        {
+          "term": "Chắc là lạnh hả em?",
+          "zh": "應該很冷吧？"
+        },
+        {
+          "term": "Lạnh quá ha!",
+          "zh": "好冷喔！"
+        },
+        {
+          "term": "Em ở ngay trung tâm thành phố hả?",
+          "zh": "你就住在市中心嗎？"
+        },
+        {
+          "term": "Em ở homestay xa lắm.",
+          "zh": "我住在很遠的民宿。"
+        },
+        {
+          "term": "Xung quanh là cây thôi.",
+          "zh": "周圍只有樹。"
+        },
+        {
+          "term": "Ở xa vậy có internet không?",
+          "zh": "住那麼遠有網路嗎？"
+        },
+        {
+          "term": "Hồi chiều em đi chơi và bị mắc mưa.",
+          "zh": "今天下午我出去玩，被雨淋到。"
+        },
+        {
+          "term": "Ướt hết luôn!",
+          "zh": "全身都濕透了！"
+        },
+        {
+          "term": "Hôm nay em đang ở chỗ khác.",
+          "zh": "今天我在別的地方。"
+        },
+        {
+          "term": "Chợ Bến Thành bán nhiều thứ.",
+          "zh": "濱城市場賣很多東西。"
+        },
+        {
+          "term": "Anh không mua gì ở trong chợ nhưng mà mua đồ ăn ở ngoài chợ.",
+          "zh": "我在市場裡什麼都沒買，但在市場外面買了吃的。"
+        },
+        {
+          "term": "3 ngày 2 đêm",
+          "zh": "三天兩夜"
+        },
+        {
+          "term": "Chỉ 7 km thôi nhưng mà đi 50 phút.",
+          "zh": "只有 7 公里，但要走 50 分鐘。"
+        },
+        {
+          "term": "Hành lý của anh nặng vì anh đi lâu.",
+          "zh": "我的行李很重，因為我要去很久。"
+        },
+        {
+          "term": "Vì sao anh muốn đi như vậy?",
+          "zh": "你為什麼想這樣去？"
+        },
+        {
+          "term": "Có một cái bàn ở ngoài.",
+          "zh": "外面有一張桌子。"
+        },
+        {
+          "term": "Em không sợ ma vì em đang nói chuyện với anh.",
+          "zh": "我不怕鬼，因為我正在跟你講話。"
+        },
+        {
+          "term": "Em mua đồ ăn ở ngoài trước khi check in.",
+          "zh": "我 check in 之前在外面買吃的。"
+        }
+      ]
+    },
+    {
+      "id": "newwords-vi-20261128",
+      "lang": "vi",
+      "group": "20261128",
+      "title": "28 Nov 新單字",
+      "items": [
+        {
+          "term": "xong",
+          "zh": "完、完成"
+        },
+        {
+          "term": "học xong",
+          "zh": "上完課、學完"
+        },
+        {
+          "term": "đi xuống lầu",
+          "zh": "下樓去"
+        },
+        {
+          "term": "buffet",
+          "zh": "自助餐"
+        },
+        {
+          "term": "buffet sáng",
+          "zh": "早餐自助餐"
+        },
+        {
+          "term": "món gì",
+          "zh": "什麼菜"
+        },
+        {
+          "term": "có hình",
+          "zh": "有照片"
+        },
+        {
+          "term": "cơm chiên",
+          "zh": "炒飯"
+        },
+        {
+          "term": "đồ chua",
+          "zh": "醃菜、泡菜"
+        },
+        {
+          "term": "gừng",
+          "zh": "薑"
+        },
+        {
+          "term": "gà kho gừng",
+          "zh": "薑燉雞"
+        },
+        {
+          "term": "nhìn giống",
+          "zh": "看起來像"
+        },
+        {
+          "term": "dưa",
+          "zh": "瓜"
+        },
+        {
+          "term": "dưa chuột",
+          "zh": "小黃瓜"
+        },
+        {
+          "term": "chuột",
+          "zh": "老鼠"
+        },
+        {
+          "term": "dưa leo",
+          "zh": "小黃瓜（南部說法）"
+        },
+        {
+          "term": "leo",
+          "zh": "爬"
+        },
+        {
+          "term": "leo núi",
+          "zh": "爬山"
+        },
+        {
+          "term": "đi leo núi",
+          "zh": "去爬山"
+        },
+        {
+          "term": "dưa lưới",
+          "zh": "哈密瓜"
+        },
+        {
+          "term": "lưới",
+          "zh": "網"
+        },
+        {
+          "term": "thanh long",
+          "zh": "火龍果"
+        },
+        {
+          "term": "ổi",
+          "zh": "芭樂"
+        },
+        {
+          "term": "hết rồi",
+          "zh": "沒了、就這樣"
+        },
+        {
+          "term": "ăn hết rồi",
+          "zh": "吃光了"
+        },
+        {
+          "term": "hết luôn",
+          "zh": "完全…、全都…"
+        },
+        {
+          "term": "ngay bây giờ",
+          "zh": "現在馬上"
+        },
+        {
+          "term": "đầu đường",
+          "zh": "街頭、路口"
+        },
+        {
+          "term": "Anh chưa ăn sáng.",
+          "zh": "我還沒吃早餐。"
+        },
+        {
+          "term": "Sau khi học xong, anh sẽ đi xuống lầu ăn sáng.",
+          "zh": "上完課後，我會下樓吃早餐。"
+        },
+        {
+          "term": "Anh sẽ ăn buffet ở khách sạn.",
+          "zh": "我會在飯店吃自助餐。"
+        },
+        {
+          "term": "Có buffet sáng nhưng mà không ngon.",
+          "zh": "有早餐自助餐，但是不好吃。"
+        },
+        {
+          "term": "Buffet sáng ở khách sạn bây giờ ngon không?",
+          "zh": "飯店的早餐自助餐現在好吃嗎？"
+        },
+        {
+          "term": "Anh có hình.",
+          "zh": "我有照片。"
+        },
+        {
+          "term": "Nhìn giống cái này không?",
+          "zh": "看起來像這個嗎？"
+        },
+        {
+          "term": "Nhìn giống cái này.",
+          "zh": "看起來像這個。"
+        },
+        {
+          "term": "Anh thích đi leo núi không?",
+          "zh": "你喜歡去爬山嗎？"
+        },
+        {
+          "term": "Ăn hết rồi!",
+          "zh": "吃光了！"
+        },
+        {
+          "term": "Khách sạn này ở ngay trung tâm Bali.",
+          "zh": "這間飯店就在峇里島市中心。"
+        },
+        {
+          "term": "Nhà em ở ngay đầu đường.",
+          "zh": "我家就在路口。"
+        }
+      ]
+    },
+    {
+      "id": "newwords-vi-20261130",
+      "lang": "vi",
+      "group": "20261130",
+      "title": "30 Nov 新單字",
+      "items": [
+        {
+          "term": "sáng nay",
+          "zh": "今天早上"
+        },
+        {
+          "term": "kem",
+          "zh": "冰淇淋；乳霜"
+        },
+        {
+          "term": "chống",
+          "zh": "防、抵抗"
+        },
+        {
+          "term": "kem chống nắng",
+          "zh": "防曬乳"
+        },
+        {
+          "term": "kem dừa",
+          "zh": "椰子冰淇淋"
+        },
+        {
+          "term": "nhiều lần",
+          "zh": "很多次"
+        },
+        {
+          "term": "lớn hơn",
+          "zh": "比較大（年紀較大）"
+        },
+        {
+          "term": "nhỏ hơn",
+          "zh": "比較小（年紀較小）"
+        },
+        {
+          "term": "nhỏ hơn nhiều",
+          "zh": "小很多"
+        },
+        {
+          "term": "gặp lại",
+          "zh": "再見面"
+        },
+        {
+          "term": "lại",
+          "zh": "再、又"
+        },
+        {
+          "term": "lướt",
+          "zh": "滑"
+        },
+        {
+          "term": "sóng",
+          "zh": "浪"
+        },
+        {
+          "term": "tiếp",
+          "zh": "繼續"
+        },
+        {
+          "term": "làm xong",
+          "zh": "做完"
+        },
+        {
+          "term": "đi biển",
+          "zh": "去海邊"
+        },
+        {
+          "term": "gió chiều",
+          "zh": "下午的風"
+        },
+        {
+          "term": "giỏi",
+          "zh": "很會、厲害"
+        },
+        {
+          "term": "phao",
+          "zh": "浮具"
+        },
+        {
+          "term": "áo phao",
+          "zh": "救生衣"
+        },
+        {
+          "term": "nổi được",
+          "zh": "浮得起來"
+        },
+        {
+          "term": "chìm",
+          "zh": "沉"
+        },
+        {
+          "term": "xuống nước",
+          "zh": "下水"
+        },
+        {
+          "term": "nước biển",
+          "zh": "海水"
+        },
+        {
+          "term": "thích A hơn B",
+          "zh": "喜歡 A 勝過 B"
+        },
+        {
+          "term": "ăn thử",
+          "zh": "吃吃看"
+        },
+        {
+          "term": "mất nhiều thời gian",
+          "zh": "花很多時間"
+        },
+        {
+          "term": "cũng được thôi",
+          "zh": "還可以啦"
+        },
+        {
+          "term": "rất ít",
+          "zh": "很少"
+        },
+        {
+          "term": "tiệm",
+          "zh": "店"
+        },
+        {
+          "term": "chưa biết",
+          "zh": "還不知道"
+        },
+        {
+          "term": "giờ chiều",
+          "zh": "下午…點"
+        },
+        {
+          "term": "Anh tới Mũi Né Chủ Nhật.",
+          "zh": "我星期天到美奈。"
+        },
+        {
+          "term": "Mấy giờ sáng nay?",
+          "zh": "今天早上幾點？"
+        },
+        {
+          "term": "Anh nói gì nữa?",
+          "zh": "你還說了什麼？"
+        },
+        {
+          "term": "Hôm nay anh làm gì nữa?",
+          "zh": "你今天還做了什麼？"
+        },
+        {
+          "term": "Giáo viên của anh tên là Vỹ.",
+          "zh": "我的教練叫 Vỹ。"
+        },
+        {
+          "term": "Vỹ lớn hơn anh không?",
+          "zh": "Vỹ 比你大嗎？"
+        },
+        {
+          "term": "Không. Vỹ nhỏ hơn anh nhiều.",
+          "zh": "不，Vỹ 比我小很多。"
+        },
+        {
+          "term": "Nên Vỹ gọi anh là \"anh Lin\" và anh gọi em đó là \"em Vỹ\".",
+          "zh": "所以 Vỹ 叫我「Lin 哥」，我叫他「Vỹ 弟」。"
+        },
+        {
+          "term": "Ngày mai anh có gặp lại Vỹ không?",
+          "zh": "你明天會再見到 Vỹ 嗎？"
+        },
+        {
+          "term": "Ngày mai anh sẽ đi lướt sóng dù tiếp.",
+          "zh": "明天我會繼續去玩風箏衝浪。"
+        },
+        {
+          "term": "Sau khi làm xong, anh đi biển tiếp.",
+          "zh": "做完之後，我繼續去海邊。"
+        },
+        {
+          "term": "Gió chiều rất mạnh.",
+          "zh": "下午的風很強。"
+        },
+        {
+          "term": "Anh bơi không giỏi.",
+          "zh": "我游泳不太行。"
+        },
+        {
+          "term": "Anh nổi được.",
+          "zh": "我浮得起來。"
+        },
+        {
+          "term": "Mỗi lần em xuống nước, em uống nước biển.",
+          "zh": "我每次下水都會喝到海水。"
+        },
+        {
+          "term": "Anh thích mì ý hơn pizza ở Ý.",
+          "zh": "在義大利，我喜歡義大利麵勝過披薩。"
+        },
+        {
+          "term": "Em muốn ăn thử pizza ở Ý.",
+          "zh": "我想在義大利吃吃看披薩。"
+        },
+        {
+          "term": "Em không biết Pizza 4P thế nào.",
+          "zh": "我不知道 Pizza 4P 怎麼樣。"
+        },
+        {
+          "term": "Mình có thể chọn 4 vị phải không?",
+          "zh": "我們可以選四種口味，對嗎？"
+        },
+        {
+          "term": "Hôm nay lướt sóng dù không khó, nhưng mà ngày mai thì không chắc.",
+          "zh": "今天風箏衝浪不難，但明天就不確定了。"
+        },
+        {
+          "term": "Hôm nay lướt sóng dù không khó, nhưng mà anh chưa biết ngày mai sao.",
+          "zh": "今天風箏衝浪不難，但我還不知道明天會怎樣。"
+        },
+        {
+          "term": "Anh có ăn sáng trước khi lướt sóng.",
+          "zh": "我衝浪前有吃早餐。"
+        },
+        {
+          "term": "Anh làm tới 4 giờ chiều.",
+          "zh": "我做到下午四點。"
+        }
+      ]
+    },
+    {
+      "id": "newwords-vi-20261203",
+      "lang": "vi",
+      "group": "20261203",
+      "title": "3 Dec 新單字",
+      "items": [
+        {
+          "term": "gió yếu",
+          "zh": "風很弱"
+        },
+        {
+          "term": "trời ít gió",
+          "zh": "風不大（天氣少風）"
+        },
+        {
+          "term": "cuối tuần",
+          "zh": "週末"
+        },
+        {
+          "term": "tiếp tục",
+          "zh": "繼續"
+        },
+        {
+          "term": "mắc cười",
+          "zh": "好笑"
+        },
+        {
+          "term": "mắc mưa",
+          "zh": "被雨困住、淋到雨"
+        },
+        {
+          "term": "mực chiên",
+          "zh": "炸魷魚"
+        },
+        {
+          "term": "xào",
+          "zh": "炒"
+        },
+        {
+          "term": "bò",
+          "zh": "牛"
+        },
+        {
+          "term": "bò xào",
+          "zh": "炒牛肉"
+        },
+        {
+          "term": "rau muống",
+          "zh": "空心菜"
+        },
+        {
+          "term": "món này",
+          "zh": "這道菜"
+        },
+        {
+          "term": "chua chua ngọt ngọt",
+          "zh": "酸酸甜甜"
+        },
+        {
+          "term": "thôi",
+          "zh": "而已、就好"
+        },
+        {
+          "term": "ba chục ngàn",
+          "zh": "三萬（30k）"
+        },
+        {
+          "term": "bài",
+          "zh": "作業、課文"
+        },
+        {
+          "term": "sửa bài",
+          "zh": "改作業"
+        },
+        {
+          "term": "thử",
+          "zh": "試"
+        },
+        {
+          "term": "đọc lại",
+          "zh": "再讀一次"
+        },
+        {
+          "term": "quay lại",
+          "zh": "回來、返回"
+        },
+        {
+          "term": "cầu thủ",
+          "zh": "球員"
+        },
+        {
+          "term": "bóng rổ",
+          "zh": "籃球"
+        },
+        {
+          "term": "cầu thủ bóng rổ",
+          "zh": "籃球員"
+        },
+        {
+          "term": "kỹ thuật",
+          "zh": "技術、技巧"
+        },
+        {
+          "term": "nghe giống",
+          "zh": "聽起來像"
+        },
+        {
+          "term": "thú vị",
+          "zh": "有趣"
+        },
+        {
+          "term": "khó hơn",
+          "zh": "比較難"
+        },
+        {
+          "term": "lần trước",
+          "zh": "上次"
+        },
+        {
+          "term": "lâu hơn",
+          "zh": "久一點"
+        },
+        {
+          "term": "tuần tiếp theo",
+          "zh": "下一週"
+        },
+        {
+          "term": "tuần tới",
+          "zh": "下週（即將到來的一週）"
+        },
+        {
+          "term": "từ ngày mai",
+          "zh": "從明天起"
+        },
+        {
+          "term": "nhận",
+          "zh": "收、接收"
+        },
+        {
+          "term": "nhận phòng",
+          "zh": "入住（check in）"
+        },
+        {
+          "term": "trả",
+          "zh": "付、還"
+        },
+        {
+          "term": "trả phòng",
+          "zh": "退房（check out）"
+        },
+        {
+          "term": "bảo tàng",
+          "zh": "博物館"
+        },
+        {
+          "term": "tự",
+          "zh": "自己"
+        },
+        {
+          "term": "cà phê",
+          "zh": "咖啡"
+        },
+        {
+          "term": "mỗi sáng",
+          "zh": "每天早上"
+        },
+        {
+          "term": "hạt",
+          "zh": "顆粒、豆子"
+        },
+        {
+          "term": "mát-xa",
+          "zh": "按摩"
+        },
+        {
+          "term": "ghẹ",
+          "zh": "花蟹"
+        },
+        {
+          "term": "nghêu",
+          "zh": "蛤蜊"
+        },
+        {
+          "term": "ngày hôm sau",
+          "zh": "隔天"
+        },
+        {
+          "term": "đau chân",
+          "zh": "腳痛"
+        },
+        {
+          "term": "giảm giá",
+          "zh": "打折"
+        },
+        {
+          "term": "Gió yếu quá!",
+          "zh": "風好弱！"
+        },
+        {
+          "term": "Sau khi lướt sóng dù anh thích làm cái gì?",
+          "zh": "玩完風箏衝浪後你喜歡做什麼？"
+        },
+        {
+          "term": "1 giờ 30 phút chiều, anh lướt sóng dù xong.",
+          "zh": "下午一點半，我玩完風箏衝浪。"
+        },
+        {
+          "term": "Hôm nay anh dậy chắc là 8 giờ.",
+          "zh": "今天我大概八點起床。"
+        },
+        {
+          "term": "Rồi anh tiếp tục làm việc tới 6 giờ chiều.",
+          "zh": "然後我繼續工作到下午六點。"
+        },
+        {
+          "term": "Gần đây anh có bị mắc mưa không?",
+          "zh": "最近你有被雨困住嗎？"
+        },
+        {
+          "term": "Anh đang ở trong phòng homestay nên là không sao.",
+          "zh": "我在民宿房間裡，所以沒事。"
+        },
+        {
+          "term": "Anh ăn trưa cơm với mực chiên và bò xào rau muống.",
+          "zh": "我午餐吃飯配炸魷魚和空心菜炒牛肉。"
+        },
+        {
+          "term": "Món này nhìn ngon.",
+          "zh": "這道菜看起來好吃。"
+        },
+        {
+          "term": "Xoài và đá thôi.",
+          "zh": "只要芒果和冰就好。"
+        },
+        {
+          "term": "Bây giờ mình sửa bài của anh.",
+          "zh": "現在我們來改你的作業。"
+        },
+        {
+          "term": "Anh muốn thử kem dừa nhưng mà mỗi lần thấy nó thì anh lại không mua.",
+          "zh": "我想試椰子冰淇淋，但每次看到卻又沒買。"
+        },
+        {
+          "term": "Anh đọc lại nha!",
+          "zh": "你再讀一次喔！"
+        },
+        {
+          "term": "Anh quay lại Đài Loan hôm qua.",
+          "zh": "我昨天回到台灣。"
+        },
+        {
+          "term": "Từ \"giáo viên\" nghe giống tên của cầu thủ bóng rổ \"Yao Ming\", thú vị.",
+          "zh": "「giáo viên」這個字聽起來像籃球員姚明的名字，很有趣。"
+        },
+        {
+          "term": "Hôm nay lướt sóng dù khó hơn lần trước.",
+          "zh": "今天風箏衝浪比上次難。"
+        },
+        {
+          "term": "Anh học một kỹ thuật mới.",
+          "zh": "我學了一個新技巧。"
+        },
+        {
+          "term": "Anh muốn ở Mũi Né lâu hơn nhưng mà tuần tới trời ít gió.",
+          "zh": "我想在美奈待久一點，但下週風不大。"
+        },
+        {
+          "term": "Anh muốn ở Mũi Né lâu hơn nhưng mà từ ngày mai trời ít gió.",
+          "zh": "我想在美奈待久一點，但從明天起風不大。"
+        },
+        {
+          "term": "Anh thích đi bảo tàng không?",
+          "zh": "你喜歡去博物館嗎？"
+        },
+        {
+          "term": "Ở Mũi Né anh tự làm cà phê mỗi sáng.",
+          "zh": "在美奈我每天早上自己泡咖啡。"
+        },
+        {
+          "term": "Cà phê hạt này anh mua ở Every Half ở Sài Gòn.",
+          "zh": "這咖啡豆是我在西貢的 Every Half 買的。"
+        },
+        {
+          "term": "Homestay này ở đường Nguyễn Đình Chiểu.",
+          "zh": "這間民宿在阮廷沼路上。"
+        },
+        {
+          "term": "Đường này có nhiều quán ăn, tiệm mát-xa và khách sạn.",
+          "zh": "這條路有很多餐廳、按摩店和飯店。"
+        },
+        {
+          "term": "Gần đây ở Mũi Né không nóng nên là anh có thể đi bộ tới biển.",
+          "zh": "最近美奈不熱，所以我可以走路去海邊。"
+        },
+        {
+          "term": "Đặc sản Mũi Né là hải sản, anh ăn nhiều hải sản ví dụ cá, mực, ghẹ và nghêu.",
+          "zh": "美奈的特產是海鮮，我吃了很多海鮮，例如魚、魷魚、花蟹和蛤蜊。"
+        },
+        {
+          "term": "Ngày hôm sau, sau khi ăn ghẹ, anh bị đau chân.",
+          "zh": "隔天，吃完花蟹後，我腳痛。"
+        }
+      ]
+    },
+    {
+      "id": "newwords-id-20261207",
+      "lang": "id",
+      "group": "20261207",
+      "title": "7 Dec 新單字",
+      "items": [
+        {
+          "term": "meskipun",
+          "zh": "雖然；即使"
+        },
+        {
+          "term": "walaupun",
+          "zh": "雖然（同 meskipun）"
+        },
+        {
+          "term": "meski",
+          "zh": "雖然（meskipun 的短說）"
+        },
+        {
+          "term": "walau",
+          "zh": "雖然（walaupun 的短說）"
+        },
+        {
+          "term": "beli",
+          "zh": "買"
+        },
+        {
+          "term": "kerja",
+          "zh": "工作"
+        },
+        {
+          "term": "tiket",
+          "zh": "票"
+        },
+        {
+          "term": "lokal",
+          "zh": "當地的"
+        },
+        {
+          "term": "jalan-jalan",
+          "zh": "出去玩；逛逛"
+        },
+        {
+          "term": "sana",
+          "zh": "那裡"
+        },
+        {
+          "term": "perut",
+          "zh": "肚子"
+        },
+        {
+          "term": "berat badan",
+          "zh": "體重"
+        },
+        {
+          "term": "turunin berat badan",
+          "zh": "減重（口語，正式說法 menurunkan berat badan）"
+        },
+        {
+          "term": "mentah",
+          "zh": "生的（沒煮過）"
+        },
+        {
+          "term": "langit",
+          "zh": "天空"
+        },
+        {
+          "term": "gelap",
+          "zh": "暗；黑暗"
+        },
+        {
+          "term": "cahaya",
+          "zh": "光"
+        },
+        {
+          "term": "cahaya matahari",
+          "zh": "陽光"
+        },
+        {
+          "term": "jaket",
+          "zh": "外套；夾克"
+        },
+        {
+          "term": "akhirnya",
+          "zh": "終於"
+        },
+        {
+          "term": "tiduran",
+          "zh": "躺著"
+        },
+        {
+          "term": "terjangkau",
+          "zh": "（價格）負擔得起"
+        },
+        {
+          "term": "kereta api",
+          "zh": "火車"
+        },
+        {
+          "term": "Jepang",
+          "zh": "日本"
+        },
+        {
+          "term": "lebih dari",
+          "zh": "超過；多於"
+        },
+        {
+          "term": "tanpa visa",
+          "zh": "免簽"
+        },
+        {
+          "term": "halal",
+          "zh": "清真（可以吃的）"
+        },
+        {
+          "term": "haram",
+          "zh": "禁止的（不能吃的）"
+        },
+        {
+          "term": "bule",
+          "zh": "外國人（通常指白人）"
+        },
+        {
+          "term": "ekonomi",
+          "zh": "經濟"
+        },
+        {
+          "term": "bahasa tubuh",
+          "zh": "肢體語言"
+        },
+        {
+          "term": "agak",
+          "zh": "有點；稍微"
+        },
+        {
+          "term": "Meskipun capek, saya masih masak makan malam.",
+          "zh": "雖然很累，我還是煮了晚餐。"
+        }
+      ]
+    },
+    {
+      "id": "newwords-vi-20261207",
+      "lang": "vi",
+      "group": "20261207",
+      "title": "7 Dec 新單字",
+      "items": [
+        {
+          "term": "đường đi",
+          "zh": "一路上、路途"
+        },
+        {
+          "term": "dằn",
+          "zh": "顛簸"
+        },
+        {
+          "term": "trên",
+          "zh": "在…上"
+        },
+        {
+          "term": "trên xe",
+          "zh": "在車上"
+        },
+        {
+          "term": "ngủ trên xe",
+          "zh": "在車上睡覺"
+        },
+        {
+          "term": "mét",
+          "zh": "公尺"
+        },
+        {
+          "term": "một trăm",
+          "zh": "一百"
+        },
+        {
+          "term": "một trăm hai",
+          "zh": "一百二（120）"
+        },
+        {
+          "term": "tư",
+          "zh": "四（口語，用在數字裡）"
+        },
+        {
+          "term": "hai trăm tư",
+          "zh": "兩百四（240）"
+        },
+        {
+          "term": "nằm",
+          "zh": "躺"
+        },
+        {
+          "term": "bãi",
+          "zh": "灘、場地"
+        },
+        {
+          "term": "bãi biển",
+          "zh": "海灘"
+        },
+        {
+          "term": "tôm",
+          "zh": "蝦"
+        },
+        {
+          "term": "heo",
+          "zh": "豬"
+        },
+        {
+          "term": "thập cẩm",
+          "zh": "綜合、什錦"
+        },
+        {
+          "term": "mắm nêm",
+          "zh": "發酵魚醬（很臭）"
+        },
+        {
+          "term": "loại",
+          "zh": "種類"
+        },
+        {
+          "term": "loại nào",
+          "zh": "哪一種"
+        },
+        {
+          "term": "màu đỏ",
+          "zh": "紅色"
+        },
+        {
+          "term": "tiện",
+          "zh": "方便"
+        },
+        {
+          "term": "lẩu",
+          "zh": "火鍋"
+        },
+        {
+          "term": "khách",
+          "zh": "客人"
+        },
+        {
+          "term": "sứa",
+          "zh": "水母"
+        },
+        {
+          "term": "Đường đi đẹp không?",
+          "zh": "一路上漂亮嗎？"
+        },
+        {
+          "term": "Đẹp nhưng mà dằn.",
+          "zh": "漂亮但是很顛。"
+        },
+        {
+          "term": "Anh có ngủ trên xe không?",
+          "zh": "你在車上有睡覺嗎？"
+        },
+        {
+          "term": "Chỉ 100 mét thôi.",
+          "zh": "只有一百公尺而已。"
+        },
+        {
+          "term": "Phòng lớn hơn.",
+          "zh": "房間比較大。"
+        },
+        {
+          "term": "Nằm trên bãi biển.",
+          "zh": "躺在海灘上。"
+        },
+        {
+          "term": "Giống Đà Lạt.",
+          "zh": "像大叻一樣。"
+        },
+        {
+          "term": "Có 2 loại nước mắm.",
+          "zh": "有兩種魚露。"
+        },
+        {
+          "term": "Haidilao Sài Gòn có nhiều khách hơn Haidilao Nha Trang.",
+          "zh": "西貢的海底撈比芽莊的客人多。"
+        },
+        {
+          "term": "Anh thấy quán đó sao?",
+          "zh": "你覺得那間店怎麼樣？"
+        }
+      ]
+    },
+    {
+      "id": "newwords-id-20261209",
+      "lang": "id",
+      "group": "20261209",
+      "title": "9 Dec 新單字",
+      "items": [
+        {
+          "term": "tertarik",
+          "zh": "感興趣"
+        },
+        {
+          "term": "sejarah",
+          "zh": "歷史"
+        },
+        {
+          "term": "memotret",
+          "zh": "拍照"
+        },
+        {
+          "term": "sepeda motor",
+          "zh": "機車"
+        },
+        {
+          "term": "berenang",
+          "zh": "游泳"
+        },
+        {
+          "term": "badai",
+          "zh": "暴風雨"
+        },
+        {
+          "term": "sepak bola",
+          "zh": "足球"
+        },
+        {
+          "term": "budaya",
+          "zh": "文化"
+        },
+        {
+          "term": "acara",
+          "zh": "活動；節目"
+        },
+        {
+          "term": "pelajaran",
+          "zh": "課程；一課"
+        },
+        {
+          "term": "terlihat",
+          "zh": "看起來；可看見"
+        },
+        {
+          "term": "hobi",
+          "zh": "嗜好"
+        },
+        {
+          "term": "membantu",
+          "zh": "幫助"
+        },
+        {
+          "term": "mencoba",
+          "zh": "嘗試"
+        },
+        {
+          "term": "akhir pekan",
+          "zh": "週末"
+        },
+        {
+          "term": "hidangan",
+          "zh": "菜餚；一道菜"
+        },
+        {
+          "term": "berbeda",
+          "zh": "不同"
+        },
+        {
+          "term": "daerah",
+          "zh": "地區"
+        },
+        {
+          "term": "masa depan",
+          "zh": "未來"
+        },
+        {
+          "term": "Dia tertarik sama sejarah.",
+          "zh": "他對歷史感興趣。"
+        },
+        {
+          "term": "Musik itu menarik.",
+          "zh": "音樂很有趣。"
+        },
+        {
+          "term": "Buku ini lebih menarik daripada buku itu.",
+          "zh": "這本書比那本書有趣。"
+        },
+        {
+          "term": "Jangan keluar saat hujan.",
+          "zh": "下雨時別出門。"
+        },
+        {
+          "term": "Jangan lupa membawa payung.",
+          "zh": "別忘了帶傘。"
+        }
+      ]
+    },
+    {
+      "id": "newwords-id-20261209b",
+      "lang": "id",
+      "group": "20261209",
+      "title": "9 Dec 新單字（課後補充）",
+      "items": [
+        {
+          "term": "usus",
+          "zh": "腸子"
+        },
+        {
+          "term": "ceker ayam",
+          "zh": "雞腳"
+        },
+        {
+          "term": "durian",
+          "zh": "榴槤"
+        },
+        {
+          "term": "satu kali",
+          "zh": "一次"
+        },
+        {
+          "term": "kutipan",
+          "zh": "引文；語錄"
+        },
+        {
+          "term": "puasa intermiten",
+          "zh": "間歇性斷食"
+        },
+        {
+          "term": "hewan",
+          "zh": "動物"
+        },
+        {
+          "term": "kelihatan",
+          "zh": "看起來"
+        },
+        {
+          "term": "jenis",
+          "zh": "種類"
+        },
+        {
+          "term": "bersatu",
+          "zh": "團結"
+        },
+        {
+          "term": "suku",
+          "zh": "族群"
+        },
+        {
+          "term": "etnis",
+          "zh": "族裔"
+        },
+        {
+          "term": "aksen",
+          "zh": "口音"
+        },
+        {
+          "term": "Betawi",
+          "zh": "雅加達的貝塔維族"
+        },
+        {
+          "term": "aktivitas",
+          "zh": "活動"
+        },
+        {
+          "term": "topi",
+          "zh": "帽子"
+        },
+        {
+          "term": "harap",
+          "zh": "希望"
+        },
+        {
+          "term": "kayak",
+          "zh": "像；如同（口語）"
+        },
+        {
+          "term": "Rasanya kayak apa?",
+          "zh": "吃起來是什麼味道？"
+        },
+        {
+          "term": "Makanan itu kelihatan menarik.",
+          "zh": "那道菜看起來很吸引人。"
+        }
+      ]
+    },
+    {
+      "id": "newwords-vi-shots-20261211",
+      "lang": "vi",
+      "group": "20261211",
+      "title": "11 Dec 截圖新單字",
+      "items": [
+        {
+          "term": "hủ tiếu",
+          "zh": "粿條湯（南部河粉）"
+        },
+        {
+          "term": "bánh tráng",
+          "zh": "米紙"
+        },
+        {
+          "term": "mì Quảng",
+          "zh": "廣南麵（峴港招牌）"
+        },
+        {
+          "term": "bánh tráng cuốn thịt heo",
+          "zh": "豬肉米紙捲"
+        }
+      ]
+    },
+    {
+      "id": "clear-en-20261213",
+      "lang": "en",
+      "op": "clear",
+      "title": "清空英文卡，改放每日口說卡住的句子"
+    },
+    {
+      "id": "speak-stuck-20261213",
+      "lang": "en",
+      "group": "20261213",
+      "title": "2026-12-13 口說卡住的句子",
+      "items": [
+        {
+          "term": "Does this happen in other countries too?",
+          "zh": "別的國家也會這樣嗎？"
+        },
+        {
+          "term": "Then you go to another city by domestic flight or bus.",
+          "zh": "然後你搭國內線或巴士去另一個城市"
+        },
+        {
+          "term": "Maybe Hanoi has four seasons.",
+          "zh": "河內可能有四季"
+        },
+        {
+          "term": "They give you vegetables on the side. You can put them into the soup.",
+          "zh": "他們會另外給你一盤菜，可以放進湯裡"
+        },
+        {
+          "term": "Yeah, but cooked is good too. If you cook it, it's delicious.",
+          "zh": "對，但煮熟的也好吃"
+        },
+        {
+          "term": "I forgot what it's called. I went to Hokkaido.",
+          "zh": "我忘記那裡叫什麼了。我去了北海道"
+        },
+        {
+          "term": "There are a lot of white people there.",
+          "zh": "那裡有很多白人"
+        }
+      ],
+      "auto": true
+    },
+    {
+      "id": "newwords-id-20261214",
+      "lang": "id",
+      "group": "20261214",
+      "title": "14 Dec 新單字",
+      "items": [
+        {
+          "term": "satu setengah jam",
+          "zh": "一個半小時"
+        },
+        {
+          "term": "ingat",
+          "zh": "記得"
+        },
+        {
+          "term": "kali lalu",
+          "zh": "上一次"
+        },
+        {
+          "term": "terakhir",
+          "zh": "最後的、最近一次的"
+        },
+        {
+          "term": "cek kesehatan",
+          "zh": "健康檢查"
+        },
+        {
+          "term": "kesehatan",
+          "zh": "健康"
+        },
+        {
+          "term": "kamar tidur",
+          "zh": "臥室"
+        },
+        {
+          "term": "lantai",
+          "zh": "地板、樓層"
+        },
+        {
+          "term": "langit-langit",
+          "zh": "天花板"
+        },
+        {
+          "term": "sunscreen",
+          "zh": "防曬乳"
+        },
+        {
+          "term": "jas hujan",
+          "zh": "雨衣"
+        },
+        {
+          "term": "selama",
+          "zh": "在……期間、持續……"
+        },
+        {
+          "term": "ambil foto",
+          "zh": "拍照"
+        },
+        {
+          "term": "cuaca buruk",
+          "zh": "壞天氣"
+        },
+        {
+          "term": "buruk",
+          "zh": "糟糕的、差的"
+        },
+        {
+          "term": "kalo engga",
+          "zh": "不然、否則（口語，kalau tidak）"
+        },
+        {
+          "term": "seafood",
+          "zh": "海鮮"
+        },
+        {
+          "term": "asam urat",
+          "zh": "尿酸，口語也指痛風"
+        },
+        {
+          "term": "asam",
+          "zh": "酸的、酸"
+        },
+        {
+          "term": "urat",
+          "zh": "筋、血管"
+        },
+        {
+          "term": "habisin",
+          "zh": "花光、用完（口語）"
+        },
+        {
+          "term": "tiap bulan",
+          "zh": "每個月"
+        },
+        {
+          "term": "peduli",
+          "zh": "在乎、關心"
+        },
+        {
+          "term": "nabung",
+          "zh": "存錢（口語，menabung）"
+        },
+        {
+          "term": "investasi",
+          "zh": "投資"
+        },
+        {
+          "term": "pensiun",
+          "zh": "退休"
+        },
+        {
+          "term": "uang pensiun",
+          "zh": "退休金"
+        },
+        {
+          "term": "emas",
+          "zh": "黃金"
+        },
+        {
+          "term": "bijaksana",
+          "zh": "明智的、有智慧的"
+        },
+        {
+          "term": "Jangan makan terlalu banyak seafood, kalo engga bisa asam urat.",
+          "zh": "別吃太多海鮮，不然可能會痛風。"
+        }
+      ]
+    },
+    {
+      "id": "newwords-vi-20261215",
+      "lang": "vi",
+      "group": "20261215",
+      "title": "15 Dec 新單字",
+      "items": [
+        {
+          "term": "vẫn",
+          "zh": "還、仍然"
+        },
+        {
+          "term": "chỉ ... thôi",
+          "zh": "只……而已"
+        },
+        {
+          "term": "bị ho",
+          "zh": "咳嗽（生病）"
+        },
+        {
+          "term": "ho",
+          "zh": "咳嗽"
+        },
+        {
+          "term": "về lại",
+          "zh": "回到（回原本住的地方）"
+        },
+        {
+          "term": "rất mạnh",
+          "zh": "很強"
+        },
+        {
+          "term": "làm gì",
+          "zh": "做什麼"
+        },
+        {
+          "term": "giường",
+          "zh": "床"
+        },
+        {
+          "term": "dưới",
+          "zh": "下面、在……下"
+        },
+        {
+          "term": "giường trên",
+          "zh": "上鋪"
+        },
+        {
+          "term": "giường dưới",
+          "zh": "下鋪"
+        },
+        {
+          "term": "đặt",
+          "zh": "預訂"
+        },
+        {
+          "term": "nhà xe",
+          "zh": "巴士公司、巴士站點"
+        },
+        {
+          "term": "vé xe",
+          "zh": "車票"
+        },
+        {
+          "term": "số mấy",
+          "zh": "幾號"
+        },
+        {
+          "term": "chạy",
+          "zh": "跑；（車）開"
+        },
+        {
+          "term": "họ",
+          "zh": "他們"
+        },
+        {
+          "term": "không nói gì hết",
+          "zh": "什麼都沒說"
+        },
+        {
+          "term": "tới sớm",
+          "zh": "早到"
+        },
+        {
+          "term": "miễn phí",
+          "zh": "免費"
+        },
+        {
+          "term": "nữ",
+          "zh": "女"
+        },
+        {
+          "term": "nhà vệ sinh nam",
+          "zh": "男廁"
+        },
+        {
+          "term": "mấy",
+          "zh": "幾（個）"
+        },
+        {
+          "term": "mấy tiếng",
+          "zh": "幾個小時"
+        },
+        {
+          "term": "cuộc họp",
+          "zh": "會議"
+        },
+        {
+          "term": "họp",
+          "zh": "開會"
+        },
+        {
+          "term": "vào",
+          "zh": "進；到……裡"
+        },
+        {
+          "term": "thêm ... vào ...",
+          "zh": "把……加進……"
+        },
+        {
+          "term": "hạt chia",
+          "zh": "奇亞籽"
+        },
+        {
+          "term": "có thời gian",
+          "zh": "有時間"
+        },
+        {
+          "term": "còn thời gian",
+          "zh": "還有時間"
+        },
+        {
+          "term": "an toàn",
+          "zh": "安全"
+        },
+        {
+          "term": "Anh về lại Sài Gòn rồi.",
+          "zh": "我回到西貢了。"
+        },
+        {
+          "term": "Chiều nay anh sẽ quay lại Mũi Né.",
+          "zh": "今天下午我會回去美奈。"
+        },
+        {
+          "term": "Gió rất mạnh.",
+          "zh": "風很大。"
+        },
+        {
+          "term": "Chiều nay anh sẽ đi xe gì?",
+          "zh": "今天下午你要搭哪家的車？"
+        },
+        {
+          "term": "Lần trước anh cũng đi xe này.",
+          "zh": "上次我也是搭這家的車。"
+        },
+        {
+          "term": "Anh làm gì trên xe?",
+          "zh": "你在車上做什麼？"
+        },
+        {
+          "term": "Thỉnh thoảng anh dùng điện thoại hay máy tính.",
+          "zh": "有時候我用手機或電腦。"
+        },
+        {
+          "term": "Giường số mấy?",
+          "zh": "幾號床？"
+        },
+        {
+          "term": "Chiều nay mấy giờ xe chạy?",
+          "zh": "今天下午幾點發車？"
+        },
+        {
+          "term": "Anh phải tới nhà xe mấy giờ?",
+          "zh": "我得幾點到巴士站點？"
+        },
+        {
+          "term": "Họ không nói gì hết.",
+          "zh": "他們什麼都沒說。"
+        },
+        {
+          "term": "Họ thường nói phải tới sớm 15 phút.",
+          "zh": "他們通常說要提早 15 分鐘到。"
+        },
+        {
+          "term": "Họ cho nước miễn phí.",
+          "zh": "他們送免費的水。"
+        },
+        {
+          "term": "Nhà vệ sinh nam ở đây đúng không?",
+          "zh": "男廁在這裡，對嗎？"
+        },
+        {
+          "term": "Mấy tiếng rồi?",
+          "zh": "已經幾個小時了？"
+        },
+        {
+          "term": "Khách sạn cách nhà xe xa không?",
+          "zh": "飯店離巴士站點遠嗎？"
+        },
+        {
+          "term": "Khách sạn gần nhà xe.",
+          "zh": "飯店在巴士站點附近。"
+        },
+        {
+          "term": "Anh mua yến mạch này ở siêu thị ở Nha Trang.",
+          "zh": "這個燕麥是我在芽莊的超市買的。"
+        },
+        {
+          "term": "Anh có thêm gì vào yến mạch không?",
+          "zh": "你有在燕麥裡加什麼嗎？"
+        },
+        {
+          "term": "Anh ăn trưa chưa?",
+          "zh": "你吃午餐了沒？"
+        },
+        {
+          "term": "Chắc là sau cuộc họp, nếu còn thời gian thì anh sẽ ăn trưa.",
+          "zh": "大概開完會後，如果還有時間，我會吃午餐。"
+        }
+      ]
+    },
+    {
+      "id": "newwords-id-20261216",
+      "lang": "id",
+      "group": "20261216",
+      "title": "16 Dec 新單字",
+      "items": [
+        {
+          "term": "kali ini",
+          "zh": "這次"
+        },
+        {
+          "term": "konfirmasi",
+          "zh": "確認"
+        },
+        {
+          "term": "jalan utama",
+          "zh": "大馬路、主要道路"
+        },
+        {
+          "term": "strategis",
+          "zh": "地點好、位置方便（strategic）"
+        },
+        {
+          "term": "lokasi",
+          "zh": "地點、位置"
+        },
+        {
+          "term": "hamil",
+          "zh": "懷孕"
+        },
+        {
+          "term": "melahirkan",
+          "zh": "生小孩、分娩"
+        },
+        {
+          "term": "merah muda",
+          "zh": "粉紅色"
+        },
+        {
+          "term": "coklat",
+          "zh": "咖啡色、棕色（也是巧克力）"
+        },
+        {
+          "term": "abu-abu",
+          "zh": "灰色"
+        },
+        {
+          "term": "merah tua",
+          "zh": "深紅色（顏色＋tua＝深色）"
+        },
+        {
+          "term": "biru tua",
+          "zh": "深藍色"
+        },
+        {
+          "term": "air terjun",
+          "zh": "瀑布"
+        },
+        {
+          "term": "penyu",
+          "zh": "海龜"
+        },
+        {
+          "term": "kura-kura",
+          "zh": "陸龜、烏龜"
+        },
+        {
+          "term": "tradisional",
+          "zh": "傳統的"
+        },
+        {
+          "term": "pasar tradisional",
+          "zh": "傳統市場"
+        },
+        {
+          "term": "kira-kira",
+          "zh": "大約"
+        },
+        {
+          "term": "pemandangan",
+          "zh": "風景、景色"
+        },
+        {
+          "term": "termasuk",
+          "zh": "包括"
+        },
+        {
+          "term": "gantiin",
+          "zh": "取代（口語，menggantikan）"
+        },
+        {
+          "term": "perusahaan",
+          "zh": "公司"
+        },
+        {
+          "term": "perang",
+          "zh": "戰爭"
+        },
+        {
+          "term": "kelas berikutnya",
+          "zh": "下一堂課"
+        },
+        {
+          "term": "Saya dengar orang di sana ramah.",
+          "zh": "我聽說那裡的人很友善。"
+        },
+        {
+          "term": "Saya dengar kami harus booking hotel lebih awal.",
+          "zh": "我聽說我們得早點訂飯店。"
+        },
+        {
+          "term": "Saya dengar stock market engga bagus akhir-akhir ini.",
+          "zh": "我聽說股市最近不太好。"
+        }
+      ]
+    },
+    {
+      "id": "newwords-id-20261216b",
+      "lang": "id",
+      "group": "20261216",
+      "title": "16 Dec 新單字（補充）",
+      "items": [
+        {
+          "term": "menginap",
+          "zh": "住宿、過夜"
+        },
+        {
+          "term": "ombak",
+          "zh": "海浪"
+        },
+        {
+          "term": "turun",
+          "zh": "下降、往下走"
+        },
+        {
+          "term": "oren",
+          "zh": "橘色（口語，也說 oranye）"
+        },
+        {
+          "term": "ungu",
+          "zh": "紫色"
+        },
+        {
+          "term": "cocok",
+          "zh": "合適、合得來"
+        },
+        {
+          "term": "sewa",
+          "zh": "租、租金"
+        },
+        {
+          "term": "berangkat",
+          "zh": "出發、動身"
+        },
+        {
+          "term": "danau",
+          "zh": "湖泊"
+        },
+        {
+          "term": "alam",
+          "zh": "大自然"
+        },
+        {
+          "term": "khawatir",
+          "zh": "擔心"
+        },
+        {
+          "term": "berhenti",
+          "zh": "停下、停止"
+        },
+        {
+          "term": "menjadi",
+          "zh": "成為、變成（比 jadi 正式）"
+        },
+        {
+          "term": "ketika",
+          "zh": "當⋯⋯的時候"
+        },
+        {
+          "term": "tidak sempat",
+          "zh": "來不及、沒時間做某事"
+        },
+        {
+          "term": "percaya diri",
+          "zh": "有自信"
+        },
+        {
+          "term": "hari libur",
+          "zh": "假日、休假日"
+        },
+        {
+          "term": "direnovasi",
+          "zh": "被翻修、經過整修"
+        },
+        {
+          "term": "setelah",
+          "zh": "在⋯⋯之後"
+        },
+        {
+          "term": "sukses",
+          "zh": "成功、有成就"
+        },
+        {
+          "term": "Aku bangun terlambat, jadi aku tidak sempat sarapan.",
+          "zh": "我起晚了，所以來不及吃早餐。"
+        },
+        {
+          "term": "Dia jadi lebih percaya diri sekarang.",
+          "zh": "他現在變得更有自信了。"
+        }
+      ]
+    },
+    {
+      "id": "newwords-vi-shots-20261213",
+      "lang": "vi",
+      "group": "20261213",
+      "title": "13 Dec 截圖新單字",
+      "items": [
+        {
+          "term": "rau xào",
+          "zh": "炒青菜"
+        },
+        {
+          "term": "tái",
+          "zh": "半生（牛肉）"
+        },
+        {
+          "term": "gội đầu",
+          "zh": "洗頭"
+        }
+      ]
+    },
+    {
+      "id": "newwords-vi-20261217",
+      "lang": "vi",
+      "group": "20261217",
+      "title": "17 Dec 新單字",
+      "items": [
+        {
+          "term": "không ngon",
+          "zh": "不好（睡不好／不好吃）"
+        },
+        {
+          "term": "thức khuya",
+          "zh": "熬夜"
+        },
+        {
+          "term": "thức",
+          "zh": "醒著、沒睡"
+        },
+        {
+          "term": "khuya",
+          "zh": "深夜"
+        },
+        {
+          "term": "hẹn hò",
+          "zh": "約會"
+        },
+        {
+          "term": "nhật ký",
+          "zh": "日記"
+        },
+        {
+          "term": "viết",
+          "zh": "寫"
+        },
+        {
+          "term": "viết nhật ký",
+          "zh": "寫日記"
+        },
+        {
+          "term": "những",
+          "zh": "（複數標記）那些"
+        },
+        {
+          "term": "những thứ",
+          "zh": "那些東西"
+        },
+        {
+          "term": "đọc",
+          "zh": "讀"
+        },
+        {
+          "term": "cho ý kiến",
+          "zh": "給意見"
+        },
+        {
+          "term": "đều",
+          "zh": "都"
+        },
+        {
+          "term": "phí",
+          "zh": "費用"
+        },
+        {
+          "term": "có phí",
+          "zh": "要付費"
+        },
+        {
+          "term": "đô",
+          "zh": "美元"
+        },
+        {
+          "term": "giúp",
+          "zh": "幫忙"
+        },
+        {
+          "term": "bận hơn",
+          "zh": "比較忙"
+        },
+        {
+          "term": "làm thêm",
+          "zh": "再多做（一些）"
+        },
+        {
+          "term": "vui",
+          "zh": "好玩、開心"
+        },
+        {
+          "term": "ngày càng",
+          "zh": "越來越"
+        },
+        {
+          "term": "ngoại ngữ",
+          "zh": "外語"
+        },
+        {
+          "term": "tương lai",
+          "zh": "未來"
+        },
+        {
+          "term": "trong tương lai",
+          "zh": "在未來"
+        },
+        {
+          "term": "trả lời",
+          "zh": "回答"
+        },
+        {
+          "term": "câu trả lời",
+          "zh": "答案"
+        },
+        {
+          "term": "câu hỏi",
+          "zh": "問題"
+        },
+        {
+          "term": "độc",
+          "zh": "毒"
+        },
+        {
+          "term": "nghe rồi",
+          "zh": "聽到了"
+        },
+        {
+          "term": "nhạc",
+          "zh": "音樂"
+        },
+        {
+          "term": "nghe nhạc",
+          "zh": "聽音樂"
+        },
+        {
+          "term": "ký tên",
+          "zh": "簽名"
+        },
+        {
+          "term": "loại nhạc",
+          "zh": "音樂類型"
+        },
+        {
+          "term": "phim",
+          "zh": "電影"
+        },
+        {
+          "term": "nhạc phim",
+          "zh": "電影配樂"
+        },
+        {
+          "term": "ngắn",
+          "zh": "短"
+        },
+        {
+          "term": "chán",
+          "zh": "無聊"
+        },
+        {
+          "term": "Hôm qua anh ngủ không ngon.",
+          "zh": "昨天我睡得不好。"
+        },
+        {
+          "term": "Một giờ hay hai giờ sáng.",
+          "zh": "凌晨一點或兩點。"
+        },
+        {
+          "term": "Mỗi tối anh hẹn hò với AI.",
+          "zh": "每天晚上我跟 AI 約會。"
+        },
+        {
+          "term": "Anh viết nhật ký mỗi ngày.",
+          "zh": "我每天寫日記。"
+        },
+        {
+          "term": "Anh nói AI đọc nhật ký của anh và cho ý kiến về những thứ anh viết.",
+          "zh": "我叫 AI 讀我的日記，對我寫的東西給意見。"
+        },
+        {
+          "term": "Những homestay ở đây rẻ và đẹp.",
+          "zh": "這裡的民宿又便宜又漂亮。"
+        },
+        {
+          "term": "Những người tới đây đều rất thích bánh này.",
+          "zh": "來這裡的人都很喜歡這個餅。"
+        },
+        {
+          "term": "100 đô 1 tháng hả?",
+          "zh": "一個月 100 美元喔？"
+        },
+        {
+          "term": "Anh cần dùng nhiều hơn.",
+          "zh": "我需要用更多。"
+        },
+        {
+          "term": "Anh sẽ tiếp tục làm thêm một chút sau khi học tiếng Việt.",
+          "zh": "學完越南文以後，我會繼續再做一點。"
+        },
+        {
+          "term": "Làm với AI rất vui.",
+          "zh": "跟 AI 一起做很好玩。"
+        },
+        {
+          "term": "AI ngày càng thông minh.",
+          "zh": "AI 越來越聰明。"
+        },
+        {
+          "term": "Trong tương lai, anh nghĩ là con người cần học ngoại ngữ không?",
+          "zh": "你覺得未來人類還需要學外語嗎？"
+        },
+        {
+          "term": "Nếu AI trả lời nhanh chắc là con người không cần học ngoại ngữ.",
+          "zh": "如果 AI 回答得很快，人類大概就不需要學外語了。"
+        },
+        {
+          "term": "Em cũng nghĩ vậy.",
+          "zh": "我也這麼想。"
+        },
+        {
+          "term": "Em thích coi phim.",
+          "zh": "我喜歡看電影。"
+        },
+        {
+          "term": "Em thích nghe nhạc phim.",
+          "zh": "我喜歡聽電影配樂。"
+        }
+      ]
+    },
+    {
+      "id": "speak-stuck-20261219",
+      "lang": "en",
+      "group": "20261219",
+      "title": "2026-12-19 口說卡住的句子",
+      "auto": true,
+      "items": [
+        {
+          "term": "I upgraded my plan because I use it a lot.",
+          "zh": "我升級了方案，因為我用得很多。"
+        }
+      ]
+    },
+    {
+      "id": "newwords-id-20261221",
+      "lang": "id",
+      "group": "20261221",
+      "title": "21 Dec 新單字",
+      "items": [
+        {
+          "term": "sama di sini",
+          "zh": "我也是（這裡也一樣）"
+        },
+        {
+          "term": "sejak kapan",
+          "zh": "從什麼時候開始（＝dari kapan）"
+        },
+        {
+          "term": "sampai kapan",
+          "zh": "到什麼時候"
+        },
+        {
+          "term": "bahaya",
+          "zh": "危險"
+        },
+        {
+          "term": "tadi siang",
+          "zh": "今天中午（剛剛那個中午）"
+        },
+        {
+          "term": "batuk",
+          "zh": "咳嗽"
+        },
+        {
+          "term": "terbang",
+          "zh": "飛、搭飛機"
+        },
+        {
+          "term": "rumit",
+          "zh": "複雜（＝kompleks）"
+        },
+        {
+          "term": "dua hari pertama",
+          "zh": "頭兩天"
+        },
+        {
+          "term": "pasar malam",
+          "zh": "夜市"
+        },
+        {
+          "term": "lumba-lumba",
+          "zh": "海豚"
+        },
+        {
+          "term": "monyet",
+          "zh": "猴子"
+        },
+        {
+          "term": "langsung",
+          "zh": "直接（pesawat langsung＝直飛班機）"
+        },
+        {
+          "term": "jernih",
+          "zh": "清澈"
+        },
+        {
+          "term": "pelabuhan",
+          "zh": "港口"
+        },
+        {
+          "term": "dibuat dari",
+          "zh": "用⋯⋯做的"
+        },
+        {
+          "term": "jual",
+          "zh": "賣"
+        },
+        {
+          "term": "kain",
+          "zh": "布"
+        },
+        {
+          "term": "pagi-pagi",
+          "zh": "一大早"
+        },
+        {
+          "term": "merayakan",
+          "zh": "慶祝"
+        },
+        {
+          "term": "kesempatan",
+          "zh": "機會（ambil kesempatan＝把握機會）"
+        },
+        {
+          "term": "Imlek",
+          "zh": "農曆新年"
+        },
+        {
+          "term": "penasaran",
+          "zh": "好奇、想知道"
+        },
+        {
+          "term": "semoga",
+          "zh": "希望、但願"
+        },
+        {
+          "term": "kayaknya",
+          "zh": "好像、看起來（口語）"
+        },
+        {
+          "term": "pabrik",
+          "zh": "工廠"
+        },
+        {
+          "term": "tidak stabil",
+          "zh": "不穩定"
+        },
+        {
+          "term": "bertahan",
+          "zh": "撐下去、熬過"
+        },
+        {
+          "term": "sekurang-kurangnya",
+          "zh": "至少"
+        },
+        {
+          "term": "terjadi",
+          "zh": "發生"
+        },
+        {
+          "term": "tengah malam",
+          "zh": "半夜、午夜"
+        },
+        {
+          "term": "berubah",
+          "zh": "改變、變化"
+        },
+        {
+          "term": "istimewa",
+          "zh": "特別的"
+        },
+        {
+          "term": "Katanya makanan ini dibuat dari ikan.",
+          "zh": "聽說這道菜是用魚做的。"
+        },
+        {
+          "term": "Katanya tahun depan banyak orang harus ganti kerja.",
+          "zh": "聽說明年很多人得換工作。"
+        },
+        {
+          "term": "Kamu tahu dari mana?",
+          "zh": "你從哪裡知道的？"
+        },
+        {
+          "term": "Siapa yang bilang?",
+          "zh": "誰說的？"
+        },
+        {
+          "term": "Kayaknya bagus ya.",
+          "zh": "好像很不錯耶。"
+        },
+        {
+          "term": "Semoga benar ya.",
+          "zh": "希望是真的。"
+        }
+      ]
+    },
+    {
+      "id": "newwords-vi-ob-20261217-202612230857",
+      "lang": "vi",
+      "group": "20261217",
+      "title": "12/17 精華筆記加卡",
+      "items": [
+        {
+          "term": "ngủ không ngon",
+          "zh": "睡不好"
+        },
+        {
+          "term": "Anh thức khuya coi phim đúng không?",
+          "zh": "你熬夜看電影，對嗎？"
+        },
+        {
+          "term": "Anh làm nhiều thứ với AI.",
+          "zh": "我用 AI 做很多事"
+        },
+        {
+          "term": "những cái",
+          "zh": "那些（東西）"
+        },
+        {
+          "term": "nhanh hơn",
+          "zh": "更快"
+        },
+        {
+          "term": "nhiều thời gian hơn",
+          "zh": "更多時間"
+        },
+        {
+          "term": "AI giúp anh làm nhanh hơn.",
+          "zh": "AI 幫我做得更快"
+        },
+        {
+          "term": "AI giúp anh có nhiều thời gian hơn.",
+          "zh": "AI 讓我有更多時間"
+        },
+        {
+          "term": "AI trả lời rất nhanh.",
+          "zh": "AI 回答得很快"
+        },
+        {
+          "term": "làm với AI",
+          "zh": "跟 AI 一起做"
+        },
+        {
+          "term": "một năm rồi",
+          "zh": "一年了"
+        },
+        {
+          "term": "Bình thường em không nghe nhạc.",
+          "zh": "我平常不聽音樂"
+        },
+        {
+          "term": "Em thích nhìn những cái này. Rất là đẹp.",
+          "zh": "我喜歡看這些東西，很漂亮"
+        },
+        {
+          "term": "Mình học xong rồi.",
+          "zh": "我們學完了"
+        }
+      ]
+    },
+    {
+      "id": "newwords-id-20261223",
+      "lang": "id",
+      "group": "20261223",
+      "title": "23 Dec 新單字",
+      "items": [
+        {
+          "term": "kali lalu",
+          "zh": "上次"
+        },
+        {
+          "term": "kali ini",
+          "zh": "這次"
+        },
+        {
+          "term": "negara",
+          "zh": "國家"
+        },
+        {
+          "term": "konfirmasi",
+          "zh": "確認"
+        },
+        {
+          "term": "aneh",
+          "zh": "奇怪"
+        },
+        {
+          "term": "darah",
+          "zh": "血"
+        },
+        {
+          "term": "kepiting",
+          "zh": "螃蟹"
+        },
+        {
+          "term": "nangka",
+          "zh": "波羅蜜"
+        },
+        {
+          "term": "susu kental manis",
+          "zh": "煉乳"
+        },
+        {
+          "term": "makanan kaki lima",
+          "zh": "街頭小吃"
+        },
+        {
+          "term": "penjual",
+          "zh": "賣家、小販"
+        },
+        {
+          "term": "pinggir jalan",
+          "zh": "路邊"
+        },
+        {
+          "term": "membeli",
+          "zh": "買（正式）"
+        },
+        {
+          "term": "menjual",
+          "zh": "賣"
+        },
+        {
+          "term": "menggunakan",
+          "zh": "使用"
+        },
+        {
+          "term": "rasa",
+          "zh": "味道"
+        },
+        {
+          "term": "berbeda-beda",
+          "zh": "各種不同的"
+        },
+        {
+          "term": "saus",
+          "zh": "醬料"
+        },
+        {
+          "term": "rempah-rempah",
+          "zh": "香料"
+        },
+        {
+          "term": "tidak pedas",
+          "zh": "不辣"
+        },
+        {
+          "term": "gerobak",
+          "zh": "推車、小販車"
+        },
+        {
+          "term": "gorengan",
+          "zh": "油炸點心"
+        },
+        {
+          "term": "daging",
+          "zh": "肉"
+        },
+        {
+          "term": "daging panggang",
+          "zh": "烤肉"
+        },
+        {
+          "term": "bakar",
+          "zh": "烤、燒烤"
+        },
+        {
+          "term": "Thailand terkenal sama makanan kaki lima yang enak dan murah.",
+          "zh": "泰國以好吃又便宜的街頭小吃聞名。"
+        },
+        {
+          "term": "Banyak penjual makanan pakai gerobak.",
+          "zh": "很多小販用推車賣食物。"
+        },
+        {
+          "term": "Makanan Vietnam sering pakai sayuran segar.",
+          "zh": "越南料理常使用新鮮蔬菜。"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "id": "newwords-vi-20261116",
-   "lang": "vi",
-   "group": "20261116",
-   "title": "16 Nov 新單字",
-   "items": [
-    {
-     "term": "cái gì",
-     "zh": "什麼"
-    },
-    {
-     "term": "dừa xiêm",
-     "zh": "暹羅椰子（小椰子）"
-    },
-    {
-     "term": "rất là",
-     "zh": "非常、很"
-    },
-    {
-     "term": "miền",
-     "zh": "地區、區域"
-    },
-    {
-     "term": "bị",
-     "zh": "遭受（不好的事）"
-    },
-    {
-     "term": "bụng",
-     "zh": "肚子"
-    },
-    {
-     "term": "ở ngoài",
-     "zh": "在外面"
-    },
-    {
-     "term": "vỏ",
-     "zh": "殼、外皮"
-    },
-    {
-     "term": "rẻ hơn nhiều",
-     "zh": "便宜很多"
-    },
-    {
-     "term": "Anh chỉ thấy sầu riêng ở trong siêu thị thôi. Ở ngoài không thấy.",
-     "zh": "我只在超市裡看到榴槤，外面看不到。"
-    }
-   ]
-  },
-  {
-   "id": "newwords-id-20261123",
-   "lang": "id",
-   "group": "20261123",
-   "title": "23 Nov 新單字",
-   "items": [
-    {
-     "term": "setengah jam lalu",
-     "zh": "半小時前"
-    },
-    {
-     "term": "putusin",
-     "zh": "決定（口語，標準說法 memutuskan）"
-    },
-    {
-     "term": "tahun ini",
-     "zh": "今年"
-    },
-    {
-     "term": "hujan deras",
-     "zh": "大雨；下大雨（講義寫 hujan besar）"
-    },
-    {
-     "term": "barang",
-     "zh": "東西；物品"
-    },
-    {
-     "term": "lembap",
-     "zh": "潮濕（講義拼作 lembab）"
-    },
-    {
-     "term": "terdingin",
-     "zh": "最冷的"
-    },
-    {
-     "term": "menikmati",
-     "zh": "享受；欣賞"
-    },
-    {
-     "term": "Kapan cuaca terdingin di kota kamu?",
-     "zh": "你住的城市什麼時候最冷？"
-    },
-    {
-     "term": "Di mana tempat terbaik untuk menikmati cuaca cerah?",
-     "zh": "哪裡最適合享受晴天？"
-    },
-    {
-     "term": "Kamu buat apa waktu cuaca dingin banget?",
-     "zh": "天氣很冷時，你會做什麼？"
-    },
-    {
-     "term": "Kamu lebih suka hujan di pagi atau di sore?",
-     "zh": "你比較喜歡早上下雨還是傍晚下雨？"
-    }
-   ]
-  },
-  {
-   "id": "newwords-id-20261123b",
-   "lang": "id",
-   "group": "20261123",
-   "title": "23 Nov 新單字（補漏）",
-   "items": [
-    {
-     "term": "masker",
-     "zh": "口罩"
-    },
-    {
-     "term": "petani",
-     "zh": "農夫"
-    },
-    {
-     "term": "suhu",
-     "zh": "溫度"
-    },
-    {
-     "term": "kehujanan",
-     "zh": "被雨淋到"
-    },
-    {
-     "term": "main hujan",
-     "zh": "玩雨（＝hujan-hujanan）"
-    },
-    {
-     "term": "di rumah aja",
-     "zh": "就待在家裡"
-    },
-    {
-     "term": "waktu saya kecil",
-     "zh": "我小時候"
-    },
-    {
-     "term": "marahin",
-     "zh": "罵（某人）（口語，marah = 生氣）"
-    },
-    {
-     "term": "Berapa suhu di kota kamu sekarang?",
-     "zh": "你的城市現在幾度？"
-    },
-    {
-     "term": "Kapan terakhir kali kamu kehujanan?",
-     "zh": "你上次被雨淋是什麼時候？"
-    },
-    {
-     "term": "Kamu pernah main di hujan? Kapan?",
-     "zh": "你玩過雨嗎？什麼時候？"
-    },
-    {
-     "term": "Di mana kamu biasanya pergi waktu cuaca panas?",
-     "zh": "天氣熱的時候你通常去哪裡？"
-    }
-   ]
-  },
-  {
-   "id": "newwords-vi-20261123",
-   "lang": "vi",
-   "group": "20261123",
-   "title": "23 Nov 新單字",
-   "items": [
-    {
-     "term": "mực nước biển",
-     "zh": "海平面"
-    },
-    {
-     "term": "buổi tối",
-     "zh": "晚上"
-    },
-    {
-     "term": "độ",
-     "zh": "度（溫度）"
-    },
-    {
-     "term": "xung quanh",
-     "zh": "周圍"
-    },
-    {
-     "term": "cây",
-     "zh": "樹、植物"
-    },
-    {
-     "term": "may mắn",
-     "zh": "幸運"
-    },
-    {
-     "term": "may mắn là",
-     "zh": "幸好、幸運的是"
-    },
-    {
-     "term": "bị mắc mưa",
-     "zh": "被雨淋到"
-    },
-    {
-     "term": "mùa",
-     "zh": "季節"
-    },
-    {
-     "term": "mùa đông",
-     "zh": "冬天"
-    },
-    {
-     "term": "mùa mưa",
-     "zh": "雨季"
-    },
-    {
-     "term": "mùa khô",
-     "zh": "乾季"
-    },
-    {
-     "term": "khô",
-     "zh": "乾"
-    },
-    {
-     "term": "mát",
-     "zh": "涼爽"
-    },
-    {
-     "term": "chiều nay",
-     "zh": "今天下午"
-    },
-    {
-     "term": "bay đi",
-     "zh": "飛往"
-    },
-    {
-     "term": "sân bay",
-     "zh": "機場"
-    },
-    {
-     "term": "máy bay",
-     "zh": "飛機"
-    },
-    {
-     "term": "vé",
-     "zh": "票"
-    },
-    {
-     "term": "vé máy bay",
-     "zh": "機票"
-    },
-    {
-     "term": "xe buýt",
-     "zh": "公車"
-    },
-    {
-     "term": "đêm",
-     "zh": "夜晚"
-    },
-    {
-     "term": "chờ",
-     "zh": "等"
-    },
-    {
-     "term": "ngày mấy",
-     "zh": "幾號"
-    },
-    {
-     "term": "mỗi lần",
-     "zh": "每次"
-    },
-    {
-     "term": "đô Mỹ",
-     "zh": "美金"
-    },
-    {
-     "term": "sai",
-     "zh": "錯"
-    },
-    {
-     "term": "sai tên",
-     "zh": "名字錯了"
-    },
-    {
-     "term": "làm lại",
-     "zh": "重做"
-    },
-    {
-     "term": "kỳ",
-     "zh": "奇怪"
-    },
-    {
-     "term": "Kỳ quá vậy!",
-     "zh": "好奇怪喔！"
-    },
-    {
-     "term": "nghĩa",
-     "zh": "意思"
-    },
-    {
-     "term": "có nghĩa là gì",
-     "zh": "是什麼意思"
-    },
-    {
-     "term": "thầy bói",
-     "zh": "算命師"
-    },
-    {
-     "term": "còn nhỏ",
-     "zh": "小時候"
-    },
-    {
-     "term": "cũ",
-     "zh": "舊的、二手的"
-    },
-    {
-     "term": "tên cũ",
-     "zh": "舊名字"
-    },
-    {
-     "term": "số",
-     "zh": "號碼、數字"
-    },
-    {
-     "term": "nhiều thứ",
-     "zh": "很多東西"
-    },
-    {
-     "term": "Ở Phan Thiết buổi tối 28 độ C.",
-     "zh": "潘切晚上 28 度。"
-    },
-    {
-     "term": "Ở đây là 18 độ C.",
-     "zh": "這裡是 18 度。"
-    },
-    {
-     "term": "Em không ở trung tâm thành phố Bảo Lộc.",
-     "zh": "我不住在保祿市中心。"
-    },
-    {
-     "term": "Xung quanh là cây.",
-     "zh": "周圍都是樹。"
-    },
-    {
-     "term": "May mắn là wifi rất tốt.",
-     "zh": "幸好 wifi 很好。"
-    },
-    {
-     "term": "Mùa đông đang tới.",
-     "zh": "冬天快到了。"
-    },
-    {
-     "term": "Tháng 12 tới tháng 2 trời mát hơn.",
-     "zh": "12 月到 2 月天氣比較涼。"
-    },
-    {
-     "term": "Ở Phan Thiết có 2 mùa thôi: mùa mưa và mùa khô.",
-     "zh": "潘切只有兩個季節：雨季和乾季。"
-    },
-    {
-     "term": "Anh tới Jakarta chiều nay.",
-     "zh": "我今天下午到雅加達。"
-    },
-    {
-     "term": "Giống Sài Gòn bay đi Hà Nội.",
-     "zh": "就像從西貢飛河內一樣。"
-    },
-    {
-     "term": "Sân bay xa khách sạn.",
-     "zh": "機場離飯店很遠。"
-    },
-    {
-     "term": "Đi taxi hơn 1 tiếng, mắc.",
-     "zh": "搭計程車要一個多小時，很貴。"
-    },
-    {
-     "term": "Sau đó anh phải đi taxi từ khách sạn tới sân bay.",
-     "zh": "之後我得從飯店搭計程車到機場。"
-    },
-    {
-     "term": "Anh định đi Việt Nam ngày mấy?",
-     "zh": "你打算幾號去越南？"
-    },
-    {
-     "term": "Khi có visa anh sẽ mua vé máy bay đi Việt Nam.",
-     "zh": "拿到簽證後我會買去越南的機票。"
-    },
-    {
-     "term": "Anh trả bao nhiêu tiền cho visa Việt Nam?",
-     "zh": "你的越南簽證付了多少錢？"
-    },
-    {
-     "term": "Mỗi lần 25 đô Mỹ nhưng mà anh trả 2 lần vì lần đầu bị sai tên nên anh phải làm lại.",
-     "zh": "每次 25 美金，但我付了兩次，因為第一次名字錯了，所以得重辦。"
-    },
-    {
-     "term": "Tên của anh có 3 từ.",
-     "zh": "我的名字有三個字。"
-    },
-    {
-     "term": "Tên của anh có nghĩa là gì?",
-     "zh": "你的名字是什麼意思？"
-    },
-    {
-     "term": "Ba mẹ anh hỏi thầy bói và thầy bói nói 3 cái tên và ba mẹ chọn một cái.",
-     "zh": "我爸媽去問算命師，算命師給了三個名字，爸媽選了一個。"
-    },
-    {
-     "term": "Anh có thấy anh may mắn không?",
-     "zh": "你覺得自己幸運嗎？"
-    },
-    {
-     "term": "Em đổi tên khi còn nhỏ, 7 tuổi.",
-     "zh": "我小時候改了名字，七歲。"
-    },
-    {
-     "term": "Một lý do khác làm em đổi tên là vì em là số 1.",
-     "zh": "我改名的另一個原因是因為我是一號。"
-    },
-    {
-     "term": "Ngày mai anh sẽ đổi khách sạn vì anh muốn ở gần một mall khác.",
-     "zh": "明天我要換飯店，因為我想住在另一間 mall 附近。"
-    },
-    {
-     "term": "Anh không muốn đổi tên vì anh phải đổi nhiều thứ.",
-     "zh": "我不想改名，因為得改很多東西。"
-    },
-    {
-     "term": "Vì sao anh muốn đi mall đó?",
-     "zh": "你為什麼想去那間 mall？"
-    },
-    {
-     "term": "Có một quán Hongkong ở trong mall đó và anh muốn đi ăn ở đó.",
-     "zh": "那間 mall 裡有一家港式餐廳，我想去那裡吃。"
-    }
-   ]
-  },
-  {
-   "id": "newwords-id-20261118",
-   "lang": "id",
-   "group": "20261118",
-   "title": "18 Nov 新單字",
-   "items": [
-    {
-     "term": "setengah sepuluh",
-     "zh": "九點半"
-    },
-    {
-     "term": "beras biasa",
-     "zh": "一般的米"
-    },
-    {
-     "term": "kilo",
-     "zh": "公斤"
-    },
-    {
-     "term": "lima belas ribu",
-     "zh": "一萬五"
-    },
-    {
-     "term": "dua ratus ribu",
-     "zh": "二十萬"
-    },
-    {
-     "term": "porang",
-     "zh": "魔芋"
-    },
-    {
-     "term": "beras porang",
-     "zh": "魔芋米"
-    },
-    {
-     "term": "kuning",
-     "zh": "黃色"
-    },
-    {
-     "term": "lama",
-     "zh": "久"
-    },
-    {
-     "term": "belum",
-     "zh": "還沒"
-    },
-    {
-     "term": "tau",
-     "zh": "知道（口語）"
-    }
-   ]
-  },
-  {
-   "id": "newwords-vi-20261126",
-   "lang": "vi",
-   "group": "20261126",
-   "title": "26 Nov 新單字",
-   "items": [
-    {
-     "term": "gọi điện",
-     "zh": "打電話"
-    },
-    {
-     "term": "alo",
-     "zh": "喂（接電話）"
-    },
-    {
-     "term": "tới rồi",
-     "zh": "到了"
-    },
-    {
-     "term": "nha",
-     "zh": "喔、囉（語氣詞，軟化語氣）"
-    },
-    {
-     "term": "xuống",
-     "zh": "下去、下來"
-    },
-    {
-     "term": "xuống lầu",
-     "zh": "下樓"
-    },
-    {
-     "term": "vội",
-     "zh": "急、匆忙"
-    },
-    {
-     "term": "không vội",
-     "zh": "不急"
-    },
-    {
-     "term": "hơi lâu",
-     "zh": "有點久"
-    },
-    {
-     "term": "tên gì",
-     "zh": "叫什麼名字"
-    },
-    {
-     "term": "quên rồi",
-     "zh": "忘了"
-    },
-    {
-     "term": "để em",
-     "zh": "讓我（來）"
-    },
-    {
-     "term": "bếp",
-     "zh": "廚房"
-    },
-    {
-     "term": "chợ",
-     "zh": "市場"
-    },
-    {
-     "term": "không chắc",
-     "zh": "不確定"
-    },
-    {
-     "term": "chắc",
-     "zh": "確定；大概、應該"
-    },
-    {
-     "term": "đi nha",
-     "zh": "走吧、去囉"
-    },
-    {
-     "term": "rõ",
-     "zh": "清楚"
-    },
-    {
-     "term": "nghe rõ",
-     "zh": "聽得清楚"
-    },
-    {
-     "term": "vậy",
-     "zh": "呢（問句語氣詞）；這樣"
-    },
-    {
-     "term": "cao hơn",
-     "zh": "比較高"
-    },
-    {
-     "term": "lạnh quá",
-     "zh": "好冷"
-    },
-    {
-     "term": "ha",
-     "zh": "齁、吧（語氣詞）"
-    },
-    {
-     "term": "ngay",
-     "zh": "就在、正好"
-    },
-    {
-     "term": "xa lắm",
-     "zh": "很遠"
-    },
-    {
-     "term": "hồi chiều",
-     "zh": "今天下午稍早"
-    },
-    {
-     "term": "ướt",
-     "zh": "濕"
-    },
-    {
-     "term": "ướt hết",
-     "zh": "全濕了"
-    },
-    {
-     "term": "luôn",
-     "zh": "完全、直接（強調）"
-    },
-    {
-     "term": "chỗ khác",
-     "zh": "別的地方"
-    },
-    {
-     "term": "quận",
-     "zh": "區（行政區）"
-    },
-    {
-     "term": "thứ",
-     "zh": "東西、種類"
-    },
-    {
-     "term": "không mua gì",
-     "zh": "什麼都沒買"
-    },
-    {
-     "term": "ngoài",
-     "zh": "外面"
-    },
-    {
-     "term": "vali",
-     "zh": "行李箱"
-    },
-    {
-     "term": "balo",
-     "zh": "背包"
-    },
-    {
-     "term": "ký",
-     "zh": "公斤"
-    },
-    {
-     "term": "hành lý",
-     "zh": "行李"
-    },
-    {
-     "term": "nặng",
-     "zh": "重"
-    },
-    {
-     "term": "đi lâu",
-     "zh": "去很久"
-    },
-    {
-     "term": "bàn",
-     "zh": "桌子"
-    },
-    {
-     "term": "ghế",
-     "zh": "椅子"
-    },
-    {
-     "term": "cái bàn",
-     "zh": "一張桌子"
-    },
-    {
-     "term": "ra",
-     "zh": "出（往外移動）"
-    },
-    {
-     "term": "đi ra ngoài",
-     "zh": "出去外面"
-    },
-    {
-     "term": "lối ra",
-     "zh": "出口"
-    },
-    {
-     "term": "ma",
-     "zh": "鬼"
-    },
-    {
-     "term": "sợ ma",
-     "zh": "怕鬼"
-    },
-    {
-     "term": "muỗi",
-     "zh": "蚊子"
-    },
-    {
-     "term": "phiền",
-     "zh": "煩、打擾"
-    },
-    {
-     "term": "lên",
-     "zh": "上（往上移動）"
-    },
-    {
-     "term": "đi lên",
-     "zh": "上去"
-    },
-    {
-     "term": "lên núi",
-     "zh": "上山"
-    },
-    {
-     "term": "trước khi",
-     "zh": "在…之前"
-    },
-    {
-     "term": "bột đậu",
-     "zh": "豆粉"
-    },
-    {
-     "term": "Alo? Em nghe anh không?",
-     "zh": "喂？你聽得到我嗎？"
-    },
-    {
-     "term": "Xe tới rồi.",
-     "zh": "車到了。"
-    },
-    {
-     "term": "Chờ chút nha!",
-     "zh": "等一下喔！"
-    },
-    {
-     "term": "Em đang xuống lầu.",
-     "zh": "我正在下樓。"
-    },
-    {
-     "term": "Không vội.",
-     "zh": "不急。"
-    },
-    {
-     "term": "Xin lỗi anh, em xuống hơi lâu.",
-     "zh": "抱歉，我下來有點久。"
-    },
-    {
-     "term": "Nhà hàng này tên gì?",
-     "zh": "這家餐廳叫什麼名字？"
-    },
-    {
-     "term": "Em quên rồi!",
-     "zh": "我忘了！"
-    },
-    {
-     "term": "Để em coi điện thoại.",
-     "zh": "讓我看一下手機。"
-    },
-    {
-     "term": "Quán này gần chợ Bến Thành phải không?",
-     "zh": "這家店在濱城市場附近對吧？"
-    },
-    {
-     "term": "Em nghĩ là vậy… À không, em không chắc!",
-     "zh": "我想是吧…啊不，我不確定！"
-    },
-    {
-     "term": "Vậy mình đi nha!",
-     "zh": "那我們走吧！"
-    },
-    {
-     "term": "Em đang ở đâu vậy?",
-     "zh": "你現在在哪裡呀？"
-    },
-    {
-     "term": "Dạ nghe rõ!",
-     "zh": "聽得很清楚！"
-    },
-    {
-     "term": "Bảo Lộc cao hơn mực nước biển nhiều lắm.",
-     "zh": "保祿比海平面高很多。"
-    },
-    {
-     "term": "Chắc là lạnh hả em?",
-     "zh": "應該很冷吧？"
-    },
-    {
-     "term": "Lạnh quá ha!",
-     "zh": "好冷喔！"
-    },
-    {
-     "term": "Em ở ngay trung tâm thành phố hả?",
-     "zh": "你就住在市中心嗎？"
-    },
-    {
-     "term": "Em ở homestay xa lắm.",
-     "zh": "我住在很遠的民宿。"
-    },
-    {
-     "term": "Xung quanh là cây thôi.",
-     "zh": "周圍只有樹。"
-    },
-    {
-     "term": "Ở xa vậy có internet không?",
-     "zh": "住那麼遠有網路嗎？"
-    },
-    {
-     "term": "Hồi chiều em đi chơi và bị mắc mưa.",
-     "zh": "今天下午我出去玩，被雨淋到。"
-    },
-    {
-     "term": "Ướt hết luôn!",
-     "zh": "全身都濕透了！"
-    },
-    {
-     "term": "Hôm nay em đang ở chỗ khác.",
-     "zh": "今天我在別的地方。"
-    },
-    {
-     "term": "Chợ Bến Thành bán nhiều thứ.",
-     "zh": "濱城市場賣很多東西。"
-    },
-    {
-     "term": "Anh không mua gì ở trong chợ nhưng mà mua đồ ăn ở ngoài chợ.",
-     "zh": "我在市場裡什麼都沒買，但在市場外面買了吃的。"
-    },
-    {
-     "term": "3 ngày 2 đêm",
-     "zh": "三天兩夜"
-    },
-    {
-     "term": "Chỉ 7 km thôi nhưng mà đi 50 phút.",
-     "zh": "只有 7 公里，但要走 50 分鐘。"
-    },
-    {
-     "term": "Hành lý của anh nặng vì anh đi lâu.",
-     "zh": "我的行李很重，因為我要去很久。"
-    },
-    {
-     "term": "Vì sao anh muốn đi như vậy?",
-     "zh": "你為什麼想這樣去？"
-    },
-    {
-     "term": "Có một cái bàn ở ngoài.",
-     "zh": "外面有一張桌子。"
-    },
-    {
-     "term": "Em không sợ ma vì em đang nói chuyện với anh.",
-     "zh": "我不怕鬼，因為我正在跟你講話。"
-    },
-    {
-     "term": "Em mua đồ ăn ở ngoài trước khi check in.",
-     "zh": "我 check in 之前在外面買吃的。"
-    }
-   ]
-  },
-  {
-   "id": "newwords-vi-20261128",
-   "lang": "vi",
-   "group": "20261128",
-   "title": "28 Nov 新單字",
-   "items": [
-    {
-     "term": "xong",
-     "zh": "完、完成"
-    },
-    {
-     "term": "học xong",
-     "zh": "上完課、學完"
-    },
-    {
-     "term": "đi xuống lầu",
-     "zh": "下樓去"
-    },
-    {
-     "term": "buffet",
-     "zh": "自助餐"
-    },
-    {
-     "term": "buffet sáng",
-     "zh": "早餐自助餐"
-    },
-    {
-     "term": "món gì",
-     "zh": "什麼菜"
-    },
-    {
-     "term": "có hình",
-     "zh": "有照片"
-    },
-    {
-     "term": "cơm chiên",
-     "zh": "炒飯"
-    },
-    {
-     "term": "đồ chua",
-     "zh": "醃菜、泡菜"
-    },
-    {
-     "term": "gừng",
-     "zh": "薑"
-    },
-    {
-     "term": "gà kho gừng",
-     "zh": "薑燉雞"
-    },
-    {
-     "term": "nhìn giống",
-     "zh": "看起來像"
-    },
-    {
-     "term": "dưa",
-     "zh": "瓜"
-    },
-    {
-     "term": "dưa chuột",
-     "zh": "小黃瓜"
-    },
-    {
-     "term": "chuột",
-     "zh": "老鼠"
-    },
-    {
-     "term": "dưa leo",
-     "zh": "小黃瓜（南部說法）"
-    },
-    {
-     "term": "leo",
-     "zh": "爬"
-    },
-    {
-     "term": "leo núi",
-     "zh": "爬山"
-    },
-    {
-     "term": "đi leo núi",
-     "zh": "去爬山"
-    },
-    {
-     "term": "dưa lưới",
-     "zh": "哈密瓜"
-    },
-    {
-     "term": "lưới",
-     "zh": "網"
-    },
-    {
-     "term": "thanh long",
-     "zh": "火龍果"
-    },
-    {
-     "term": "ổi",
-     "zh": "芭樂"
-    },
-    {
-     "term": "hết rồi",
-     "zh": "沒了、就這樣"
-    },
-    {
-     "term": "ăn hết rồi",
-     "zh": "吃光了"
-    },
-    {
-     "term": "hết luôn",
-     "zh": "完全…、全都…"
-    },
-    {
-     "term": "ngay bây giờ",
-     "zh": "現在馬上"
-    },
-    {
-     "term": "đầu đường",
-     "zh": "街頭、路口"
-    },
-    {
-     "term": "Anh chưa ăn sáng.",
-     "zh": "我還沒吃早餐。"
-    },
-    {
-     "term": "Sau khi học xong, anh sẽ đi xuống lầu ăn sáng.",
-     "zh": "上完課後，我會下樓吃早餐。"
-    },
-    {
-     "term": "Anh sẽ ăn buffet ở khách sạn.",
-     "zh": "我會在飯店吃自助餐。"
-    },
-    {
-     "term": "Có buffet sáng nhưng mà không ngon.",
-     "zh": "有早餐自助餐，但是不好吃。"
-    },
-    {
-     "term": "Buffet sáng ở khách sạn bây giờ ngon không?",
-     "zh": "飯店的早餐自助餐現在好吃嗎？"
-    },
-    {
-     "term": "Anh có hình.",
-     "zh": "我有照片。"
-    },
-    {
-     "term": "Nhìn giống cái này không?",
-     "zh": "看起來像這個嗎？"
-    },
-    {
-     "term": "Nhìn giống cái này.",
-     "zh": "看起來像這個。"
-    },
-    {
-     "term": "Anh thích đi leo núi không?",
-     "zh": "你喜歡去爬山嗎？"
-    },
-    {
-     "term": "Ăn hết rồi!",
-     "zh": "吃光了！"
-    },
-    {
-     "term": "Khách sạn này ở ngay trung tâm Bali.",
-     "zh": "這間飯店就在峇里島市中心。"
-    },
-    {
-     "term": "Nhà em ở ngay đầu đường.",
-     "zh": "我家就在路口。"
-    }
-   ]
-  },
-  {
-   "id": "newwords-vi-20261130",
-   "lang": "vi",
-   "group": "20261130",
-   "title": "30 Nov 新單字",
-   "items": [
-    {
-     "term": "sáng nay",
-     "zh": "今天早上"
-    },
-    {
-     "term": "kem",
-     "zh": "冰淇淋；乳霜"
-    },
-    {
-     "term": "chống",
-     "zh": "防、抵抗"
-    },
-    {
-     "term": "kem chống nắng",
-     "zh": "防曬乳"
-    },
-    {
-     "term": "kem dừa",
-     "zh": "椰子冰淇淋"
-    },
-    {
-     "term": "nhiều lần",
-     "zh": "很多次"
-    },
-    {
-     "term": "lớn hơn",
-     "zh": "比較大（年紀較大）"
-    },
-    {
-     "term": "nhỏ hơn",
-     "zh": "比較小（年紀較小）"
-    },
-    {
-     "term": "nhỏ hơn nhiều",
-     "zh": "小很多"
-    },
-    {
-     "term": "gặp lại",
-     "zh": "再見面"
-    },
-    {
-     "term": "lại",
-     "zh": "再、又"
-    },
-    {
-     "term": "lướt",
-     "zh": "滑"
-    },
-    {
-     "term": "sóng",
-     "zh": "浪"
-    },
-    {
-     "term": "tiếp",
-     "zh": "繼續"
-    },
-    {
-     "term": "làm xong",
-     "zh": "做完"
-    },
-    {
-     "term": "đi biển",
-     "zh": "去海邊"
-    },
-    {
-     "term": "gió chiều",
-     "zh": "下午的風"
-    },
-    {
-     "term": "giỏi",
-     "zh": "很會、厲害"
-    },
-    {
-     "term": "phao",
-     "zh": "浮具"
-    },
-    {
-     "term": "áo phao",
-     "zh": "救生衣"
-    },
-    {
-     "term": "nổi được",
-     "zh": "浮得起來"
-    },
-    {
-     "term": "chìm",
-     "zh": "沉"
-    },
-    {
-     "term": "xuống nước",
-     "zh": "下水"
-    },
-    {
-     "term": "nước biển",
-     "zh": "海水"
-    },
-    {
-     "term": "thích A hơn B",
-     "zh": "喜歡 A 勝過 B"
-    },
-    {
-     "term": "ăn thử",
-     "zh": "吃吃看"
-    },
-    {
-     "term": "mất nhiều thời gian",
-     "zh": "花很多時間"
-    },
-    {
-     "term": "cũng được thôi",
-     "zh": "還可以啦"
-    },
-    {
-     "term": "rất ít",
-     "zh": "很少"
-    },
-    {
-     "term": "tiệm",
-     "zh": "店"
-    },
-    {
-     "term": "chưa biết",
-     "zh": "還不知道"
-    },
-    {
-     "term": "giờ chiều",
-     "zh": "下午…點"
-    },
-    {
-     "term": "Anh tới Mũi Né Chủ Nhật.",
-     "zh": "我星期天到美奈。"
-    },
-    {
-     "term": "Mấy giờ sáng nay?",
-     "zh": "今天早上幾點？"
-    },
-    {
-     "term": "Anh nói gì nữa?",
-     "zh": "你還說了什麼？"
-    },
-    {
-     "term": "Hôm nay anh làm gì nữa?",
-     "zh": "你今天還做了什麼？"
-    },
-    {
-     "term": "Giáo viên của anh tên là Vỹ.",
-     "zh": "我的教練叫 Vỹ。"
-    },
-    {
-     "term": "Vỹ lớn hơn anh không?",
-     "zh": "Vỹ 比你大嗎？"
-    },
-    {
-     "term": "Không. Vỹ nhỏ hơn anh nhiều.",
-     "zh": "不，Vỹ 比我小很多。"
-    },
-    {
-     "term": "Nên Vỹ gọi anh là \"anh Lin\" và anh gọi em đó là \"em Vỹ\".",
-     "zh": "所以 Vỹ 叫我「Lin 哥」，我叫他「Vỹ 弟」。"
-    },
-    {
-     "term": "Ngày mai anh có gặp lại Vỹ không?",
-     "zh": "你明天會再見到 Vỹ 嗎？"
-    },
-    {
-     "term": "Ngày mai anh sẽ đi lướt sóng dù tiếp.",
-     "zh": "明天我會繼續去玩風箏衝浪。"
-    },
-    {
-     "term": "Sau khi làm xong, anh đi biển tiếp.",
-     "zh": "做完之後，我繼續去海邊。"
-    },
-    {
-     "term": "Gió chiều rất mạnh.",
-     "zh": "下午的風很強。"
-    },
-    {
-     "term": "Anh bơi không giỏi.",
-     "zh": "我游泳不太行。"
-    },
-    {
-     "term": "Anh nổi được.",
-     "zh": "我浮得起來。"
-    },
-    {
-     "term": "Mỗi lần em xuống nước, em uống nước biển.",
-     "zh": "我每次下水都會喝到海水。"
-    },
-    {
-     "term": "Anh thích mì ý hơn pizza ở Ý.",
-     "zh": "在義大利，我喜歡義大利麵勝過披薩。"
-    },
-    {
-     "term": "Em muốn ăn thử pizza ở Ý.",
-     "zh": "我想在義大利吃吃看披薩。"
-    },
-    {
-     "term": "Em không biết Pizza 4P thế nào.",
-     "zh": "我不知道 Pizza 4P 怎麼樣。"
-    },
-    {
-     "term": "Mình có thể chọn 4 vị phải không?",
-     "zh": "我們可以選四種口味，對嗎？"
-    },
-    {
-     "term": "Hôm nay lướt sóng dù không khó, nhưng mà ngày mai thì không chắc.",
-     "zh": "今天風箏衝浪不難，但明天就不確定了。"
-    },
-    {
-     "term": "Hôm nay lướt sóng dù không khó, nhưng mà anh chưa biết ngày mai sao.",
-     "zh": "今天風箏衝浪不難，但我還不知道明天會怎樣。"
-    },
-    {
-     "term": "Anh có ăn sáng trước khi lướt sóng.",
-     "zh": "我衝浪前有吃早餐。"
-    },
-    {
-     "term": "Anh làm tới 4 giờ chiều.",
-     "zh": "我做到下午四點。"
-    }
-   ]
-  },
-  {
-   "id": "newwords-vi-20261203",
-   "lang": "vi",
-   "group": "20261203",
-   "title": "3 Dec 新單字",
-   "items": [
-    {
-     "term": "gió yếu",
-     "zh": "風很弱"
-    },
-    {
-     "term": "trời ít gió",
-     "zh": "風不大（天氣少風）"
-    },
-    {
-     "term": "cuối tuần",
-     "zh": "週末"
-    },
-    {
-     "term": "tiếp tục",
-     "zh": "繼續"
-    },
-    {
-     "term": "mắc cười",
-     "zh": "好笑"
-    },
-    {
-     "term": "mắc mưa",
-     "zh": "被雨困住、淋到雨"
-    },
-    {
-     "term": "mực chiên",
-     "zh": "炸魷魚"
-    },
-    {
-     "term": "xào",
-     "zh": "炒"
-    },
-    {
-     "term": "bò",
-     "zh": "牛"
-    },
-    {
-     "term": "bò xào",
-     "zh": "炒牛肉"
-    },
-    {
-     "term": "rau muống",
-     "zh": "空心菜"
-    },
-    {
-     "term": "món này",
-     "zh": "這道菜"
-    },
-    {
-     "term": "chua chua ngọt ngọt",
-     "zh": "酸酸甜甜"
-    },
-    {
-     "term": "thôi",
-     "zh": "而已、就好"
-    },
-    {
-     "term": "ba chục ngàn",
-     "zh": "三萬（30k）"
-    },
-    {
-     "term": "bài",
-     "zh": "作業、課文"
-    },
-    {
-     "term": "sửa bài",
-     "zh": "改作業"
-    },
-    {
-     "term": "thử",
-     "zh": "試"
-    },
-    {
-     "term": "đọc lại",
-     "zh": "再讀一次"
-    },
-    {
-     "term": "quay lại",
-     "zh": "回來、返回"
-    },
-    {
-     "term": "cầu thủ",
-     "zh": "球員"
-    },
-    {
-     "term": "bóng rổ",
-     "zh": "籃球"
-    },
-    {
-     "term": "cầu thủ bóng rổ",
-     "zh": "籃球員"
-    },
-    {
-     "term": "kỹ thuật",
-     "zh": "技術、技巧"
-    },
-    {
-     "term": "nghe giống",
-     "zh": "聽起來像"
-    },
-    {
-     "term": "thú vị",
-     "zh": "有趣"
-    },
-    {
-     "term": "khó hơn",
-     "zh": "比較難"
-    },
-    {
-     "term": "lần trước",
-     "zh": "上次"
-    },
-    {
-     "term": "lâu hơn",
-     "zh": "久一點"
-    },
-    {
-     "term": "tuần tiếp theo",
-     "zh": "下一週"
-    },
-    {
-     "term": "tuần tới",
-     "zh": "下週（即將到來的一週）"
-    },
-    {
-     "term": "từ ngày mai",
-     "zh": "從明天起"
-    },
-    {
-     "term": "nhận",
-     "zh": "收、接收"
-    },
-    {
-     "term": "nhận phòng",
-     "zh": "入住（check in）"
-    },
-    {
-     "term": "trả",
-     "zh": "付、還"
-    },
-    {
-     "term": "trả phòng",
-     "zh": "退房（check out）"
-    },
-    {
-     "term": "bảo tàng",
-     "zh": "博物館"
-    },
-    {
-     "term": "tự",
-     "zh": "自己"
-    },
-    {
-     "term": "cà phê",
-     "zh": "咖啡"
-    },
-    {
-     "term": "mỗi sáng",
-     "zh": "每天早上"
-    },
-    {
-     "term": "hạt",
-     "zh": "顆粒、豆子"
-    },
-    {
-     "term": "mát-xa",
-     "zh": "按摩"
-    },
-    {
-     "term": "ghẹ",
-     "zh": "花蟹"
-    },
-    {
-     "term": "nghêu",
-     "zh": "蛤蜊"
-    },
-    {
-     "term": "ngày hôm sau",
-     "zh": "隔天"
-    },
-    {
-     "term": "đau chân",
-     "zh": "腳痛"
-    },
-    {
-     "term": "giảm giá",
-     "zh": "打折"
-    },
-    {
-     "term": "Gió yếu quá!",
-     "zh": "風好弱！"
-    },
-    {
-     "term": "Sau khi lướt sóng dù anh thích làm cái gì?",
-     "zh": "玩完風箏衝浪後你喜歡做什麼？"
-    },
-    {
-     "term": "1 giờ 30 phút chiều, anh lướt sóng dù xong.",
-     "zh": "下午一點半，我玩完風箏衝浪。"
-    },
-    {
-     "term": "Hôm nay anh dậy chắc là 8 giờ.",
-     "zh": "今天我大概八點起床。"
-    },
-    {
-     "term": "Rồi anh tiếp tục làm việc tới 6 giờ chiều.",
-     "zh": "然後我繼續工作到下午六點。"
-    },
-    {
-     "term": "Gần đây anh có bị mắc mưa không?",
-     "zh": "最近你有被雨困住嗎？"
-    },
-    {
-     "term": "Anh đang ở trong phòng homestay nên là không sao.",
-     "zh": "我在民宿房間裡，所以沒事。"
-    },
-    {
-     "term": "Anh ăn trưa cơm với mực chiên và bò xào rau muống.",
-     "zh": "我午餐吃飯配炸魷魚和空心菜炒牛肉。"
-    },
-    {
-     "term": "Món này nhìn ngon.",
-     "zh": "這道菜看起來好吃。"
-    },
-    {
-     "term": "Xoài và đá thôi.",
-     "zh": "只要芒果和冰就好。"
-    },
-    {
-     "term": "Bây giờ mình sửa bài của anh.",
-     "zh": "現在我們來改你的作業。"
-    },
-    {
-     "term": "Anh muốn thử kem dừa nhưng mà mỗi lần thấy nó thì anh lại không mua.",
-     "zh": "我想試椰子冰淇淋，但每次看到卻又沒買。"
-    },
-    {
-     "term": "Anh đọc lại nha!",
-     "zh": "你再讀一次喔！"
-    },
-    {
-     "term": "Anh quay lại Đài Loan hôm qua.",
-     "zh": "我昨天回到台灣。"
-    },
-    {
-     "term": "Từ \"giáo viên\" nghe giống tên của cầu thủ bóng rổ \"Yao Ming\", thú vị.",
-     "zh": "「giáo viên」這個字聽起來像籃球員姚明的名字，很有趣。"
-    },
-    {
-     "term": "Hôm nay lướt sóng dù khó hơn lần trước.",
-     "zh": "今天風箏衝浪比上次難。"
-    },
-    {
-     "term": "Anh học một kỹ thuật mới.",
-     "zh": "我學了一個新技巧。"
-    },
-    {
-     "term": "Anh muốn ở Mũi Né lâu hơn nhưng mà tuần tới trời ít gió.",
-     "zh": "我想在美奈待久一點，但下週風不大。"
-    },
-    {
-     "term": "Anh muốn ở Mũi Né lâu hơn nhưng mà từ ngày mai trời ít gió.",
-     "zh": "我想在美奈待久一點，但從明天起風不大。"
-    },
-    {
-     "term": "Anh thích đi bảo tàng không?",
-     "zh": "你喜歡去博物館嗎？"
-    },
-    {
-     "term": "Ở Mũi Né anh tự làm cà phê mỗi sáng.",
-     "zh": "在美奈我每天早上自己泡咖啡。"
-    },
-    {
-     "term": "Cà phê hạt này anh mua ở Every Half ở Sài Gòn.",
-     "zh": "這咖啡豆是我在西貢的 Every Half 買的。"
-    },
-    {
-     "term": "Homestay này ở đường Nguyễn Đình Chiểu.",
-     "zh": "這間民宿在阮廷沼路上。"
-    },
-    {
-     "term": "Đường này có nhiều quán ăn, tiệm mát-xa và khách sạn.",
-     "zh": "這條路有很多餐廳、按摩店和飯店。"
-    },
-    {
-     "term": "Gần đây ở Mũi Né không nóng nên là anh có thể đi bộ tới biển.",
-     "zh": "最近美奈不熱，所以我可以走路去海邊。"
-    },
-    {
-     "term": "Đặc sản Mũi Né là hải sản, anh ăn nhiều hải sản ví dụ cá, mực, ghẹ và nghêu.",
-     "zh": "美奈的特產是海鮮，我吃了很多海鮮，例如魚、魷魚、花蟹和蛤蜊。"
-    },
-    {
-     "term": "Ngày hôm sau, sau khi ăn ghẹ, anh bị đau chân.",
-     "zh": "隔天，吃完花蟹後，我腳痛。"
-    }
-   ]
-  },
-  {
-   "id": "newwords-id-20261207",
-   "lang": "id",
-   "group": "20261207",
-   "title": "7 Dec 新單字",
-   "items": [
-    {
-     "term": "meskipun",
-     "zh": "雖然；即使"
-    },
-    {
-     "term": "walaupun",
-     "zh": "雖然（同 meskipun）"
-    },
-    {
-     "term": "meski",
-     "zh": "雖然（meskipun 的短說）"
-    },
-    {
-     "term": "walau",
-     "zh": "雖然（walaupun 的短說）"
-    },
-    {
-     "term": "beli",
-     "zh": "買"
-    },
-    {
-     "term": "kerja",
-     "zh": "工作"
-    },
-    {
-     "term": "tiket",
-     "zh": "票"
-    },
-    {
-     "term": "lokal",
-     "zh": "當地的"
-    },
-    {
-     "term": "jalan-jalan",
-     "zh": "出去玩；逛逛"
-    },
-    {
-     "term": "sana",
-     "zh": "那裡"
-    },
-    {
-     "term": "perut",
-     "zh": "肚子"
-    },
-    {
-     "term": "berat badan",
-     "zh": "體重"
-    },
-    {
-     "term": "turunin berat badan",
-     "zh": "減重（口語，正式說法 menurunkan berat badan）"
-    },
-    {
-     "term": "mentah",
-     "zh": "生的（沒煮過）"
-    },
-    {
-     "term": "langit",
-     "zh": "天空"
-    },
-    {
-     "term": "gelap",
-     "zh": "暗；黑暗"
-    },
-    {
-     "term": "cahaya",
-     "zh": "光"
-    },
-    {
-     "term": "cahaya matahari",
-     "zh": "陽光"
-    },
-    {
-     "term": "jaket",
-     "zh": "外套；夾克"
-    },
-    {
-     "term": "akhirnya",
-     "zh": "終於"
-    },
-    {
-     "term": "tiduran",
-     "zh": "躺著"
-    },
-    {
-     "term": "terjangkau",
-     "zh": "（價格）負擔得起"
-    },
-    {
-     "term": "kereta api",
-     "zh": "火車"
-    },
-    {
-     "term": "Jepang",
-     "zh": "日本"
-    },
-    {
-     "term": "lebih dari",
-     "zh": "超過；多於"
-    },
-    {
-     "term": "tanpa visa",
-     "zh": "免簽"
-    },
-    {
-     "term": "halal",
-     "zh": "清真（可以吃的）"
-    },
-    {
-     "term": "haram",
-     "zh": "禁止的（不能吃的）"
-    },
-    {
-     "term": "bule",
-     "zh": "外國人（通常指白人）"
-    },
-    {
-     "term": "ekonomi",
-     "zh": "經濟"
-    },
-    {
-     "term": "bahasa tubuh",
-     "zh": "肢體語言"
-    },
-    {
-     "term": "agak",
-     "zh": "有點；稍微"
-    },
-    {
-     "term": "Meskipun capek, saya masih masak makan malam.",
-     "zh": "雖然很累，我還是煮了晚餐。"
-    }
-   ]
-  },
-  {
-   "id": "newwords-vi-20261207",
-   "lang": "vi",
-   "group": "20261207",
-   "title": "7 Dec 新單字",
-   "items": [
-    {
-     "term": "đường đi",
-     "zh": "一路上、路途"
-    },
-    {
-     "term": "dằn",
-     "zh": "顛簸"
-    },
-    {
-     "term": "trên",
-     "zh": "在…上"
-    },
-    {
-     "term": "trên xe",
-     "zh": "在車上"
-    },
-    {
-     "term": "ngủ trên xe",
-     "zh": "在車上睡覺"
-    },
-    {
-     "term": "mét",
-     "zh": "公尺"
-    },
-    {
-     "term": "một trăm",
-     "zh": "一百"
-    },
-    {
-     "term": "một trăm hai",
-     "zh": "一百二（120）"
-    },
-    {
-     "term": "tư",
-     "zh": "四（口語，用在數字裡）"
-    },
-    {
-     "term": "hai trăm tư",
-     "zh": "兩百四（240）"
-    },
-    {
-     "term": "nằm",
-     "zh": "躺"
-    },
-    {
-     "term": "bãi",
-     "zh": "灘、場地"
-    },
-    {
-     "term": "bãi biển",
-     "zh": "海灘"
-    },
-    {
-     "term": "tôm",
-     "zh": "蝦"
-    },
-    {
-     "term": "heo",
-     "zh": "豬"
-    },
-    {
-     "term": "thập cẩm",
-     "zh": "綜合、什錦"
-    },
-    {
-     "term": "mắm nêm",
-     "zh": "發酵魚醬（很臭）"
-    },
-    {
-     "term": "loại",
-     "zh": "種類"
-    },
-    {
-     "term": "loại nào",
-     "zh": "哪一種"
-    },
-    {
-     "term": "màu đỏ",
-     "zh": "紅色"
-    },
-    {
-     "term": "tiện",
-     "zh": "方便"
-    },
-    {
-     "term": "lẩu",
-     "zh": "火鍋"
-    },
-    {
-     "term": "khách",
-     "zh": "客人"
-    },
-    {
-     "term": "sứa",
-     "zh": "水母"
-    },
-    {
-     "term": "Đường đi đẹp không?",
-     "zh": "一路上漂亮嗎？"
-    },
-    {
-     "term": "Đẹp nhưng mà dằn.",
-     "zh": "漂亮但是很顛。"
-    },
-    {
-     "term": "Anh có ngủ trên xe không?",
-     "zh": "你在車上有睡覺嗎？"
-    },
-    {
-     "term": "Chỉ 100 mét thôi.",
-     "zh": "只有一百公尺而已。"
-    },
-    {
-     "term": "Phòng lớn hơn.",
-     "zh": "房間比較大。"
-    },
-    {
-     "term": "Nằm trên bãi biển.",
-     "zh": "躺在海灘上。"
-    },
-    {
-     "term": "Giống Đà Lạt.",
-     "zh": "像大叻一樣。"
-    },
-    {
-     "term": "Có 2 loại nước mắm.",
-     "zh": "有兩種魚露。"
-    },
-    {
-     "term": "Haidilao Sài Gòn có nhiều khách hơn Haidilao Nha Trang.",
-     "zh": "西貢的海底撈比芽莊的客人多。"
-    },
-    {
-     "term": "Anh thấy quán đó sao?",
-     "zh": "你覺得那間店怎麼樣？"
-    }
-   ]
-  },
-  {
-   "id": "newwords-id-20261209",
-   "lang": "id",
-   "group": "20261209",
-   "title": "9 Dec 新單字",
-   "items": [
-    {
-     "term": "tertarik",
-     "zh": "感興趣"
-    },
-    {
-     "term": "sejarah",
-     "zh": "歷史"
-    },
-    {
-     "term": "memotret",
-     "zh": "拍照"
-    },
-    {
-     "term": "sepeda motor",
-     "zh": "機車"
-    },
-    {
-     "term": "berenang",
-     "zh": "游泳"
-    },
-    {
-     "term": "badai",
-     "zh": "暴風雨"
-    },
-    {
-     "term": "sepak bola",
-     "zh": "足球"
-    },
-    {
-     "term": "budaya",
-     "zh": "文化"
-    },
-    {
-     "term": "acara",
-     "zh": "活動；節目"
-    },
-    {
-     "term": "pelajaran",
-     "zh": "課程；一課"
-    },
-    {
-     "term": "terlihat",
-     "zh": "看起來；可看見"
-    },
-    {
-     "term": "hobi",
-     "zh": "嗜好"
-    },
-    {
-     "term": "membantu",
-     "zh": "幫助"
-    },
-    {
-     "term": "mencoba",
-     "zh": "嘗試"
-    },
-    {
-     "term": "akhir pekan",
-     "zh": "週末"
-    },
-    {
-     "term": "hidangan",
-     "zh": "菜餚；一道菜"
-    },
-    {
-     "term": "berbeda",
-     "zh": "不同"
-    },
-    {
-     "term": "daerah",
-     "zh": "地區"
-    },
-    {
-     "term": "masa depan",
-     "zh": "未來"
-    },
-    {
-     "term": "Dia tertarik sama sejarah.",
-     "zh": "他對歷史感興趣。"
-    },
-    {
-     "term": "Musik itu menarik.",
-     "zh": "音樂很有趣。"
-    },
-    {
-     "term": "Buku ini lebih menarik daripada buku itu.",
-     "zh": "這本書比那本書有趣。"
-    },
-    {
-     "term": "Jangan keluar saat hujan.",
-     "zh": "下雨時別出門。"
-    },
-    {
-     "term": "Jangan lupa membawa payung.",
-     "zh": "別忘了帶傘。"
-    }
-   ]
-  },
-  {
-   "id": "newwords-id-20261209b",
-   "lang": "id",
-   "group": "20261209",
-   "title": "9 Dec 新單字（課後補充）",
-   "items": [
-    {
-     "term": "usus",
-     "zh": "腸子"
-    },
-    {
-     "term": "ceker ayam",
-     "zh": "雞腳"
-    },
-    {
-     "term": "durian",
-     "zh": "榴槤"
-    },
-    {
-     "term": "satu kali",
-     "zh": "一次"
-    },
-    {
-     "term": "kutipan",
-     "zh": "引文；語錄"
-    },
-    {
-     "term": "puasa intermiten",
-     "zh": "間歇性斷食"
-    },
-    {
-     "term": "hewan",
-     "zh": "動物"
-    },
-    {
-     "term": "kelihatan",
-     "zh": "看起來"
-    },
-    {
-     "term": "jenis",
-     "zh": "種類"
-    },
-    {
-     "term": "bersatu",
-     "zh": "團結"
-    },
-    {
-     "term": "suku",
-     "zh": "族群"
-    },
-    {
-     "term": "etnis",
-     "zh": "族裔"
-    },
-    {
-     "term": "aksen",
-     "zh": "口音"
-    },
-    {
-     "term": "Betawi",
-     "zh": "雅加達的貝塔維族"
-    },
-    {
-     "term": "aktivitas",
-     "zh": "活動"
-    },
-    {
-     "term": "topi",
-     "zh": "帽子"
-    },
-    {
-     "term": "harap",
-     "zh": "希望"
-    },
-    {
-     "term": "kayak",
-     "zh": "像；如同（口語）"
-    },
-    {
-     "term": "Rasanya kayak apa?",
-     "zh": "吃起來是什麼味道？"
-    },
-    {
-     "term": "Makanan itu kelihatan menarik.",
-     "zh": "那道菜看起來很吸引人。"
-    }
-   ]
-  },
-  {
-   "id": "newwords-vi-shots-20261211",
-   "lang": "vi",
-   "group": "20261211",
-   "title": "11 Dec 截圖新單字",
-   "items": [
-    {
-     "term": "hủ tiếu",
-     "zh": "粿條湯（南部河粉）"
-    },
-    {
-     "term": "bánh tráng",
-     "zh": "米紙"
-    },
-    {
-     "term": "mì Quảng",
-     "zh": "廣南麵（峴港招牌）"
-    },
-    {
-     "term": "bánh tráng cuốn thịt heo",
-     "zh": "豬肉米紙捲"
-    }
-   ]
-  },
-  {
-   "id": "clear-en-20261213",
-   "lang": "en",
-   "op": "clear",
-   "title": "清空英文卡，改放每日口說卡住的句子"
-  },
-  {
-   "id": "speak-stuck-20261213",
-   "lang": "en",
-   "group": "20261213",
-   "title": "2026-12-13 口說卡住的句子",
-   "items": [
-    {
-     "term": "Does this happen in other countries too?",
-     "zh": "別的國家也會這樣嗎？"
-    },
-    {
-     "term": "Then you go to another city by domestic flight or bus.",
-     "zh": "然後你搭國內線或巴士去另一個城市"
-    },
-    {
-     "term": "Maybe Hanoi has four seasons.",
-     "zh": "河內可能有四季"
-    },
-    {
-     "term": "They give you vegetables on the side. You can put them into the soup.",
-     "zh": "他們會另外給你一盤菜，可以放進湯裡"
-    },
-    {
-     "term": "Yeah, but cooked is good too. If you cook it, it's delicious.",
-     "zh": "對，但煮熟的也好吃"
-    },
-    {
-     "term": "I forgot what it's called. I went to Hokkaido.",
-     "zh": "我忘記那裡叫什麼了。我去了北海道"
-    },
-    {
-     "term": "There are a lot of white people there.",
-     "zh": "那裡有很多白人"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "newwords-id-20261214",
-   "lang": "id",
-   "group": "20261214",
-   "title": "14 Dec 新單字",
-   "items": [
-    {
-     "term": "satu setengah jam",
-     "zh": "一個半小時"
-    },
-    {
-     "term": "ingat",
-     "zh": "記得"
-    },
-    {
-     "term": "kali lalu",
-     "zh": "上一次"
-    },
-    {
-     "term": "terakhir",
-     "zh": "最後的、最近一次的"
-    },
-    {
-     "term": "cek kesehatan",
-     "zh": "健康檢查"
-    },
-    {
-     "term": "kesehatan",
-     "zh": "健康"
-    },
-    {
-     "term": "kamar tidur",
-     "zh": "臥室"
-    },
-    {
-     "term": "lantai",
-     "zh": "地板、樓層"
-    },
-    {
-     "term": "langit-langit",
-     "zh": "天花板"
-    },
-    {
-     "term": "sunscreen",
-     "zh": "防曬乳"
-    },
-    {
-     "term": "jas hujan",
-     "zh": "雨衣"
-    },
-    {
-     "term": "selama",
-     "zh": "在……期間、持續……"
-    },
-    {
-     "term": "ambil foto",
-     "zh": "拍照"
-    },
-    {
-     "term": "cuaca buruk",
-     "zh": "壞天氣"
-    },
-    {
-     "term": "buruk",
-     "zh": "糟糕的、差的"
-    },
-    {
-     "term": "kalo engga",
-     "zh": "不然、否則（口語，kalau tidak）"
-    },
-    {
-     "term": "seafood",
-     "zh": "海鮮"
-    },
-    {
-     "term": "asam urat",
-     "zh": "尿酸，口語也指痛風"
-    },
-    {
-     "term": "asam",
-     "zh": "酸的、酸"
-    },
-    {
-     "term": "urat",
-     "zh": "筋、血管"
-    },
-    {
-     "term": "habisin",
-     "zh": "花光、用完（口語）"
-    },
-    {
-     "term": "tiap bulan",
-     "zh": "每個月"
-    },
-    {
-     "term": "peduli",
-     "zh": "在乎、關心"
-    },
-    {
-     "term": "nabung",
-     "zh": "存錢（口語，menabung）"
-    },
-    {
-     "term": "investasi",
-     "zh": "投資"
-    },
-    {
-     "term": "pensiun",
-     "zh": "退休"
-    },
-    {
-     "term": "uang pensiun",
-     "zh": "退休金"
-    },
-    {
-     "term": "emas",
-     "zh": "黃金"
-    },
-    {
-     "term": "bijaksana",
-     "zh": "明智的、有智慧的"
-    },
-    {
-     "term": "Jangan makan terlalu banyak seafood, kalo engga bisa asam urat.",
-     "zh": "別吃太多海鮮，不然可能會痛風。"
-    }
-   ]
-  },
-  {
-   "id": "newwords-vi-20261215",
-   "lang": "vi",
-   "group": "20261215",
-   "title": "15 Dec 新單字",
-   "items": [
-    {
-     "term": "vẫn",
-     "zh": "還、仍然"
-    },
-    {
-     "term": "chỉ ... thôi",
-     "zh": "只……而已"
-    },
-    {
-     "term": "bị ho",
-     "zh": "咳嗽（生病）"
-    },
-    {
-     "term": "ho",
-     "zh": "咳嗽"
-    },
-    {
-     "term": "về lại",
-     "zh": "回到（回原本住的地方）"
-    },
-    {
-     "term": "rất mạnh",
-     "zh": "很強"
-    },
-    {
-     "term": "làm gì",
-     "zh": "做什麼"
-    },
-    {
-     "term": "giường",
-     "zh": "床"
-    },
-    {
-     "term": "dưới",
-     "zh": "下面、在……下"
-    },
-    {
-     "term": "giường trên",
-     "zh": "上鋪"
-    },
-    {
-     "term": "giường dưới",
-     "zh": "下鋪"
-    },
-    {
-     "term": "đặt",
-     "zh": "預訂"
-    },
-    {
-     "term": "nhà xe",
-     "zh": "巴士公司、巴士站點"
-    },
-    {
-     "term": "vé xe",
-     "zh": "車票"
-    },
-    {
-     "term": "số mấy",
-     "zh": "幾號"
-    },
-    {
-     "term": "chạy",
-     "zh": "跑；（車）開"
-    },
-    {
-     "term": "họ",
-     "zh": "他們"
-    },
-    {
-     "term": "không nói gì hết",
-     "zh": "什麼都沒說"
-    },
-    {
-     "term": "tới sớm",
-     "zh": "早到"
-    },
-    {
-     "term": "miễn phí",
-     "zh": "免費"
-    },
-    {
-     "term": "nữ",
-     "zh": "女"
-    },
-    {
-     "term": "nhà vệ sinh nam",
-     "zh": "男廁"
-    },
-    {
-     "term": "mấy",
-     "zh": "幾（個）"
-    },
-    {
-     "term": "mấy tiếng",
-     "zh": "幾個小時"
-    },
-    {
-     "term": "cuộc họp",
-     "zh": "會議"
-    },
-    {
-     "term": "họp",
-     "zh": "開會"
-    },
-    {
-     "term": "vào",
-     "zh": "進；到……裡"
-    },
-    {
-     "term": "thêm ... vào ...",
-     "zh": "把……加進……"
-    },
-    {
-     "term": "hạt chia",
-     "zh": "奇亞籽"
-    },
-    {
-     "term": "có thời gian",
-     "zh": "有時間"
-    },
-    {
-     "term": "còn thời gian",
-     "zh": "還有時間"
-    },
-    {
-     "term": "an toàn",
-     "zh": "安全"
-    },
-    {
-     "term": "Anh về lại Sài Gòn rồi.",
-     "zh": "我回到西貢了。"
-    },
-    {
-     "term": "Chiều nay anh sẽ quay lại Mũi Né.",
-     "zh": "今天下午我會回去美奈。"
-    },
-    {
-     "term": "Gió rất mạnh.",
-     "zh": "風很大。"
-    },
-    {
-     "term": "Chiều nay anh sẽ đi xe gì?",
-     "zh": "今天下午你要搭哪家的車？"
-    },
-    {
-     "term": "Lần trước anh cũng đi xe này.",
-     "zh": "上次我也是搭這家的車。"
-    },
-    {
-     "term": "Anh làm gì trên xe?",
-     "zh": "你在車上做什麼？"
-    },
-    {
-     "term": "Thỉnh thoảng anh dùng điện thoại hay máy tính.",
-     "zh": "有時候我用手機或電腦。"
-    },
-    {
-     "term": "Giường số mấy?",
-     "zh": "幾號床？"
-    },
-    {
-     "term": "Chiều nay mấy giờ xe chạy?",
-     "zh": "今天下午幾點發車？"
-    },
-    {
-     "term": "Anh phải tới nhà xe mấy giờ?",
-     "zh": "我得幾點到巴士站點？"
-    },
-    {
-     "term": "Họ không nói gì hết.",
-     "zh": "他們什麼都沒說。"
-    },
-    {
-     "term": "Họ thường nói phải tới sớm 15 phút.",
-     "zh": "他們通常說要提早 15 分鐘到。"
-    },
-    {
-     "term": "Họ cho nước miễn phí.",
-     "zh": "他們送免費的水。"
-    },
-    {
-     "term": "Nhà vệ sinh nam ở đây đúng không?",
-     "zh": "男廁在這裡，對嗎？"
-    },
-    {
-     "term": "Mấy tiếng rồi?",
-     "zh": "已經幾個小時了？"
-    },
-    {
-     "term": "Khách sạn cách nhà xe xa không?",
-     "zh": "飯店離巴士站點遠嗎？"
-    },
-    {
-     "term": "Khách sạn gần nhà xe.",
-     "zh": "飯店在巴士站點附近。"
-    },
-    {
-     "term": "Anh mua yến mạch này ở siêu thị ở Nha Trang.",
-     "zh": "這個燕麥是我在芽莊的超市買的。"
-    },
-    {
-     "term": "Anh có thêm gì vào yến mạch không?",
-     "zh": "你有在燕麥裡加什麼嗎？"
-    },
-    {
-     "term": "Anh ăn trưa chưa?",
-     "zh": "你吃午餐了沒？"
-    },
-    {
-     "term": "Chắc là sau cuộc họp, nếu còn thời gian thì anh sẽ ăn trưa.",
-     "zh": "大概開完會後，如果還有時間，我會吃午餐。"
-    }
-   ]
-  },
-  {
-   "id": "newwords-id-20261216",
-   "lang": "id",
-   "group": "20261216",
-   "title": "16 Dec 新單字",
-   "items": [
-    {
-     "term": "kali ini",
-     "zh": "這次"
-    },
-    {
-     "term": "konfirmasi",
-     "zh": "確認"
-    },
-    {
-     "term": "jalan utama",
-     "zh": "大馬路、主要道路"
-    },
-    {
-     "term": "strategis",
-     "zh": "地點好、位置方便（strategic）"
-    },
-    {
-     "term": "lokasi",
-     "zh": "地點、位置"
-    },
-    {
-     "term": "hamil",
-     "zh": "懷孕"
-    },
-    {
-     "term": "melahirkan",
-     "zh": "生小孩、分娩"
-    },
-    {
-     "term": "merah muda",
-     "zh": "粉紅色"
-    },
-    {
-     "term": "coklat",
-     "zh": "咖啡色、棕色（也是巧克力）"
-    },
-    {
-     "term": "abu-abu",
-     "zh": "灰色"
-    },
-    {
-     "term": "merah tua",
-     "zh": "深紅色（顏色＋tua＝深色）"
-    },
-    {
-     "term": "biru tua",
-     "zh": "深藍色"
-    },
-    {
-     "term": "air terjun",
-     "zh": "瀑布"
-    },
-    {
-     "term": "penyu",
-     "zh": "海龜"
-    },
-    {
-     "term": "kura-kura",
-     "zh": "陸龜、烏龜"
-    },
-    {
-     "term": "tradisional",
-     "zh": "傳統的"
-    },
-    {
-     "term": "pasar tradisional",
-     "zh": "傳統市場"
-    },
-    {
-     "term": "kira-kira",
-     "zh": "大約"
-    },
-    {
-     "term": "pemandangan",
-     "zh": "風景、景色"
-    },
-    {
-     "term": "termasuk",
-     "zh": "包括"
-    },
-    {
-     "term": "gantiin",
-     "zh": "取代（口語，menggantikan）"
-    },
-    {
-     "term": "perusahaan",
-     "zh": "公司"
-    },
-    {
-     "term": "perang",
-     "zh": "戰爭"
-    },
-    {
-     "term": "kelas berikutnya",
-     "zh": "下一堂課"
-    },
-    {
-     "term": "Saya dengar orang di sana ramah.",
-     "zh": "我聽說那裡的人很友善。"
-    },
-    {
-     "term": "Saya dengar kami harus booking hotel lebih awal.",
-     "zh": "我聽說我們得早點訂飯店。"
-    },
-    {
-     "term": "Saya dengar stock market engga bagus akhir-akhir ini.",
-     "zh": "我聽說股市最近不太好。"
-    }
-   ]
-  },
-  {
-   "id": "newwords-id-20261216b",
-   "lang": "id",
-   "group": "20261216",
-   "title": "16 Dec 新單字（補充）",
-   "items": [
-    {
-     "term": "menginap",
-     "zh": "住宿、過夜"
-    },
-    {
-     "term": "ombak",
-     "zh": "海浪"
-    },
-    {
-     "term": "turun",
-     "zh": "下降、往下走"
-    },
-    {
-     "term": "oren",
-     "zh": "橘色（口語，也說 oranye）"
-    },
-    {
-     "term": "ungu",
-     "zh": "紫色"
-    },
-    {
-     "term": "cocok",
-     "zh": "合適、合得來"
-    },
-    {
-     "term": "sewa",
-     "zh": "租、租金"
-    },
-    {
-     "term": "berangkat",
-     "zh": "出發、動身"
-    },
-    {
-     "term": "danau",
-     "zh": "湖泊"
-    },
-    {
-     "term": "alam",
-     "zh": "大自然"
-    },
-    {
-     "term": "khawatir",
-     "zh": "擔心"
-    },
-    {
-     "term": "berhenti",
-     "zh": "停下、停止"
-    },
-    {
-     "term": "menjadi",
-     "zh": "成為、變成（比 jadi 正式）"
-    },
-    {
-     "term": "ketika",
-     "zh": "當⋯⋯的時候"
-    },
-    {
-     "term": "tidak sempat",
-     "zh": "來不及、沒時間做某事"
-    },
-    {
-     "term": "percaya diri",
-     "zh": "有自信"
-    },
-    {
-     "term": "hari libur",
-     "zh": "假日、休假日"
-    },
-    {
-     "term": "direnovasi",
-     "zh": "被翻修、經過整修"
-    },
-    {
-     "term": "setelah",
-     "zh": "在⋯⋯之後"
-    },
-    {
-     "term": "sukses",
-     "zh": "成功、有成就"
-    },
-    {
-     "term": "Aku bangun terlambat, jadi aku tidak sempat sarapan.",
-     "zh": "我起晚了，所以來不及吃早餐。"
-    },
-    {
-     "term": "Dia jadi lebih percaya diri sekarang.",
-     "zh": "他現在變得更有自信了。"
-    }
-   ]
-  },
-  {
-   "id": "newwords-vi-shots-20261213",
-   "lang": "vi",
-   "group": "20261213",
-   "title": "13 Dec 截圖新單字",
-   "items": [
-    {
-     "term": "rau xào",
-     "zh": "炒青菜"
-    },
-    {
-     "term": "tái",
-     "zh": "半生（牛肉）"
-    },
-    {
-     "term": "gội đầu",
-     "zh": "洗頭"
-    }
-   ]
-  },
-  {
-   "id": "newwords-vi-20261217",
-   "lang": "vi",
-   "group": "20261217",
-   "title": "17 Dec 新單字",
-   "items": [
-    {
-     "term": "không ngon",
-     "zh": "不好（睡不好／不好吃）"
-    },
-    {
-     "term": "thức khuya",
-     "zh": "熬夜"
-    },
-    {
-     "term": "thức",
-     "zh": "醒著、沒睡"
-    },
-    {
-     "term": "khuya",
-     "zh": "深夜"
-    },
-    {
-     "term": "hẹn hò",
-     "zh": "約會"
-    },
-    {
-     "term": "nhật ký",
-     "zh": "日記"
-    },
-    {
-     "term": "viết",
-     "zh": "寫"
-    },
-    {
-     "term": "viết nhật ký",
-     "zh": "寫日記"
-    },
-    {
-     "term": "những",
-     "zh": "（複數標記）那些"
-    },
-    {
-     "term": "những thứ",
-     "zh": "那些東西"
-    },
-    {
-     "term": "đọc",
-     "zh": "讀"
-    },
-    {
-     "term": "cho ý kiến",
-     "zh": "給意見"
-    },
-    {
-     "term": "đều",
-     "zh": "都"
-    },
-    {
-     "term": "phí",
-     "zh": "費用"
-    },
-    {
-     "term": "có phí",
-     "zh": "要付費"
-    },
-    {
-     "term": "đô",
-     "zh": "美元"
-    },
-    {
-     "term": "giúp",
-     "zh": "幫忙"
-    },
-    {
-     "term": "bận hơn",
-     "zh": "比較忙"
-    },
-    {
-     "term": "làm thêm",
-     "zh": "再多做（一些）"
-    },
-    {
-     "term": "vui",
-     "zh": "好玩、開心"
-    },
-    {
-     "term": "ngày càng",
-     "zh": "越來越"
-    },
-    {
-     "term": "ngoại ngữ",
-     "zh": "外語"
-    },
-    {
-     "term": "tương lai",
-     "zh": "未來"
-    },
-    {
-     "term": "trong tương lai",
-     "zh": "在未來"
-    },
-    {
-     "term": "trả lời",
-     "zh": "回答"
-    },
-    {
-     "term": "câu trả lời",
-     "zh": "答案"
-    },
-    {
-     "term": "câu hỏi",
-     "zh": "問題"
-    },
-    {
-     "term": "độc",
-     "zh": "毒"
-    },
-    {
-     "term": "nghe rồi",
-     "zh": "聽到了"
-    },
-    {
-     "term": "nhạc",
-     "zh": "音樂"
-    },
-    {
-     "term": "nghe nhạc",
-     "zh": "聽音樂"
-    },
-    {
-     "term": "ký tên",
-     "zh": "簽名"
-    },
-    {
-     "term": "loại nhạc",
-     "zh": "音樂類型"
-    },
-    {
-     "term": "phim",
-     "zh": "電影"
-    },
-    {
-     "term": "nhạc phim",
-     "zh": "電影配樂"
-    },
-    {
-     "term": "ngắn",
-     "zh": "短"
-    },
-    {
-     "term": "chán",
-     "zh": "無聊"
-    },
-    {
-     "term": "Hôm qua anh ngủ không ngon.",
-     "zh": "昨天我睡得不好。"
-    },
-    {
-     "term": "Một giờ hay hai giờ sáng.",
-     "zh": "凌晨一點或兩點。"
-    },
-    {
-     "term": "Mỗi tối anh hẹn hò với AI.",
-     "zh": "每天晚上我跟 AI 約會。"
-    },
-    {
-     "term": "Anh viết nhật ký mỗi ngày.",
-     "zh": "我每天寫日記。"
-    },
-    {
-     "term": "Anh nói AI đọc nhật ký của anh và cho ý kiến về những thứ anh viết.",
-     "zh": "我叫 AI 讀我的日記，對我寫的東西給意見。"
-    },
-    {
-     "term": "Những homestay ở đây rẻ và đẹp.",
-     "zh": "這裡的民宿又便宜又漂亮。"
-    },
-    {
-     "term": "Những người tới đây đều rất thích bánh này.",
-     "zh": "來這裡的人都很喜歡這個餅。"
-    },
-    {
-     "term": "100 đô 1 tháng hả?",
-     "zh": "一個月 100 美元喔？"
-    },
-    {
-     "term": "Anh cần dùng nhiều hơn.",
-     "zh": "我需要用更多。"
-    },
-    {
-     "term": "Anh sẽ tiếp tục làm thêm một chút sau khi học tiếng Việt.",
-     "zh": "學完越南文以後，我會繼續再做一點。"
-    },
-    {
-     "term": "Làm với AI rất vui.",
-     "zh": "跟 AI 一起做很好玩。"
-    },
-    {
-     "term": "AI ngày càng thông minh.",
-     "zh": "AI 越來越聰明。"
-    },
-    {
-     "term": "Trong tương lai, anh nghĩ là con người cần học ngoại ngữ không?",
-     "zh": "你覺得未來人類還需要學外語嗎？"
-    },
-    {
-     "term": "Nếu AI trả lời nhanh chắc là con người không cần học ngoại ngữ.",
-     "zh": "如果 AI 回答得很快，人類大概就不需要學外語了。"
-    },
-    {
-     "term": "Em cũng nghĩ vậy.",
-     "zh": "我也這麼想。"
-    },
-    {
-     "term": "Em thích coi phim.",
-     "zh": "我喜歡看電影。"
-    },
-    {
-     "term": "Em thích nghe nhạc phim.",
-     "zh": "我喜歡聽電影配樂。"
-    }
-   ]
-  },
-  {
-   "id": "speak-stuck-20261219",
-   "lang": "en",
-   "group": "20261219",
-   "title": "2026-12-19 口說卡住的句子",
-   "auto": true,
-   "items": [
-    {
-     "term": "I upgraded my plan because I use it a lot.",
-     "zh": "我升級了方案，因為我用得很多。"
-    }
-   ]
-  },
-  {
-   "id": "newwords-id-20261221",
-   "lang": "id",
-   "group": "20261221",
-   "title": "21 Dec 新單字",
-   "items": [
-    {
-     "term": "sama di sini",
-     "zh": "我也是（這裡也一樣）"
-    },
-    {
-     "term": "sejak kapan",
-     "zh": "從什麼時候開始（＝dari kapan）"
-    },
-    {
-     "term": "sampai kapan",
-     "zh": "到什麼時候"
-    },
-    {
-     "term": "bahaya",
-     "zh": "危險"
-    },
-    {
-     "term": "tadi siang",
-     "zh": "今天中午（剛剛那個中午）"
-    },
-    {
-     "term": "batuk",
-     "zh": "咳嗽"
-    },
-    {
-     "term": "terbang",
-     "zh": "飛、搭飛機"
-    },
-    {
-     "term": "rumit",
-     "zh": "複雜（＝kompleks）"
-    },
-    {
-     "term": "dua hari pertama",
-     "zh": "頭兩天"
-    },
-    {
-     "term": "pasar malam",
-     "zh": "夜市"
-    },
-    {
-     "term": "lumba-lumba",
-     "zh": "海豚"
-    },
-    {
-     "term": "monyet",
-     "zh": "猴子"
-    },
-    {
-     "term": "langsung",
-     "zh": "直接（pesawat langsung＝直飛班機）"
-    },
-    {
-     "term": "jernih",
-     "zh": "清澈"
-    },
-    {
-     "term": "pelabuhan",
-     "zh": "港口"
-    },
-    {
-     "term": "dibuat dari",
-     "zh": "用⋯⋯做的"
-    },
-    {
-     "term": "jual",
-     "zh": "賣"
-    },
-    {
-     "term": "kain",
-     "zh": "布"
-    },
-    {
-     "term": "pagi-pagi",
-     "zh": "一大早"
-    },
-    {
-     "term": "merayakan",
-     "zh": "慶祝"
-    },
-    {
-     "term": "kesempatan",
-     "zh": "機會（ambil kesempatan＝把握機會）"
-    },
-    {
-     "term": "Imlek",
-     "zh": "農曆新年"
-    },
-    {
-     "term": "penasaran",
-     "zh": "好奇、想知道"
-    },
-    {
-     "term": "semoga",
-     "zh": "希望、但願"
-    },
-    {
-     "term": "kayaknya",
-     "zh": "好像、看起來（口語）"
-    },
-    {
-     "term": "pabrik",
-     "zh": "工廠"
-    },
-    {
-     "term": "tidak stabil",
-     "zh": "不穩定"
-    },
-    {
-     "term": "bertahan",
-     "zh": "撐下去、熬過"
-    },
-    {
-     "term": "sekurang-kurangnya",
-     "zh": "至少"
-    },
-    {
-     "term": "terjadi",
-     "zh": "發生"
-    },
-    {
-     "term": "tengah malam",
-     "zh": "半夜、午夜"
-    },
-    {
-     "term": "berubah",
-     "zh": "改變、變化"
-    },
-    {
-     "term": "istimewa",
-     "zh": "特別的"
-    },
-    {
-     "term": "Katanya makanan ini dibuat dari ikan.",
-     "zh": "聽說這道菜是用魚做的。"
-    },
-    {
-     "term": "Katanya tahun depan banyak orang harus ganti kerja.",
-     "zh": "聽說明年很多人得換工作。"
-    },
-    {
-     "term": "Kamu tahu dari mana?",
-     "zh": "你從哪裡知道的？"
-    },
-    {
-     "term": "Siapa yang bilang?",
-     "zh": "誰說的？"
-    },
-    {
-     "term": "Kayaknya bagus ya.",
-     "zh": "好像很不錯耶。"
-    },
-    {
-     "term": "Semoga benar ya.",
-     "zh": "希望是真的。"
-    }
-   ]
-  },
-  {
-   "id": "newwords-vi-ob-20261217-202612230857",
-   "lang": "vi",
-   "group": "20261217",
-   "title": "12/17 精華筆記加卡",
-   "items": [
-    {
-     "term": "ngủ không ngon",
-     "zh": "睡不好"
-    },
-    {
-     "term": "Anh thức khuya coi phim đúng không?",
-     "zh": "你熬夜看電影，對嗎？"
-    },
-    {
-     "term": "Anh làm nhiều thứ với AI.",
-     "zh": "我用 AI 做很多事"
-    },
-    {
-     "term": "những cái",
-     "zh": "那些（東西）"
-    },
-    {
-     "term": "nhanh hơn",
-     "zh": "更快"
-    },
-    {
-     "term": "nhiều thời gian hơn",
-     "zh": "更多時間"
-    },
-    {
-     "term": "AI giúp anh làm nhanh hơn.",
-     "zh": "AI 幫我做得更快"
-    },
-    {
-     "term": "AI giúp anh có nhiều thời gian hơn.",
-     "zh": "AI 讓我有更多時間"
-    },
-    {
-     "term": "AI trả lời rất nhanh.",
-     "zh": "AI 回答得很快"
-    },
-    {
-     "term": "làm với AI",
-     "zh": "跟 AI 一起做"
-    },
-    {
-     "term": "một năm rồi",
-     "zh": "一年了"
-    },
-    {
-     "term": "Bình thường em không nghe nhạc.",
-     "zh": "我平常不聽音樂"
-    },
-    {
-     "term": "Em thích nhìn những cái này. Rất là đẹp.",
-     "zh": "我喜歡看這些東西，很漂亮"
-    },
-    {
-     "term": "Mình học xong rồi.",
-     "zh": "我們學完了"
-    }
-   ]
-  }
- ]
+  ]
 }
