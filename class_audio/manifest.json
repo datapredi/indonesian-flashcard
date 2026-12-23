@@ -8877,5 +8877,29 @@
   "file": "vi-17dech-7.m4a",
   "from": "12/17 17:30 上課",
   "group": "20261217"
+ },
+ {
+  "id": "vi-17decm-1",
+  "lang": "vi",
+  "text": "ngủ không ngon",
+  "file": "vi-17decm-1.m4a",
+  "from": "拼接",
+  "group": "20261217"
+ },
+ {
+  "id": "vi-17decm-2",
+  "lang": "vi",
+  "text": "thử",
+  "file": "vi-17decm-2.m4a",
+  "from": "12/17 3:49 上課",
+  "group": "20261217"
+ },
+ {
+  "id": "vi-17decm-3",
+  "lang": "vi",
+  "text": "thông minh",
+  "file": "vi-17decm-3.m4a",
+  "from": "12/17 4:52 上課",
+  "group": "20261217"
  }
 ]
