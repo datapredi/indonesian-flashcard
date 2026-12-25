@@ -9439,11 +9439,11 @@
   "group": "20261223"
  },
  {
-  "id": "vi-23dec-ai40",
+  "id": "vi-23dec-ai40b",
   "lang": "vi",
   "text": "Visa của anh sẽ hết hạn ngày mai.",
-  "file": "vi-23dec-ai40.m4a",
-  "from": "AI 老師聲音 12/25（老師待確認）",
+  "file": "vi-23dec-ai40b.m4a",
+  "from": "AI 老師聲音",
   "group": "20261223"
  },
  {
@@ -9451,7 +9451,7 @@
   "lang": "vi",
   "text": "Anh học 40 bài tiếng Thái trên Italki.",
   "file": "vi-23dec-ai42.m4a",
-  "from": "AI 老師聲音 12/25（老師待確認）",
+  "from": "AI 老師聲音",
   "group": "20261223"
  },
  {
@@ -9459,7 +9459,7 @@
   "lang": "vi",
   "text": "Anh đang ở quán cà phê học tiếng Việt và tiếng Indonesia.",
   "file": "vi-23dec-ai47.m4a",
-  "from": "AI 老師聲音 12/25（老師待確認）",
+  "from": "AI 老師聲音",
   "group": "20261223"
  },
  {
@@ -9467,7 +9467,7 @@
   "lang": "vi",
   "text": "Ở đây, 100 đô Mỹ mua được nhiều hải sản hơn ở Mỹ.",
   "file": "vi-23dec-ai50.m4a",
-  "from": "AI 老師聲音 12/25（老師待確認）",
+  "from": "AI 老師聲音",
   "group": "20261223"
  },
  {
@@ -9475,7 +9475,7 @@
   "lang": "vi",
   "text": "Ở đây đồ ăn Việt ngon hơn đồ ăn Việt ở Đài Loan.",
   "file": "vi-23dec-ai51.m4a",
-  "from": "AI 老師聲音 12/25（老師待確認）",
+  "from": "AI 老師聲音",
   "group": "20261223"
  },
  {
@@ -10906,6 +10906,4236 @@
   "file": "id-ai-8d0d8258.m4a",
   "from": "AI 老師聲音",
   "group": "20261223",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-b638a61c8e",
+  "lang": "vi",
+  "text": "trễ hơn",
+  "file": "vi-ai-b638a61c8e.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-628285b93d",
+  "lang": "vi",
+  "text": "Bạn bao nhiêu tuổi?",
+  "file": "vi-ai-628285b93d.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-669818a3f4",
+  "lang": "vi",
+  "text": "ngân hàng",
+  "file": "vi-ai-669818a3f4.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-78784d671a",
+  "lang": "vi",
+  "text": "cửa hàng",
+  "file": "vi-ai-78784d671a.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-d38b1f4a79",
+  "lang": "vi",
+  "text": "con mèo",
+  "file": "vi-ai-d38b1f4a79.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-4a2ebdfbac",
+  "lang": "vi",
+  "text": "tắc xi",
+  "file": "vi-ai-4a2ebdfbac.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-d63a13c77f",
+  "lang": "vi",
+  "text": "già",
+  "file": "vi-ai-d63a13c77f.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-4745420c95",
+  "lang": "vi",
+  "text": "bạn có thích không?",
+  "file": "vi-ai-4745420c95.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-41334eb963",
+  "lang": "vi",
+  "text": "quán ăn",
+  "file": "vi-ai-41334eb963.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-2cb1b78013",
+  "lang": "vi",
+  "text": "tin",
+  "file": "vi-ai-2cb1b78013.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-ef6c08487d",
+  "lang": "vi",
+  "text": "người yêu",
+  "file": "vi-ai-ef6c08487d.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-b333b1ee2b",
+  "lang": "vi",
+  "text": "bình minh",
+  "file": "vi-ai-b333b1ee2b.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-064e594800",
+  "lang": "vi",
+  "text": "ngày làm việc",
+  "file": "vi-ai-064e594800.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-9b35f95f23",
+  "lang": "vi",
+  "text": "đẹp trai",
+  "file": "vi-ai-9b35f95f23.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-93d82ec81c",
+  "lang": "vi",
+  "text": "đồ ăn Trung Quốc",
+  "file": "vi-ai-93d82ec81c.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-9086183a71",
+  "lang": "vi",
+  "text": "trẻ",
+  "file": "vi-ai-9086183a71.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-868b488c3f",
+  "lang": "vi",
+  "text": "Bạn biết đi xe máy không?",
+  "file": "vi-ai-868b488c3f.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-36d385d896",
+  "lang": "vi",
+  "text": "Bạn biết lái ô tô không?",
+  "file": "vi-ai-36d385d896.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-f4b6c473ea",
+  "lang": "vi",
+  "text": "tên của em",
+  "file": "vi-ai-f4b6c473ea.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-f916b25944",
+  "lang": "vi",
+  "text": "không phải anh",
+  "file": "vi-ai-f916b25944.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-5e41098809",
+  "lang": "vi",
+  "text": "em có thích không?",
+  "file": "vi-ai-5e41098809.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-a35cb1885d",
+  "lang": "vi",
+  "text": "xin lỗi",
+  "file": "vi-ai-a35cb1885d.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-3d8250de0d",
+  "lang": "vi",
+  "text": "Em biết đi xe máy không?",
+  "file": "vi-ai-3d8250de0d.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-9c7428e39d",
+  "lang": "vi",
+  "text": "Em biết lái ô tô không?",
+  "file": "vi-ai-9c7428e39d.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-6684c08b3d",
+  "lang": "vi",
+  "text": "cái quần",
+  "file": "vi-ai-6684c08b3d.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-23a8971409",
+  "lang": "vi",
+  "text": "em đang làm gì đấy?",
+  "file": "vi-ai-23a8971409.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-2be694574d",
+  "lang": "vi",
+  "text": "gần khách sạn",
+  "file": "vi-ai-2be694574d.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-9a4a7335c6",
+  "lang": "vi",
+  "text": "tắm",
+  "file": "vi-ai-9a4a7335c6.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-da47685b06",
+  "lang": "vi",
+  "text": "đang làm việc",
+  "file": "vi-ai-da47685b06.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-c6b4c5c120",
+  "lang": "vi",
+  "text": "Hơi đói",
+  "file": "vi-ai-c6b4c5c120.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-a28843eeec",
+  "lang": "vi",
+  "text": "Ở gần đây",
+  "file": "vi-ai-a28843eeec.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-978479d24e",
+  "lang": "vi",
+  "text": "thế nào",
+  "file": "vi-ai-978479d24e.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-8249410061",
+  "lang": "vi",
+  "text": "Muốn ăn gì?",
+  "file": "vi-ai-8249410061.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-b943600db0",
+  "lang": "vi",
+  "text": "Nhà vệ sinh ở đâu?",
+  "file": "vi-ai-b943600db0.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-651087f6ec",
+  "lang": "vi",
+  "text": "Em tên gì?",
+  "file": "vi-ai-651087f6ec.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-6b6b0104a3",
+  "lang": "vi",
+  "text": "Em có người yêu chưa?",
+  "file": "vi-ai-6b6b0104a3.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-9d6d50fb6c",
+  "lang": "vi",
+  "text": "Em là giáo viên tiếng Việt của anh.",
+  "file": "vi-ai-9d6d50fb6c.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-55f9c581df",
+  "lang": "vi",
+  "text": "có ngon không",
+  "file": "vi-ai-55f9c581df.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-98ae977edf",
+  "lang": "vi",
+  "text": "một triệu",
+  "file": "vi-ai-98ae977edf.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-e9dfc54fbf",
+  "lang": "vi",
+  "text": "làm việc bao lâu rồi",
+  "file": "vi-ai-e9dfc54fbf.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-874ecac2ea",
+  "lang": "vi",
+  "text": "một năm",
+  "file": "vi-ai-874ecac2ea.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-a68692096f",
+  "lang": "vi",
+  "text": "cơm trắng",
+  "file": "vi-ai-a68692096f.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-3780890fbc",
+  "lang": "vi",
+  "text": "áo",
+  "file": "vi-ai-3780890fbc.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-afa28142f3",
+  "lang": "vi",
+  "text": "phụ nữ",
+  "file": "vi-ai-afa28142f3.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-db9b324174",
+  "lang": "vi",
+  "text": "với anh",
+  "file": "vi-ai-db9b324174.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-ca6d539beb",
+  "lang": "vi",
+  "text": "màu",
+  "file": "vi-ai-ca6d539beb.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-777b834744",
+  "lang": "vi",
+  "text": "đi cùng",
+  "file": "vi-ai-777b834744.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-e258df650f",
+  "lang": "vi",
+  "text": "công việc",
+  "file": "vi-ai-e258df650f.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-c4c1612ceb",
+  "lang": "vi",
+  "text": "em thế nào",
+  "file": "vi-ai-c4c1612ceb.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-8bfd71e35c",
+  "lang": "vi",
+  "text": "món ăn Trung Quốc",
+  "file": "vi-ai-8bfd71e35c.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-cda7053def",
+  "lang": "vi",
+  "text": "em biết lái xe không",
+  "file": "vi-ai-cda7053def.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-74556d9eee",
+  "lang": "vi",
+  "text": "đang làm gì",
+  "file": "vi-ai-74556d9eee.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-0189c1e5b1",
+  "lang": "vi",
+  "text": "khó lắm",
+  "file": "vi-ai-0189c1e5b1.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-797ea953bd",
+  "lang": "vi",
+  "text": "em làm việc bao lâu rồi",
+  "file": "vi-ai-797ea953bd.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-18dec4c7ed",
+  "lang": "vi",
+  "text": "đây là cái gì",
+  "file": "vi-ai-18dec4c7ed.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-97394d0210",
+  "lang": "vi",
+  "text": "mít",
+  "file": "vi-ai-97394d0210.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-7279ac1be0",
+  "lang": "vi",
+  "text": "giáo viên",
+  "file": "vi-ai-7279ac1be0.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-a65360ee72",
+  "lang": "vi",
+  "text": "trà đá",
+  "file": "vi-ai-a65360ee72.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-80852de093",
+  "lang": "vi",
+  "text": "đá bình thường",
+  "file": "vi-ai-80852de093.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-994bc3a1d0",
+  "lang": "vi",
+  "text": "cho anh xem menu được không",
+  "file": "vi-ai-994bc3a1d0.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-3bfaa3857c",
+  "lang": "vi",
+  "text": "cho hai chai bia",
+  "file": "vi-ai-3bfaa3857c.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-2a152a1c5a",
+  "lang": "vi",
+  "text": "hai giờ chiều",
+  "file": "vi-ai-2a152a1c5a.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-7a8a424251",
+  "lang": "vi",
+  "text": "tám giờ tối",
+  "file": "vi-ai-7a8a424251.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-06beef92d7",
+  "lang": "vi",
+  "text": "ba giờ chiều",
+  "file": "vi-ai-06beef92d7.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-e5c76669f1",
+  "lang": "vi",
+  "text": "bốn giờ chiều",
+  "file": "vi-ai-e5c76669f1.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-8287f92f18",
+  "lang": "vi",
+  "text": "sáu giờ sáng",
+  "file": "vi-ai-8287f92f18.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-6de8490dee",
+  "lang": "vi",
+  "text": "chín giờ sáng",
+  "file": "vi-ai-6de8490dee.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-2d467ba6b2",
+  "lang": "vi",
+  "text": "ít người",
+  "file": "vi-ai-2d467ba6b2.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-37fadce820",
+  "lang": "vi",
+  "text": "đông người",
+  "file": "vi-ai-37fadce820.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-ea8f42e0c0",
+  "lang": "vi",
+  "text": "sáu giờ chiều",
+  "file": "vi-ai-ea8f42e0c0.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-6277111b21",
+  "lang": "vi",
+  "text": "em ăn cơm chưa",
+  "file": "vi-ai-6277111b21.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-849c6397a2",
+  "lang": "vi",
+  "text": "anh không khỏe",
+  "file": "vi-ai-849c6397a2.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-3dc807a333",
+  "lang": "vi",
+  "text": "lười",
+  "file": "vi-ai-3dc807a333.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-ba0b68feb0",
+  "lang": "vi",
+  "text": "đắng",
+  "file": "vi-ai-ba0b68feb0.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-bf6fac5802",
+  "lang": "vi",
+  "text": "công an",
+  "file": "vi-ai-bf6fac5802.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-eeac6d594d",
+  "lang": "vi",
+  "text": "cứng rồi",
+  "file": "vi-ai-eeac6d594d.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-95c5e8d29e",
+  "lang": "vi",
+  "text": "em có hiểu tiếng Anh không?",
+  "file": "vi-ai-95c5e8d29e.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-e229cc96bc",
+  "lang": "vi",
+  "text": "Em có hiểu tiếng Trung không?",
+  "file": "vi-ai-e229cc96bc.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-e71f8cc06e",
+  "lang": "vi",
+  "text": "Việt",
+  "file": "vi-ai-e71f8cc06e.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-8e81b87c92",
+  "lang": "vi",
+  "text": "Chào em",
+  "file": "vi-ai-8e81b87c92.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-110e29f055",
+  "lang": "vi",
+  "text": "bạn của em",
+  "file": "vi-ai-110e29f055.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-98184bb926",
+  "lang": "vi",
+  "text": "hai mươi tuổi",
+  "file": "vi-ai-98184bb926.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-1dc8b13cb1",
+  "lang": "vi",
+  "text": "mười chín tuổi",
+  "file": "vi-ai-1dc8b13cb1.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-ef8c99b535",
+  "lang": "vi",
+  "text": "hai mươi mốt tuổi",
+  "file": "vi-ai-ef8c99b535.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-5aec6b4f38",
+  "lang": "vi",
+  "text": "mười tám tuổi",
+  "file": "vi-ai-5aec6b4f38.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-9d0889f949",
+  "lang": "vi",
+  "text": "mười hai",
+  "file": "vi-ai-9d0889f949.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-cfd94c7e38",
+  "lang": "vi",
+  "text": "mười bốn",
+  "file": "vi-ai-cfd94c7e38.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-76b166418c",
+  "lang": "vi",
+  "text": "mười lăm",
+  "file": "vi-ai-76b166418c.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-7be3b245c0",
+  "lang": "vi",
+  "text": "mười sáu",
+  "file": "vi-ai-7be3b245c0.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-0f82f1f72e",
+  "lang": "vi",
+  "text": "mười bảy",
+  "file": "vi-ai-0f82f1f72e.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-35a7bd9621",
+  "lang": "vi",
+  "text": "mười tám",
+  "file": "vi-ai-35a7bd9621.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-ae45f82930",
+  "lang": "vi",
+  "text": "mười chín",
+  "file": "vi-ai-ae45f82930.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-bb28817a32",
+  "lang": "vi",
+  "text": "lầu",
+  "file": "vi-ai-bb28817a32.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-dd73c8a4a0",
+  "lang": "vi",
+  "text": "Em là người Việt Nam phải không?",
+  "file": "vi-ai-dd73c8a4a0.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-163c37647d",
+  "lang": "vi",
+  "text": "Em muốn ăn gì?",
+  "file": "vi-ai-163c37647d.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-c3fb616ce8",
+  "lang": "vi",
+  "text": "ở kia",
+  "file": "vi-ai-c3fb616ce8.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-63bc763c35",
+  "lang": "vi",
+  "text": "Anh rất thích em.",
+  "file": "vi-ai-63bc763c35.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-5c1cffbaa8",
+  "lang": "vi",
+  "text": "Anh yêu em.",
+  "file": "vi-ai-5c1cffbaa8.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-2c7824681b",
+  "lang": "vi",
+  "text": "anh ở đây ba ngày rồi",
+  "file": "vi-ai-2c7824681b.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-96a6446c53",
+  "lang": "vi",
+  "text": "đồ ăn Việt Nam",
+  "file": "vi-ai-96a6446c53.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-1c4f729833",
+  "lang": "vi",
+  "text": "Anh thích đồ ăn Việt Nam lắm.",
+  "file": "vi-ai-1c4f729833.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-ed7f0e7e51",
+  "lang": "vi",
+  "text": "Em đẹp lắm.",
+  "file": "vi-ai-ed7f0e7e51.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-36f69b25cc",
+  "lang": "vi",
+  "text": "hai triệu",
+  "file": "vi-ai-36f69b25cc.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-0c9ad66fd0",
+  "lang": "vi",
+  "text": "hai cốc bia",
+  "file": "vi-ai-0c9ad66fd0.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-eddcec019b",
+  "lang": "vi",
+  "text": "hai ly bia",
+  "file": "vi-ai-eddcec019b.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-45c8a976f2",
+  "lang": "vi",
+  "text": "tối mai",
+  "file": "vi-ai-45c8a976f2.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-22ef937053",
+  "lang": "vi",
+  "text": "thì sao",
+  "file": "vi-ai-22ef937053.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-18301973eb",
+  "lang": "vi",
+  "text": "đồ ăn Thái",
+  "file": "vi-ai-18301973eb.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-025eb28b30",
+  "lang": "vi",
+  "text": "em đã đi Thái Lan chưa",
+  "file": "vi-ai-025eb28b30.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-14e03edf25",
+  "lang": "vi",
+  "text": "anh muốn cái này",
+  "file": "vi-ai-14e03edf25.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-208da75ba8",
+  "lang": "vi",
+  "text": "cà phê đá",
+  "file": "vi-ai-208da75ba8.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-11ea3f0066",
+  "lang": "vi",
+  "text": "cà phê trứng",
+  "file": "vi-ai-11ea3f0066.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-034b7f2647",
+  "lang": "vi",
+  "text": "Anh mua cà phê và bánh mì.",
+  "file": "vi-ai-034b7f2647.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-a0a1f50c5c",
+  "lang": "vi",
+  "text": "Có bánh mì không?",
+  "file": "vi-ai-a0a1f50c5c.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-49884ba385",
+  "lang": "vi",
+  "text": "có cơm tấm không?",
+  "file": "vi-ai-49884ba385.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-94b92e7533",
+  "lang": "vi",
+  "text": "Có sinh tố xoài không?",
+  "file": "vi-ai-94b92e7533.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-204f0e20f6",
+  "lang": "vi",
+  "text": "không đường đá bình thường",
+  "file": "vi-ai-204f0e20f6.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-e9879ec7a8",
+  "lang": "vi",
+  "text": "Em nói được tiếng Việt không?",
+  "file": "vi-ai-e9879ec7a8.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-8e2093d620",
+  "lang": "vi",
+  "text": "anh học tiếng việt ở đài loan",
+  "file": "vi-ai-8e2093d620.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-ced5bce5d6",
+  "lang": "vi",
+  "text": "tại sao",
+  "file": "vi-ai-ced5bce5d6.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-9ce36e0191",
+  "lang": "vi",
+  "text": "Bạn nói được tiếng Việt không?",
+  "file": "vi-ai-9ce36e0191.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-c9d5d9898f",
+  "lang": "vi",
+  "text": "áo dài",
+  "file": "vi-ai-c9d5d9898f.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-10957d7e40",
+  "lang": "vi",
+  "text": "tôi",
+  "file": "vi-ai-10957d7e40.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-d15acec26b",
+  "lang": "vi",
+  "text": "Không có gì anh",
+  "file": "vi-ai-d15acec26b.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-18e7a29656",
+  "lang": "vi",
+  "text": "thịt kho",
+  "file": "vi-ai-18e7a29656.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-ad971f7063",
+  "lang": "vi",
+  "text": "bác",
+  "file": "vi-ai-ad971f7063.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-e89070787b",
+  "lang": "vi",
+  "text": "cô",
+  "file": "vi-ai-e89070787b.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-1a368bacce",
+  "lang": "vi",
+  "text": "chín",
+  "file": "vi-ai-1a368bacce.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-b9e66d000c",
+  "lang": "vi",
+  "text": "ba mươi nghìn",
+  "file": "vi-ai-b9e66d000c.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-923cfc788d",
+  "lang": "vi",
+  "text": "ba chục",
+  "file": "vi-ai-923cfc788d.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-51d126d3b3",
+  "lang": "vi",
+  "text": "Anh thích bún bò huế.",
+  "file": "vi-ai-51d126d3b3.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-931c5b0341",
+  "lang": "vi",
+  "text": "Bánh mì này ngon lắm.",
+  "file": "vi-ai-931c5b0341.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-5b8b6ff555",
+  "lang": "vi",
+  "text": "Ở đây đẹp lắm",
+  "file": "vi-ai-5b8b6ff555.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-7fc7b8288a",
+  "lang": "vi",
+  "text": "Cái đó là gì?",
+  "file": "vi-ai-7fc7b8288a.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-30b54023e7",
+  "lang": "vi",
+  "text": "Đây là Dahab, ở đây đẹp lắm.",
+  "file": "vi-ai-30b54023e7.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-5afcb8630b",
+  "lang": "vi",
+  "text": "Bây giờ, anh đang ở Châu Âu, ở Ai Cập.",
+  "file": "vi-ai-5afcb8630b.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-cdb42b6361",
+  "lang": "vi",
+  "text": "Bây giờ, em đang ở Châu Á, ở Việt Nam, ở Phan Thiết.",
+  "file": "vi-ai-cdb42b6361.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-2f6c8c51cd",
+  "lang": "vi",
+  "text": "Anh biết tiếng Đức",
+  "file": "vi-ai-2f6c8c51cd.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-cbafecbf79",
+  "lang": "vi",
+  "text": "Anh nói tiếng Anh và tiếng Quan Thoại.",
+  "file": "vi-ai-cbafecbf79.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-b663cd49b9",
+  "lang": "vi",
+  "text": "Còn tiếng Đức?",
+  "file": "vi-ai-b663cd49b9.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-c63ae34068",
+  "lang": "vi",
+  "text": "Anh biết ăn nước mắm không?",
+  "file": "vi-ai-c63ae34068.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-0ce6fef364",
+  "lang": "vi",
+  "text": "Chút xíu",
+  "file": "vi-ai-0ce6fef364.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-7a1cce9f66",
+  "lang": "vi",
+  "text": "Anh nói tiếng Quan Thoại, tiếng Đài Loan, tiếng Anh, một chút tiếng Thái, tiếng Indonesia, tiếng Việt, và xíu xiu tiếng Ai Cập.",
+  "file": "vi-ai-7a1cce9f66.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-d2c5dfae8e",
+  "lang": "vi",
+  "text": "Cà phê đá này lạnh.",
+  "file": "vi-ai-d2c5dfae8e.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-adbfa3c8a7",
+  "lang": "vi",
+  "text": "Anh đang ở thành phố Cairo.",
+  "file": "vi-ai-adbfa3c8a7.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-594d826977",
+  "lang": "vi",
+  "text": "Tiếp theo anh sẽ đi thành phố Frankfurt.",
+  "file": "vi-ai-594d826977.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-7369e5ba8d",
+  "lang": "vi",
+  "text": "Thành phố tiếp theo anh sẽ đi là gì?",
+  "file": "vi-ai-7369e5ba8d.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-8eed86dcde",
+  "lang": "vi",
+  "text": "Anh tới Cairo hôm qua đúng không? - Đúng rồi.",
+  "file": "vi-ai-8eed86dcde.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-d79c80389d",
+  "lang": "vi",
+  "text": "Đường ở Tân Bắc không đẹp nhưng mà sạch hơn đường ở Ai Cập.",
+  "file": "vi-ai-d79c80389d.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-37ed04a2e8",
+  "lang": "vi",
+  "text": "Anh không ăn nhiều đường.",
+  "file": "vi-ai-37ed04a2e8.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-d2e5261c87",
+  "lang": "vi",
+  "text": "Anh không uống nhiều đường.",
+  "file": "vi-ai-d2e5261c87.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-2d5ab44151",
+  "lang": "vi",
+  "text": "Pyramids đẹp lắm nhưng mà đường dơ lắm.",
+  "file": "vi-ai-2d5ab44151.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-c7a91f2f06",
+  "lang": "vi",
+  "text": "anh mới ăn một xíu",
+  "file": "vi-ai-c7a91f2f06.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-7c929b79f1",
+  "lang": "vi",
+  "text": "Cho một latte và một matcha latte.",
+  "file": "vi-ai-7c929b79f1.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-201ce0687b",
+  "lang": "vi",
+  "text": "Cho thêm một ly bia thủ công.",
+  "file": "vi-ai-201ce0687b.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-3089ad0c5e",
+  "lang": "vi",
+  "text": "Bay từ Đài Loan tới Việt Nam bốn tiếng.",
+  "file": "vi-ai-3089ad0c5e.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-f8abc9a6f1",
+  "lang": "vi",
+  "text": "sinh tố xoài",
+  "file": "vi-ai-f8abc9a6f1.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-42cbe36495",
+  "lang": "vi",
+  "text": "Anh tới Pattaya hôm qua đúng không? - Không. Anh tới Pattaya 2 ngày trước.",
+  "file": "vi-ai-42cbe36495.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-5bb9897e71",
+  "lang": "vi",
+  "text": "Anh sẽ ở Pattaya bao nhiêu ngày? - 4 ngày.",
+  "file": "vi-ai-5bb9897e71.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-29ceab265a",
+  "lang": "vi",
+  "text": "Pattaya bây giờ mắc không? - Không mắc hơn Đức. Rẻ hơn Đức.",
+  "file": "vi-ai-29ceab265a.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-ca0ee09c97",
+  "lang": "vi",
+  "text": "trung tâm thành phố",
+  "file": "vi-ai-ca0ee09c97.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-7e43f647c0",
+  "lang": "vi",
+  "text": "Central Pattaya là một trung tâm mua sắm có cảnh biển đẹp.",
+  "file": "vi-ai-7e43f647c0.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-307b1bd9d1",
+  "lang": "vi",
+  "text": "Hôm nay anh đi Central Pattaya.",
+  "file": "vi-ai-307b1bd9d1.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-62f4fe2acb",
+  "lang": "vi",
+  "text": "đi ô tô từ Tân Bắc tới Tân Trúc 1 tiếng.",
+  "file": "vi-ai-62f4fe2acb.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-c9759bc78a",
+  "lang": "vi",
+  "text": "ở VN có nhiều xe máy lắm.",
+  "file": "vi-ai-c9759bc78a.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-8aa60a6d2b",
+  "lang": "vi",
+  "text": "Pattaya sạch hơn Ai Cập.",
+  "file": "vi-ai-8aa60a6d2b.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-4ee7ad7ea0",
+  "lang": "vi",
+  "text": "Starbucks ở Pattaya mắc hơn ở Ai Cập nhiều.",
+  "file": "vi-ai-4ee7ad7ea0.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-68dc7732ef",
+  "lang": "vi",
+  "text": "Biển này đặc biệt.",
+  "file": "vi-ai-68dc7732ef.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-c775440394",
+  "lang": "vi",
+  "text": "Anh chuẩn bị đi đâu? - Anh chuẩn bị đi Đài Bắc và Hồ Vĩ.",
+  "file": "vi-ai-c775440394.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-fa67ef858e",
+  "lang": "vi",
+  "text": "Anh chuẩn bị đi ăn phở.",
+  "file": "vi-ai-fa67ef858e.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-8f7bf8cfbd",
+  "lang": "vi",
+  "text": "Cái này đặc biệt.",
+  "file": "vi-ai-8f7bf8cfbd.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-f6de9c0ab0",
+  "lang": "vi",
+  "text": "Đây là phở đặc biệt.",
+  "file": "vi-ai-f6de9c0ab0.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-d8565c7598",
+  "lang": "vi",
+  "text": "Chia",
+  "file": "vi-ai-d8565c7598.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-dc329b5038",
+  "lang": "vi",
+  "text": "Anh chuẩn bị đi đâu? - Anh chuẩn bị đi Đài Bắc và Hổ Vĩ",
+  "file": "vi-ai-dc329b5038.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-c3b9c7b472",
+  "lang": "vi",
+  "text": "Mục đích đi Tân Bắc và Hổ Vĩ là gì? - Mục đích đi Tân Bắc là để gặp ba mẹ của anh và đi Hổ Vĩ là để gặp anh của anh.",
+  "file": "vi-ai-c3b9c7b472.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-0cf15e9f91",
+  "lang": "vi",
+  "text": "Mục đích học tiếng Việt là để đi Việt Nam và nói chuyện với người Việt.",
+  "file": "vi-ai-0cf15e9f91.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-6dfcec495c",
+  "lang": "vi",
+  "text": "Anh muốn gặp quản lý của quán này.",
+  "file": "vi-ai-6dfcec495c.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-bc142d7ac3",
+  "lang": "vi",
+  "text": "Anh làm kỹ sư thiết kế vi mạch.",
+  "file": "vi-ai-bc142d7ac3.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-edf64506b5",
+  "lang": "vi",
+  "text": "Ngày mai anh chuẩn bị đi Hổ Vĩ để gặp anh của anh.",
+  "file": "vi-ai-edf64506b5.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-8a0d470e7e",
+  "lang": "vi",
+  "text": "Chú ý xe máy và ô tô ở đường ở Việt Nam.",
+  "file": "vi-ai-8a0d470e7e.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-6f88cde581",
+  "lang": "vi",
+  "text": "Thành phố này đặc biệt lắm.",
+  "file": "vi-ai-6f88cde581.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-9f6f359866",
+  "lang": "vi",
+  "text": "Đồ ăn Việt Nam ngon, đặc biệt là phở bò.",
+  "file": "vi-ai-9f6f359866.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-7341643b04",
+  "lang": "vi",
+  "text": "Thỉnh thoảng, học một tiếng không cần lý do đặc biệt.",
+  "file": "vi-ai-7341643b04.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-492cfefbcb",
+  "lang": "vi",
+  "text": "Anh làm kỹ sư, không cần quản lý công ty.",
+  "file": "vi-ai-492cfefbcb.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-34aa8327fe",
+  "lang": "vi",
+  "text": "Ngày mai anh sẽ đi ô tô tới Hổ Vĩ để gặp anh của anh.",
+  "file": "vi-ai-34aa8327fe.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-406cace7d9",
+  "lang": "vi",
+  "text": "Lý do anh học tiếng Việt là để nói chuyện với người Việt.",
+  "file": "vi-ai-406cace7d9.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-3bdc41df0f",
+  "lang": "vi",
+  "text": "Tiếng Đài Loan nghe dễ thương.",
+  "file": "vi-ai-3bdc41df0f.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-8d4cbfc38f",
+  "lang": "vi",
+  "text": "Thỉnh thoảng, anh uống đồ ngọt, ví dụ là trà sữa.",
+  "file": "vi-ai-8d4cbfc38f.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-120c93f4aa",
+  "lang": "vi",
+  "text": "Thỉnh thoảng anh uống đồ ngọt.",
+  "file": "vi-ai-120c93f4aa.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-5e21c2396f",
+  "lang": "vi",
+  "text": "Thương",
+  "file": "vi-ai-5e21c2396f.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-f09042ec5d",
+  "lang": "vi",
+  "text": "Nhà anh ở Tân Trúc. Quê anh ở Tân Bắc.",
+  "file": "vi-ai-f09042ec5d.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-a7fdb83c26",
+  "lang": "vi",
+  "text": "9 giờ 7 phút sáng",
+  "file": "vi-ai-a7fdb83c26.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-5b49b98ffa",
+  "lang": "vi",
+  "text": "Giờ ở VN chậm hơn Đài Loan 1 tiếng.",
+  "file": "vi-ai-5b49b98ffa.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-da6b1bf25f",
+  "lang": "vi",
+  "text": "Anh không thường uống trà sữa nhưng mà khi anh đang ở Đài Loan anh sẽ thường mua trà sữa trân châu hay trà trân châu.",
+  "file": "vi-ai-da6b1bf25f.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-f7bd60b75b",
+  "lang": "vi",
+  "text": "size",
+  "file": "vi-ai-f7bd60b75b.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-c23f2b72c3",
+  "lang": "vi",
+  "text": "giờ",
+  "file": "vi-ai-c23f2b72c3.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-7b6fe9a581",
+  "lang": "vi",
+  "text": "một mình",
+  "file": "vi-ai-7b6fe9a581.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-af7524dcf8",
+  "lang": "vi",
+  "text": "Anh về Tân Bắc hồi nào?",
+  "file": "vi-ai-af7524dcf8.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-c6901eda44",
+  "lang": "vi",
+  "text": "Quán mì này gần nhà anh không? - Gần lắm. Lái xe 30 phút. Rồi đi bộ 10 phút.",
+  "file": "vi-ai-c6901eda44.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-d0a83962a7",
+  "lang": "vi",
+  "text": "Món này ngon không? - Bình thường.",
+  "file": "vi-ai-d0a83962a7.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-e883a2b910",
+  "lang": "vi",
+  "text": "Quán mì này có mì đặc biệt.",
+  "file": "vi-ai-e883a2b910.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-6d9550dd79",
+  "lang": "vi",
+  "text": "Ở Singapore, giá cả rất mắc.",
+  "file": "vi-ai-6d9550dd79.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-d1a346df20",
+  "lang": "vi",
+  "text": "chung",
+  "file": "vi-ai-d1a346df20.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-9da371bc70",
+  "lang": "vi",
+  "text": "bếp chung",
+  "file": "vi-ai-9da371bc70.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-92f9a84ba7",
+  "lang": "vi",
+  "text": "Tuy nhiên, nước mắm truyền thống của Nhật Bản ít phổ biến hơn nước tương và miso, và thường chỉ được sản xuất tại một số vùng biển địa phương.",
+  "file": "vi-ai-92f9a84ba7.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-f1ebc0c0bc",
+  "lang": "vi",
+  "text": "Nhật Bản có làm nước mắm, gọi chung là Gyosho.",
+  "file": "vi-ai-f1ebc0c0bc.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-e4b446b2b0",
+  "lang": "vi",
+  "text": "Anh thích tự do, anh không thích làm ở văn phòng. Anh làm trên máy tính ở nhà.",
+  "file": "vi-ai-e4b446b2b0.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-084d18f397",
+  "lang": "vi",
+  "text": "Anh rất tự do, anh làm việc và đi du lịch. Anh đi du lịch ở Nhật Bản rồi.",
+  "file": "vi-ai-084d18f397.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-ce35470e92",
+  "lang": "vi",
+  "text": "Anh đi Tân Bắc để kiểm tra sức khoẻ.",
+  "file": "vi-ai-ce35470e92.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-6c4fc5b6f0",
+  "lang": "vi",
+  "text": "Em bị đau chân tám tháng rồi, nhưng mà em không đi bệnh viện.",
+  "file": "vi-ai-6c4fc5b6f0.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-8b899e7784",
+  "lang": "vi",
+  "text": "Anh chưa ăn sáng. Anh chỉ uống cà phê có đường thôi. Sau khi uống một chút cà phê, anh uống thuốc rồi. Anh chưa uống cà phê xong.",
+  "file": "vi-ai-8b899e7784.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-a5a62373d3",
+  "lang": "vi",
+  "text": "Sau khi Ai Cập, anh sẽ về Tân Trúc.",
+  "file": "vi-ai-a5a62373d3.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-608bc1a230",
+  "lang": "vi",
+  "text": "Anh không biết, em nói lại nha và nói chậm lại.",
+  "file": "vi-ai-608bc1a230.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-4a1ffdef1d",
+  "lang": "vi",
+  "text": "Anh thích ăn ở quán cơm phần vì anh ăn được nhiều thịt và rau củ.",
+  "file": "vi-ai-4a1ffdef1d.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-e08b060aca",
+  "lang": "vi",
+  "text": "Thú vị là có nhiều nhà thuốc ở Sài Gòn. Đài Loan và Đức không có nhiều nhà thuốc như vậy.",
+  "file": "vi-ai-e08b060aca.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-b7f28cb164",
+  "lang": "vi",
+  "text": "Ở Việt Nam, anh thích ăn nhất là phở bò.",
+  "file": "vi-ai-b7f28cb164.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-8e15c8e767",
+  "lang": "vi",
+  "text": "Ở Việt Nam, anh thích ăn phở bò nhất.",
+  "file": "vi-ai-8e15c8e767.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-5157faa256",
+  "lang": "vi",
+  "text": "Ở Bali, anh thường ăn phở bò, có hai quán Việt gần khách sạn anh.",
+  "file": "vi-ai-5157faa256.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-4516759365",
+  "lang": "vi",
+  "text": "Anh thường đi Bali nhưng mà gần đây anh không đi tới đó vì khói nhiều.",
+  "file": "vi-ai-4516759365.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-b91535aab1",
+  "lang": "vi",
+  "text": "Anh thường đi mall đối diện biển để ăn cơm gà.",
+  "file": "vi-ai-b91535aab1.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-307b551e6f",
+  "lang": "vi",
+  "text": "Xe của anh là xe điện đúng không?",
+  "file": "vi-ai-307b551e6f.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-3c16fbeeed",
+  "lang": "vi",
+  "text": "Khi anh ở Pattaya, không có cúp điện.",
+  "file": "vi-ai-3c16fbeeed.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-0f407cd775",
+  "lang": "vi",
+  "text": "Anh không đi bộ vì nóng quá. Anh đi Grab hay Bolt.",
+  "file": "vi-ai-0f407cd775.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-e2e4da6008",
+  "lang": "vi",
+  "text": "Anh không đi bộ vì nóng quá.",
+  "file": "vi-ai-e2e4da6008.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-8c5e07bccd",
+  "lang": "vi",
+  "text": "Nhà anh ở Tân Trúc đối diện 7",
+  "file": "vi-ai-8c5e07bccd.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-03c9a1013b",
+  "lang": "vi",
+  "text": "Có. Nhưng mà mắc. Khách sạn cách biển 5 phút đi bộ rẻ hơn.",
+  "file": "vi-ai-03c9a1013b.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-5ec269586f",
+  "lang": "vi",
+  "text": "Khách sạn cách quán cơm 1 km",
+  "file": "vi-ai-5ec269586f.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-74adc63d9e",
+  "lang": "vi",
+  "text": "Sau khi về Đài Loan, anh ăn nhiều đồ ngon. Ví dụ là trà sữa trân châu, gà viên chiên và một chút đồ ăn đường phố.",
+  "file": "vi-ai-74adc63d9e.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-9e1825fc88",
+  "lang": "vi",
+  "text": "trà sữa ô long",
+  "file": "vi-ai-9e1825fc88.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-8cd2b7bf8f",
+  "lang": "vi",
+  "text": "Ở Đài Loan, mình chọn phần trăm đá và phần trăm đường được không?",
+  "file": "vi-ai-8cd2b7bf8f.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-e2c5c70ff2",
+  "lang": "vi",
+  "text": "Được. Anh thường nói đá bình thường và không đường.",
+  "file": "vi-ai-e2c5c70ff2.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-f5239c7422",
+  "lang": "vi",
+  "text": "Quán cà phê là văn phòng anh, ví dụ Starbucks. Khi ở Thái Lan hay Indonesia, anh thích làm việc ở đó lắm.",
+  "file": "vi-ai-f5239c7422.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-1b34a0ac3d",
+  "lang": "vi",
+  "text": "Nếu không nhiều đá thì trà sữa rất là ngọt, nên là em phải nói 50",
+  "file": "vi-ai-1b34a0ac3d.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-22f82c4cf5",
+  "lang": "vi",
+  "text": "Nếu không nóng thì anh đi bộ.",
+  "file": "vi-ai-22f82c4cf5.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-6c0a82987d",
+  "lang": "vi",
+  "text": "cho một tô phở nữa",
+  "file": "vi-ai-6c0a82987d.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-6181a5e900",
+  "lang": "vi",
+  "text": "anh thường nói đá bình thường và không đường",
+  "file": "vi-ai-6181a5e900.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-bb8ef3a980",
+  "lang": "vi",
+  "text": "Anh thỉnh thoảng tập thể dục.",
+  "file": "vi-ai-bb8ef3a980.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-3039906e77",
+  "lang": "vi",
+  "text": "Khách sạn này có một phòng gym.",
+  "file": "vi-ai-3039906e77.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-eb26005921",
+  "lang": "vi",
+  "text": "Bình thường anh làm cà phê ở phòng khách sạn, khi anh không đi quán cà phê.",
+  "file": "vi-ai-eb26005921.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-d4d078b298",
+  "lang": "vi",
+  "text": "Giá cả ở Việt Nam, Thái Lan và Indonesia không mắc.",
+  "file": "vi-ai-d4d078b298.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-6e195b3c1d",
+  "lang": "vi",
+  "text": "anh ở lâu được.",
+  "file": "vi-ai-6e195b3c1d.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-1ba04c08f7",
+  "lang": "vi",
+  "text": "Bão Champi đang đi tới Đài Loan rất là mạnh.",
+  "file": "vi-ai-1ba04c08f7.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-1afaf7e771",
+  "lang": "vi",
+  "text": "Cà phê mạnh nhất là Robusta.",
+  "file": "vi-ai-1afaf7e771.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-db3047117f",
+  "lang": "vi",
+  "text": "Ở Việt Nam, cà phê Robusta phổ biến nên là cà phê Việt Nam mạnh lắm.",
+  "file": "vi-ai-db3047117f.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-f9ae2a3792",
+  "lang": "vi",
+  "text": "Ở Thái, cà phê Arabica phổ biến hơn. Ở Đài Loan cũng là Arabica.",
+  "file": "vi-ai-f9ae2a3792.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-aadc6ceec3",
+  "lang": "vi",
+  "text": "Cà phê Arabica ngon hơn Robusta nhưng mà Robusta rẻ và mạnh hơn.",
+  "file": "vi-ai-aadc6ceec3.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-5de1123aec",
+  "lang": "vi",
+  "text": "Em không biết nhiều về cà phê. Em uống cà phê thỉnh thoảng thôi.",
+  "file": "vi-ai-5de1123aec.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-edec4b8a4f",
+  "lang": "vi",
+  "text": "Anh vẫn còn ở Thái Lan.",
+  "file": "vi-ai-edec4b8a4f.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-1f85a44f7f",
+  "lang": "vi",
+  "text": "Khách sạn này yên tĩnh hơn.",
+  "file": "vi-ai-1f85a44f7f.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-63658e35e6",
+  "lang": "vi",
+  "text": "Từ khách sạn này đi bộ tới biển là 5 phút.",
+  "file": "vi-ai-63658e35e6.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-13962cf299",
+  "lang": "vi",
+  "text": "Anh hay đi tới trung tâm thương mại đối diện biển để ăn cơm gà.",
+  "file": "vi-ai-13962cf299.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-412d52f7b3",
+  "lang": "vi",
+  "text": "Máy xay cà phê mini",
+  "file": "vi-ai-412d52f7b3.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-14decbe633",
+  "lang": "vi",
+  "text": "Anh thích trượt tuyết ở Nhật Bản, và cảnh khi trượt tuyết cũng đẹp lắm.",
+  "file": "vi-ai-14decbe633.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-be558e7638",
+  "lang": "vi",
+  "text": "Rồi. Anh đi Nhật tháng tư năm nay.",
+  "file": "vi-ai-be558e7638.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-c5a127c4e9",
+  "lang": "vi",
+  "text": "Phòng khách sạn không có máy pha cà phê.",
+  "file": "vi-ai-c5a127c4e9.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-6b4dd249ce",
+  "lang": "vi",
+  "text": "Anh đi Starbucks hai lần một tuần.",
+  "file": "vi-ai-6b4dd249ce.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-3287da1e39",
+  "lang": "vi",
+  "text": "Không. Anh không quen gọi điện thoại cho mẹ.",
+  "file": "vi-ai-3287da1e39.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-cefb713a21",
+  "lang": "vi",
+  "text": "Gojek nghe rất là quen.",
+  "file": "vi-ai-cefb713a21.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-8d0d825e92",
+  "lang": "vi",
+  "text": "Khi em ở xa gia đình, em thường gọi điện thoại cho mẹ một lần một tuần.",
+  "file": "vi-ai-8d0d825e92.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-393c65158c",
+  "lang": "vi",
+  "text": "Anh đi Indonesia nhiều lần rồi.",
+  "file": "vi-ai-393c65158c.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-d12b3ad0ee",
+  "lang": "vi",
+  "text": "Bali mắc hơn VN và Jakarta rẻ hơn VN.",
+  "file": "vi-ai-d12b3ad0ee.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-98f6aa372a",
+  "lang": "vi",
+  "text": "Bali mắc hơn VN, còn Jakarta rẻ hơn VN.",
+  "file": "vi-ai-98f6aa372a.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-56052f0ca8",
+  "lang": "vi",
+  "text": "Sáng nay, anh đi Starbucks khác gần khách sạn anh, còn chiều nay anh đi Starbucks này xa khách sạn.",
+  "file": "vi-ai-56052f0ca8.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-168d897bef",
+  "lang": "vi",
+  "text": "Starbucks này cách khách sạn 8 km thôi, nhưng mà đi 40 phút vì kẹt xe.",
+  "file": "vi-ai-168d897bef.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-fbb2d3ba5d",
+  "lang": "vi",
+  "text": "Giờ cao điểm buổi sáng là 7 giờ tới 9 giờ, còn buổi chiều là 4 giờ tới 7 giờ.",
+  "file": "vi-ai-fbb2d3ba5d.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-65b0a2e55f",
+  "lang": "vi",
+  "text": "Vậy là chiều nay anh đi 4 giờ hả?",
+  "file": "vi-ai-65b0a2e55f.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-bdb3dba23e",
+  "lang": "vi",
+  "text": "Không. Anh đi 1 giờ 40 nhưng mà cũng kẹt xe.",
+  "file": "vi-ai-bdb3dba23e.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-64ab343c9a",
+  "lang": "vi",
+  "text": "Anh thích mát-xa Thái vì nó mạnh.",
+  "file": "vi-ai-64ab343c9a.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-93629afd3b",
+  "lang": "vi",
+  "text": "Anh mát-xa 90 phút. Khá lâu",
+  "file": "vi-ai-93629afd3b.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-801dc6d5c6",
+  "lang": "vi",
+  "text": "Lần đầu tiên em đi mát-xa Thái, em đau quá",
+  "file": "vi-ai-801dc6d5c6.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-9d75075559",
+  "lang": "vi",
+  "text": "Anh có làm mặt nhưng mà ít lắm.",
+  "file": "vi-ai-9d75075559.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-6dbc7ac0c5",
+  "lang": "vi",
+  "text": "Ít lắm",
+  "file": "vi-ai-6dbc7ac0c5.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-30e0285320",
+  "lang": "vi",
+  "text": "Chắc là 5 đô Mỹ.",
+  "file": "vi-ai-30e0285320.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-3335412f18",
+  "lang": "vi",
+  "text": "3 ngày 1 lần",
+  "file": "vi-ai-3335412f18.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-e49e3d951a",
+  "lang": "vi",
+  "text": "Bay từ Jakarta tới Bali một tiếng năm mươi phút.",
+  "file": "vi-ai-e49e3d951a.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-7a4e13c831",
+  "lang": "vi",
+  "text": "Jakarta và Bali kẹt xe lắm.",
+  "file": "vi-ai-7a4e13c831.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-24307278b4",
+  "lang": "vi",
+  "text": "Khách sạn này yên tĩnh hơn nhưng mà cách xa biển hơn.",
+  "file": "vi-ai-24307278b4.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-c947372d7d",
+  "lang": "vi",
+  "text": "Khách sạn này mắc hơn một chút nhưng mà rộng hơn.",
+  "file": "vi-ai-c947372d7d.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-a9023455e6",
+  "lang": "vi",
+  "text": "Ngày hôm sau khi anh tới Bali, anh tập thể dục ở phòng gym.",
+  "file": "vi-ai-a9023455e6.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-ad71093a42",
+  "lang": "vi",
+  "text": "Phòng gym này mắc lắm nhưng mà làm việc và ăn được ở đây. Nên là anh tới đây mỗi ngày.",
+  "file": "vi-ai-ad71093a42.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-24ba1ed1a2",
+  "lang": "vi",
+  "text": "Vì không tập thể dục nhiều, tuần này anh tập thể dục ở phòng gym trước, còn tuần sau anh sẽ đi lướt sóng",
+  "file": "vi-ai-24ba1ed1a2.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-a0d287434c",
+  "lang": "vi",
+  "text": "Chắc là anh sẽ lướt sóng vào cuối tuần này.",
+  "file": "vi-ai-a0d287434c.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-35f0fc8c8b",
+  "lang": "vi",
+  "text": "Mọi người ăn nhiều xong rồi tập gym.",
+  "file": "vi-ai-35f0fc8c8b.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-01a2b7cf43",
+  "lang": "vi",
+  "text": "Anh bay tới Bali thứ bảy tuần trước.",
+  "file": "vi-ai-01a2b7cf43.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-cbed69ddee",
+  "lang": "vi",
+  "text": "Bali là một hòn đảo.",
+  "file": "vi-ai-cbed69ddee.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-c33c872ce7",
+  "lang": "vi",
+  "text": "Bali là một đảo du lịch.",
+  "file": "vi-ai-c33c872ce7.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-5d8c5e13b7",
+  "lang": "vi",
+  "text": "làm toàn thời gian",
+  "file": "vi-ai-5d8c5e13b7.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-d0debcff45",
+  "lang": "vi",
+  "text": "Em định đi Bảo Lộc.",
+  "file": "vi-ai-d0debcff45.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-f7d863ff12",
+  "lang": "vi",
+  "text": "Anh thấy Bảo Lộc gần Phan Thiết.",
+  "file": "vi-ai-f7d863ff12.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-c0e79bac2e",
+  "lang": "vi",
+  "text": "Bảo Lộc cách Phan Thiết bao xa?",
+  "file": "vi-ai-c0e79bac2e.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-20ef95271a",
+  "lang": "vi",
+  "text": "Bảo Lộc mát hơn Phan Thiết nên là đi hiking rất tốt.",
+  "file": "vi-ai-20ef95271a.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-ecc44e18c7",
+  "lang": "vi",
+  "text": "phải",
+  "file": "vi-ai-ecc44e18c7.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-f543b1bbae",
+  "lang": "vi",
+  "text": "Anh phải đi sớm nếu anh muốn đi hiking ở Bali.",
+  "file": "vi-ai-f543b1bbae.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-6c3a5263c4",
+  "lang": "vi",
+  "text": "Đi sớm là 4 giờ sáng nếu muốn coi mặt trời mọc.",
+  "file": "vi-ai-6c3a5263c4.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-7788363cd7",
+  "lang": "vi",
+  "text": "Nếu muốn đi tới Đà Lạt thì phải đi qua Bảo Lộc.",
+  "file": "vi-ai-7788363cd7.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-63d0e484f6",
+  "lang": "vi",
+  "text": "Nếu trời không mưa ở VN thì anh sẽ đi du lịch VN. Dự báo thời tiết nói là VN sẽ có mưa lớn từ 11 tới 13 tháng 11.",
+  "file": "vi-ai-63d0e484f6.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-a3825847d0",
+  "lang": "vi",
+  "text": "Sau Bali, anh định đi VN. Chắc là sẽ đi Mũi Né học lướt sóng dù. Nếu anh muốn học lướt sóng dù, anh nên đi trước Tết vì trước Tết trời rất gió.",
+  "file": "vi-ai-a3825847d0.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-d6bb396dff",
+  "lang": "vi",
+  "text": "Nhiều người ở Sài Gòn làm 20 triệu một tháng.",
+  "file": "vi-ai-d6bb396dff.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-26122279d4",
+  "lang": "vi",
+  "text": "Bạn anh ở khách sạn.",
+  "file": "vi-ai-26122279d4.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-60e59e9c83",
+  "lang": "vi",
+  "text": "Ở đây không có trung tâm mua sắm, chỉ có siêu thị thôi.",
+  "file": "vi-ai-60e59e9c83.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-bac30e3d9e",
+  "lang": "vi",
+  "text": "Mưa chắc là 3 tiếng",
+  "file": "vi-ai-bac30e3d9e.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-d3084d6115",
+  "lang": "vi",
+  "text": "Mực chiên giòn bột",
+  "file": "vi-ai-d3084d6115.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-a01c162600",
+  "lang": "vi",
+  "text": "Anh thường mua đồ ăn ở siêu thị.",
+  "file": "vi-ai-a01c162600.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-1b2316103d",
+  "lang": "vi",
+  "text": "Chắc là 3 ngày một lần.",
+  "file": "vi-ai-1b2316103d.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-614657fd26",
+  "lang": "vi",
+  "text": "Ở Bali không có nhiều dưa hấu vàng.",
+  "file": "vi-ai-614657fd26.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-a2df88069e",
+  "lang": "vi",
+  "text": "Anh ăn sầu riêng trong phòng được.",
+  "file": "vi-ai-a2df88069e.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-f48c0c1a0b",
+  "lang": "vi",
+  "text": "chưng",
+  "file": "vi-ai-f48c0c1a0b.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-f58a679ab4",
+  "lang": "vi",
+  "text": "Nhà hàng ngoài trời",
+  "file": "vi-ai-f58a679ab4.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-583d32e1c3",
+  "lang": "vi",
+  "text": "Có một nhà hàng ngoài trời ở trong gym này.",
+  "file": "vi-ai-583d32e1c3.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-e4771f2a31",
+  "lang": "vi",
+  "text": "ăn sáng, ăn trưa",
+  "file": "vi-ai-e4771f2a31.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-2917eaf568",
+  "lang": "vi",
+  "text": "Không, có muối và tiêu.",
+  "file": "vi-ai-2917eaf568.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-53e0872912",
+  "lang": "vi",
+  "text": "Bánh này có sốt ở trong.",
+  "file": "vi-ai-53e0872912.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-8613ea752d",
+  "lang": "vi",
+  "text": "Sinh tố dừa",
+  "file": "vi-ai-8613ea752d.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-7f67994c58",
+  "lang": "vi",
+  "text": "Dừa này rất là mắc vì hiếm.",
+  "file": "vi-ai-7f67994c58.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-d6bbcecf79",
+  "lang": "vi",
+  "text": "Ít",
+  "file": "vi-ai-d6bbcecf79.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-4d90dd7732",
+  "lang": "vi",
+  "text": "Ở Đài Loan có dừa nhưng mà ít.",
+  "file": "vi-ai-4d90dd7732.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-a3ad6c38da",
+  "lang": "vi",
+  "text": "Ở Đài Loan có sầu riêng nhưng mà từ nước ngoài.",
+  "file": "vi-ai-a3ad6c38da.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-c5924d2575",
+  "lang": "vi",
+  "text": "Em ăn sầu riêng rồi nhưng mà em chưa bao giờ mua sầu riêng.",
+  "file": "vi-ai-c5924d2575.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-84705b21ec",
+  "lang": "vi",
+  "text": "Anh không mua nguyên trái.",
+  "file": "vi-ai-84705b21ec.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-eb01b6b27b",
+  "lang": "vi",
+  "text": "Em không ăn nhiều sầu riêng vì sẽ bị đau bụng.",
+  "file": "vi-ai-eb01b6b27b.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-5107b7f2b8",
+  "lang": "vi",
+  "text": "Anh chỉ thấy sầu riêng ở trong siêu thị thôi. Ở ngoài không thấy.",
+  "file": "vi-ai-5107b7f2b8.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-f6b4c3b0df",
+  "lang": "vi",
+  "text": "Giật",
+  "file": "vi-ai-f6b4c3b0df.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-02b7d9fddd",
+  "lang": "vi",
+  "text": "Pháo hoa",
+  "file": "vi-ai-02b7d9fddd.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-bb97354e41",
+  "lang": "vi",
+  "text": "cho",
+  "file": "vi-ai-bb97354e41.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-c9343085ea",
+  "lang": "vi",
+  "text": "mỗi",
+  "file": "vi-ai-c9343085ea.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-10a233a7b8",
+  "lang": "vi",
+  "text": "trả bằng thẻ",
+  "file": "vi-ai-10a233a7b8.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-870da67208",
+  "lang": "vi",
+  "text": "tiền mặt",
+  "file": "vi-ai-870da67208.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-297c0a2f0d",
+  "lang": "vi",
+  "text": "cho tiện",
+  "file": "vi-ai-297c0a2f0d.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-79b610536c",
+  "lang": "vi",
+  "text": "Hàng xóm",
+  "file": "vi-ai-79b610536c.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-f605ae4a6f",
+  "lang": "vi",
+  "text": "Hát",
+  "file": "vi-ai-f605ae4a6f.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-d63d391089",
+  "lang": "vi",
+  "text": "Anh thường mua sữa, sữa đậu nành, nước, chuối, dưa hấu, đu đủ, táo, sầu riêng và bánh mì.",
+  "file": "vi-ai-d63d391089.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-04e187bf91",
+  "lang": "vi",
+  "text": "Thỉnh thoảng anh mua gà nướng và bia.",
+  "file": "vi-ai-04e187bf91.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-9252ddcd13",
+  "lang": "vi",
+  "text": "Sau khi đi gym, anh đi Starbucks.",
+  "file": "vi-ai-9252ddcd13.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-035038cee1",
+  "lang": "vi",
+  "text": "Anh đi ngủ trễ, khoảng 1 hay 2 giờ sáng.",
+  "file": "vi-ai-035038cee1.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-c1c6db8bac",
+  "lang": "vi",
+  "text": "Anh có thể bắt đầu làm lúc nào cũng được đúng không?",
+  "file": "vi-ai-c1c6db8bac.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-23f3648b14",
+  "lang": "vi",
+  "text": "Đi xe máy cho tiện.",
+  "file": "vi-ai-23f3648b14.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-ec91371dd9",
+  "lang": "vi",
+  "text": "Anh thuê xe máy ba tuần thôi.",
+  "file": "vi-ai-ec91371dd9.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-84984b7681",
+  "lang": "vi",
+  "text": "Hôm nay anh tập gym mất khoảng một tiếng ba mươi phút.",
+  "file": "vi-ai-84984b7681.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-f89542213e",
+  "lang": "vi",
+  "text": "Anh thích ăn đồ nướng ở Việt Nam, ví dụ chân gà nướng ở Việt Nam.",
+  "file": "vi-ai-f89542213e.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-6558112be6",
+  "lang": "vi",
+  "text": "Anh thường ăn sáng nấm, gà và bơ ở gym hay quán cà phê.",
+  "file": "vi-ai-6558112be6.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-348f2e2896",
+  "lang": "vi",
+  "text": "Thỉnh thoảng anh ăn bắp nướng ở biển ở Bali.",
+  "file": "vi-ai-348f2e2896.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-03bd0f462e",
+  "lang": "vi",
+  "text": "Anh nghe em không?",
+  "file": "vi-ai-03bd0f462e.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-67d84469a9",
+  "lang": "vi",
+  "text": "cái gì",
+  "file": "vi-ai-67d84469a9.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-1715393ecf",
+  "lang": "vi",
+  "text": "dừa xiêm",
+  "file": "vi-ai-1715393ecf.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-25bf488410",
+  "lang": "vi",
+  "text": "rất là",
+  "file": "vi-ai-25bf488410.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-b9299bc0a9",
+  "lang": "vi",
+  "text": "miền",
+  "file": "vi-ai-b9299bc0a9.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-53183bc023",
+  "lang": "vi",
+  "text": "bị",
+  "file": "vi-ai-53183bc023.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-61d9b464d3",
+  "lang": "vi",
+  "text": "bụng",
+  "file": "vi-ai-61d9b464d3.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-a7bc1c2b07",
+  "lang": "vi",
+  "text": "ở ngoài",
+  "file": "vi-ai-a7bc1c2b07.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-e8622be678",
+  "lang": "vi",
+  "text": "vỏ",
+  "file": "vi-ai-e8622be678.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-025b28c817",
+  "lang": "vi",
+  "text": "rẻ hơn nhiều",
+  "file": "vi-ai-025b28c817.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-edc0dfef2e",
+  "lang": "vi",
+  "text": "mực nước biển",
+  "file": "vi-ai-edc0dfef2e.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-1556912a02",
+  "lang": "vi",
+  "text": "bị mắc mưa",
+  "file": "vi-ai-1556912a02.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-06b525e835",
+  "lang": "vi",
+  "text": "mùa khô",
+  "file": "vi-ai-06b525e835.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-36d660ce28",
+  "lang": "vi",
+  "text": "xe buýt",
+  "file": "vi-ai-36d660ce28.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-073b849676",
+  "lang": "vi",
+  "text": "mỗi lần",
+  "file": "vi-ai-073b849676.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-4025d5f1e0",
+  "lang": "vi",
+  "text": "Kỳ quá vậy!",
+  "file": "vi-ai-4025d5f1e0.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-4d3f9055ce",
+  "lang": "vi",
+  "text": "Ở Phan Thiết buổi tối 28 độ C.",
+  "file": "vi-ai-4d3f9055ce.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-6667bce67b",
+  "lang": "vi",
+  "text": "Ở Phan Thiết có 2 mùa thôi, mùa mưa và mùa khô.",
+  "file": "vi-ai-6667bce67b.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-f28e762be4",
+  "lang": "vi",
+  "text": "Anh tới Jakarta chiều nay.",
+  "file": "vi-ai-f28e762be4.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-72484c80ab",
+  "lang": "vi",
+  "text": "Đi taxi hơn 1 tiếng, mắc.",
+  "file": "vi-ai-72484c80ab.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-b761166703",
+  "lang": "vi",
+  "text": "Khi có visa anh sẽ mua vé máy bay đi Việt Nam.",
+  "file": "vi-ai-b761166703.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-695751c29a",
+  "lang": "vi",
+  "text": "Anh trả bao nhiêu tiền cho visa Việt Nam?",
+  "file": "vi-ai-695751c29a.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-40ad6bb6eb",
+  "lang": "vi",
+  "text": "Mỗi lần 25 đô Mỹ nhưng mà anh trả 2 lần vì lần đầu bị sai tên nên anh phải làm lại.",
+  "file": "vi-ai-40ad6bb6eb.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-44eb2e8981",
+  "lang": "vi",
+  "text": "Ba mẹ anh hỏi thầy bói và thầy bói nói 3 cái tên và ba mẹ chọn một cái.",
+  "file": "vi-ai-44eb2e8981.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-b45920b511",
+  "lang": "vi",
+  "text": "Một lý do khác làm em đổi tên là vì em là số 1.",
+  "file": "vi-ai-b45920b511.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-be8461ac82",
+  "lang": "vi",
+  "text": "Ngày mai anh sẽ đổi khách sạn vì anh muốn ở gần một mall khác.",
+  "file": "vi-ai-be8461ac82.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-68df3b26e4",
+  "lang": "vi",
+  "text": "Anh không muốn đổi tên vì anh phải đổi nhiều thứ.",
+  "file": "vi-ai-68df3b26e4.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-79f72fb6f1",
+  "lang": "vi",
+  "text": "Có một quán Hongkong ở trong mall đó và anh muốn đi ăn ở đó.",
+  "file": "vi-ai-79f72fb6f1.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-dca2a67bc0",
+  "lang": "vi",
+  "text": "xuống",
+  "file": "vi-ai-dca2a67bc0.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-59b8c5ed02",
+  "lang": "vi",
+  "text": "lạnh quá",
+  "file": "vi-ai-59b8c5ed02.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-f698d01c71",
+  "lang": "vi",
+  "text": "ngay",
+  "file": "vi-ai-f698d01c71.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-cccab5e2e1",
+  "lang": "vi",
+  "text": "xa lắm",
+  "file": "vi-ai-cccab5e2e1.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-7339710cf5",
+  "lang": "vi",
+  "text": "balô",
+  "file": "vi-ai-7339710cf5.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-f58525ca60",
+  "lang": "vi",
+  "text": "lối ra",
+  "file": "vi-ai-f58525ca60.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-b74df323e3",
+  "lang": "vi",
+  "text": "ma",
+  "file": "vi-ai-b74df323e3.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-31ecdeb4bf",
+  "lang": "vi",
+  "text": "đi lên",
+  "file": "vi-ai-31ecdeb4bf.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-7bbea4b924",
+  "lang": "vi",
+  "text": "Xe tới rồi.",
+  "file": "vi-ai-7bbea4b924.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-2a1323fd97",
+  "lang": "vi",
+  "text": "Quán này gần chợ Bến Thành phải không?",
+  "file": "vi-ai-2a1323fd97.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-4fb4b12aa7",
+  "lang": "vi",
+  "text": "Em nghĩ là vậy… À không, em không chắc!",
+  "file": "vi-ai-4fb4b12aa7.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-b9d0b1abf4",
+  "lang": "vi",
+  "text": "Em đang ở đâu vậy?",
+  "file": "vi-ai-b9d0b1abf4.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-12f18c8991",
+  "lang": "vi",
+  "text": "Bảo Lộc cao hơn mực nước biển nhiều lắm.",
+  "file": "vi-ai-12f18c8991.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-7eb9ae8e8e",
+  "lang": "vi",
+  "text": "Lạnh quá ha!",
+  "file": "vi-ai-7eb9ae8e8e.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-b270a918ac",
+  "lang": "vi",
+  "text": "Chỉ 7 km thôi nhưng mà đi 50 phút.",
+  "file": "vi-ai-b270a918ac.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-20f3be694f",
+  "lang": "vi",
+  "text": "buffet",
+  "file": "vi-ai-20f3be694f.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-c5428c0d5d",
+  "lang": "vi",
+  "text": "buffet sáng",
+  "file": "vi-ai-c5428c0d5d.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-6c75bf8a1f",
+  "lang": "vi",
+  "text": "cơm chiên",
+  "file": "vi-ai-6c75bf8a1f.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-b49f9ea263",
+  "lang": "vi",
+  "text": "dưa chuột",
+  "file": "vi-ai-b49f9ea263.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-6bacbd5c4e",
+  "lang": "vi",
+  "text": "dưa leo",
+  "file": "vi-ai-6bacbd5c4e.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-4d2b85bd6a",
+  "lang": "vi",
+  "text": "đi leo núi",
+  "file": "vi-ai-4d2b85bd6a.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-c8868ad39a",
+  "lang": "vi",
+  "text": "hết luôn",
+  "file": "vi-ai-c8868ad39a.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-3b115c959c",
+  "lang": "vi",
+  "text": "ngay bây giờ",
+  "file": "vi-ai-3b115c959c.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-66467307d3",
+  "lang": "vi",
+  "text": "Sau khi học xong, anh sẽ đi xuống lầu ăn sáng.",
+  "file": "vi-ai-66467307d3.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-052b912d53",
+  "lang": "vi",
+  "text": "Anh sẽ ăn buffet ở khách sạn.",
+  "file": "vi-ai-052b912d53.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-105a332d38",
+  "lang": "vi",
+  "text": "Có buffet sáng nhưng mà không ngon.",
+  "file": "vi-ai-105a332d38.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-59515f1af3",
+  "lang": "vi",
+  "text": "Buffet sáng ở khách sạn bây giờ ngon không?",
+  "file": "vi-ai-59515f1af3.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-7eaaba944c",
+  "lang": "vi",
+  "text": "Khách sạn này ở ngay trung tâm Bali.",
+  "file": "vi-ai-7eaaba944c.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-21904a5c2d",
+  "lang": "vi",
+  "text": "Nhà em ở ngay đầu đường.",
+  "file": "vi-ai-21904a5c2d.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-9f7b0c3627",
+  "lang": "vi",
+  "text": "kem",
+  "file": "vi-ai-9f7b0c3627.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-e4a926b00a",
+  "lang": "vi",
+  "text": "chống",
+  "file": "vi-ai-e4a926b00a.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-506450b4fc",
+  "lang": "vi",
+  "text": "kem chống nắng",
+  "file": "vi-ai-506450b4fc.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-7b7e09790a",
+  "lang": "vi",
+  "text": "kem dừa",
+  "file": "vi-ai-7b7e09790a.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-8c60bf5f01",
+  "lang": "vi",
+  "text": "nhỏ hơn nhiều",
+  "file": "vi-ai-8c60bf5f01.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-7bb7bdf732",
+  "lang": "vi",
+  "text": "mực chiên",
+  "file": "vi-ai-7bb7bdf732.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-3e33599bf8",
+  "lang": "vi",
+  "text": "xào",
+  "file": "vi-ai-3e33599bf8.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-b6ebd202a8",
+  "lang": "vi",
+  "text": "bò",
+  "file": "vi-ai-b6ebd202a8.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-e780971898",
+  "lang": "vi",
+  "text": "bò xào",
+  "file": "vi-ai-e780971898.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-1e60b6314c",
+  "lang": "vi",
+  "text": "đọc lại",
+  "file": "vi-ai-1e60b6314c.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-fd1f41a93a",
+  "lang": "vi",
+  "text": "quay lại",
+  "file": "vi-ai-fd1f41a93a.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-c0b5015f8e",
+  "lang": "vi",
+  "text": "cầu thủ",
+  "file": "vi-ai-c0b5015f8e.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-dc3cb75b36",
+  "lang": "vi",
+  "text": "cầu thủ bóng rổ",
+  "file": "vi-ai-dc3cb75b36.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-c4b35f8601",
+  "lang": "vi",
+  "text": "thú vị",
+  "file": "vi-ai-c4b35f8601.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-b8ea58e8e4",
+  "lang": "vi",
+  "text": "khó hơn",
+  "file": "vi-ai-b8ea58e8e4.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-d290348ba8",
+  "lang": "vi",
+  "text": "từ ngày mai",
+  "file": "vi-ai-d290348ba8.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-6250f85514",
+  "lang": "vi",
+  "text": "mỗi sáng",
+  "file": "vi-ai-6250f85514.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-1905bf5c72",
+  "lang": "vi",
+  "text": "hạt",
+  "file": "vi-ai-1905bf5c72.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-fc24cabcc2",
+  "lang": "vi",
+  "text": "nghêu",
+  "file": "vi-ai-fc24cabcc2.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-fe68a11012",
+  "lang": "vi",
+  "text": "Sau khi lướt sóng dù anh thích làm cái gì?",
+  "file": "vi-ai-fe68a11012.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-49e3a226e2",
+  "lang": "vi",
+  "text": "Hôm nay anh dậy chắc là 8 giờ.",
+  "file": "vi-ai-49e3a226e2.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-ca3d7b675d",
+  "lang": "vi",
+  "text": "Rồi anh tiếp tục làm việc tới 6 giờ chiều.",
+  "file": "vi-ai-ca3d7b675d.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-6c73351d3a",
+  "lang": "vi",
+  "text": "Anh đang ở trong phòng homestay nên là không sao.",
+  "file": "vi-ai-6c73351d3a.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-51d35264da",
+  "lang": "vi",
+  "text": "Anh ăn trưa cơm với mực chiên và bò xào rau muống.",
+  "file": "vi-ai-51d35264da.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-56daf9e7f5",
+  "lang": "vi",
+  "text": "Anh muốn thử kem dừa nhưng mà mỗi lần thấy nó thì anh lại không mua.",
+  "file": "vi-ai-56daf9e7f5.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-2dbb767b71",
+  "lang": "vi",
+  "text": "Anh đọc lại nha!",
+  "file": "vi-ai-2dbb767b71.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-f7b124f64f",
+  "lang": "vi",
+  "text": "Anh quay lại Đài Loan hôm qua.",
+  "file": "vi-ai-f7b124f64f.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-39928a17c8",
+  "lang": "vi",
+  "text": "Từ \"giáo viên\" nghe giống tên của cầu thủ bóng rổ \"Yao Ming\", thú vị.",
+  "file": "vi-ai-39928a17c8.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-4a500ffb87",
+  "lang": "vi",
+  "text": "Hôm nay lướt sóng dù khó hơn lần trước.",
+  "file": "vi-ai-4a500ffb87.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-86ee716b86",
+  "lang": "vi",
+  "text": "Anh học một kỹ thuật mới.",
+  "file": "vi-ai-86ee716b86.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-7aec9904e2",
+  "lang": "vi",
+  "text": "Anh muốn ở Mũi Né lâu hơn nhưng mà tuần tới trời ít gió.",
+  "file": "vi-ai-7aec9904e2.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-52e6e944f5",
+  "lang": "vi",
+  "text": "Anh muốn ở Mũi Né lâu hơn nhưng mà từ ngày mai trời ít gió.",
+  "file": "vi-ai-52e6e944f5.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-f7318fd901",
+  "lang": "vi",
+  "text": "Ở Mũi Né anh tự làm cà phê mỗi sáng.",
+  "file": "vi-ai-f7318fd901.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-75c1f9f061",
+  "lang": "vi",
+  "text": "Cà phê hạt này anh mua ở Every Half ở Sài Gòn.",
+  "file": "vi-ai-75c1f9f061.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-219ab5e25b",
+  "lang": "vi",
+  "text": "Homestay này ở đường Nguyễn Đình Chiểu.",
+  "file": "vi-ai-219ab5e25b.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-deaad9e0b6",
+  "lang": "vi",
+  "text": "Đường này có nhiều quán ăn, tiệm mát-xa và khách sạn.",
+  "file": "vi-ai-deaad9e0b6.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-029c70f61e",
+  "lang": "vi",
+  "text": "Gần đây ở Mũi Né không nóng nên là anh có thể đi bộ tới biển.",
+  "file": "vi-ai-029c70f61e.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-de6c25aa62",
+  "lang": "vi",
+  "text": "Ngày hôm sau, sau khi ăn ghẹ, anh bị đau chân.",
+  "file": "vi-ai-de6c25aa62.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-3277832ed0",
+  "lang": "vi",
+  "text": "một trăm hai mươi",
+  "file": "vi-ai-3277832ed0.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-addbbdb865",
+  "lang": "vi",
+  "text": "hai trăm tư",
+  "file": "vi-ai-addbbdb865.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-724ebee945",
+  "lang": "vi",
+  "text": "Giống Đà Lạt.",
+  "file": "vi-ai-724ebee945.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-3fe3e3819d",
+  "lang": "vi",
+  "text": "Có 2 loại nước mắm.",
+  "file": "vi-ai-3fe3e3819d.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-ba2e745473",
+  "lang": "vi",
+  "text": "hủ tiếu",
+  "file": "vi-ai-ba2e745473.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-6fb6059330",
+  "lang": "vi",
+  "text": "bánh tráng",
+  "file": "vi-ai-6fb6059330.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-34905fce59",
+  "lang": "vi",
+  "text": "mì Quảng",
+  "file": "vi-ai-34905fce59.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-58e1003021",
+  "lang": "vi",
+  "text": "bánh tráng cuốn thịt heo",
+  "file": "vi-ai-58e1003021.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-16d3de0387",
+  "lang": "vi",
+  "text": "họp",
+  "file": "vi-ai-16d3de0387.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-c677552cd8",
+  "lang": "vi",
+  "text": "Thỉnh thoảng anh dùng điện thoại hay máy tính.",
+  "file": "vi-ai-c677552cd8.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-a1e59f47b7",
+  "lang": "vi",
+  "text": "Giường số mấy?",
+  "file": "vi-ai-a1e59f47b7.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-e14f62f1fe",
+  "lang": "vi",
+  "text": "Khách sạn gần nhà xe.",
+  "file": "vi-ai-e14f62f1fe.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-7e06d5d3a1",
+  "lang": "vi",
+  "text": "Anh mua yến mạch này ở siêu thị ở Nha Trang.",
+  "file": "vi-ai-7e06d5d3a1.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-c098a60982",
+  "lang": "vi",
+  "text": "Chắc là sau cuộc họp, nếu còn thời gian thì anh sẽ ăn trưa.",
+  "file": "vi-ai-c098a60982.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-b24363a79b",
+  "lang": "vi",
+  "text": "rau xào",
+  "file": "vi-ai-b24363a79b.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-254ba0ce06",
+  "lang": "vi",
+  "text": "tái",
+  "file": "vi-ai-254ba0ce06.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-8529b841cf",
+  "lang": "vi",
+  "text": "gội đầu",
+  "file": "vi-ai-8529b841cf.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-c7582c9941",
+  "lang": "vi",
+  "text": "viết nhật ký",
+  "file": "vi-ai-c7582c9941.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-fa76b669d3",
+  "lang": "vi",
+  "text": "những thứ",
+  "file": "vi-ai-fa76b669d3.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-c907e51584",
+  "lang": "vi",
+  "text": "cho ý kiến",
+  "file": "vi-ai-c907e51584.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-f4de9ed1d9",
+  "lang": "vi",
+  "text": "bận hơn",
+  "file": "vi-ai-f4de9ed1d9.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-eeee3dee4d",
+  "lang": "vi",
+  "text": "ký tên",
+  "file": "vi-ai-eeee3dee4d.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-4d1c957c4c",
+  "lang": "vi",
+  "text": "Hôm qua anh ngủ không ngon.",
+  "file": "vi-ai-4d1c957c4c.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-0194d7b8a6",
+  "lang": "vi",
+  "text": "Anh viết nhật ký mỗi ngày.",
+  "file": "vi-ai-0194d7b8a6.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-456443831b",
+  "lang": "vi",
+  "text": "Anh nói AI đọc nhật ký của anh và cho ý kiến về những thứ anh viết.",
+  "file": "vi-ai-456443831b.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-ac2d383e77",
+  "lang": "vi",
+  "text": "Một trăm đô một tháng hả?",
+  "file": "vi-ai-ac2d383e77.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-9c0ce1ebdc",
+  "lang": "vi",
+  "text": "Anh sẽ tiếp tục làm thêm một chút sau khi học tiếng Việt.",
+  "file": "vi-ai-9c0ce1ebdc.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-2a3a3e818f",
+  "lang": "vi",
+  "text": "Làm với AI rất vui.",
+  "file": "vi-ai-2a3a3e818f.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-8cf1f3d613",
+  "lang": "vi",
+  "text": "Nếu AI trả lời nhanh chắc là con người không cần học ngoại ngữ.",
+  "file": "vi-ai-8cf1f3d613.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-6dfbcb21e4",
+  "lang": "vi",
+  "text": "Anh làm nhiều thứ với AI.",
+  "file": "vi-ai-6dfbcb21e4.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-5f49a828d5",
+  "lang": "vi",
+  "text": "AI trả lời rất nhanh.",
+  "file": "vi-ai-5f49a828d5.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-728273e124",
+  "lang": "vi",
+  "text": "một năm rồi",
+  "file": "vi-ai-728273e124.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-d6e1a74515",
+  "lang": "vi",
+  "text": "hạn",
+  "file": "vi-ai-d6e1a74515.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-d29b0e8aa2",
+  "lang": "vi",
+  "text": "Anh học bốn mươi bài tiếng Thái trên Italki.",
+  "file": "vi-ai-d29b0e8aa2.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261225",
   "ai": true
  }
 ]
