@@ -10980,6 +10980,8 @@ async function applyClassAudio(){
     list = await r.json();
   }catch(e){ return; }
   if(!Array.isArray(list)) return;
+  // 真人的排前面、AI 老師聲音（ai:true）排最後：同一個字兩種都有時用真人的。
+  list = list.filter(Boolean).sort((a, b) => (a.ai ? 1 : 0) - (b.ai ? 1 : 0));
   let done;
   try{ done = new Set(JSON.parse(kvStore.getItem(lsKey(CLASS_AUDIO_DONE_LS))) || []); }catch(e){ done = new Set(); }
   // 比對時忽略大小寫、標點（句尾的 . ? ! 、逗號）和多的空白。
@@ -11043,7 +11045,7 @@ async function applyClassAudio(){
   // 標了 🧑‍🏫 的字只用 manifest 裡最後（最新）一筆：不然還沒接過的舊老師音檔會先被換上、
   // 把標記清掉，最新挑的那筆反而被當成「已經是老師的」跳過。
   const lastIdOfKey = new Map();
-  for(const it of list){ if(it && it.lang === currentLang && it.id) lastIdOfKey.set(keyOf(it.text), it.id); }
+  for(const it of list){ if(it && it.lang === currentLang && it.id && !(it.ai && lastIdOfKey.has(keyOf(it.text)))) lastIdOfKey.set(keyOf(it.text), it.id); }
   for(const it of list){
     if(!it || it.lang !== currentLang || !it.id) continue;
     for(const w of cardsFor(it)){
@@ -11055,6 +11057,8 @@ async function applyClassAudio(){
       try{
         const key = recKeyFor(w.text);
         const old = await getUserRecording(key);
+        // AI 老師聲音（manifest 的 ai:true）只補沒有錄音的卡，已經有任何錄音就不動。
+        if(old && it.ai){ handled.add(w.id); done.add(dk); continue; }
         // 卡片上的錄音跟任何一個同字的老師錄音一模一樣（大小相同）→ 已經是老師的，不動。
         // 其他的是自己用手機對著影片錄的，音質比直接從影片剪的差，換成老師的；舊的另存一份 "#手機錄音" 備份。
         let fromClass = false;
@@ -11066,7 +11070,7 @@ async function applyClassAudio(){
           if(b && b.byteLength === old.size) fromClass = true;
         }else if(old){
           for(const c of list){
-            if(!c || c.lang !== currentLang || keyOf(c.text) !== keyOf(it.text) || toneConflict(w, c)) continue;
+            if(!c || c.ai || c.lang !== currentLang || keyOf(c.text) !== keyOf(it.text) || toneConflict(w, c)) continue;
             const b = await clipBuf(c.file);
             if(b && b.byteLength === old.size){ fromClass = true; break; }
           }
@@ -11103,7 +11107,7 @@ async function applyClassAudio(){
   readYtInbox().forEach(b => { if(b.lang === currentLang) (b.items || []).forEach(x => pendingInbox.add(keyOf(x.term))); });
   const missing = [], missingByKey = new Map();
   for(const it of list){
-    if(!it || it.lang !== currentLang || !it.id || skip.has(it.id)) continue;
+    if(!it || it.lang !== currentLang || !it.id || it.ai || skip.has(it.id)) continue;
     const k = keyOf(it.text);
     if(!k || cardsFor(it).length || pendingInbox.has(k)) continue;
     if(missingByKey.has(k)){ missingByKey.get(k).ids.push(it.id); continue; }
