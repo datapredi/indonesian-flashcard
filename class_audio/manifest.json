@@ -9159,14 +9159,6 @@
   "group": "20261223"
  },
  {
-  "id": "vi-23dec-33",
-  "lang": "vi",
-  "text": "từ hồi nào",
-  "file": "vi-23dec-33.m4a",
-  "from": "12/23 47:27 上課",
-  "group": "20261223"
- },
- {
   "id": "vi-23dec-34",
   "lang": "vi",
   "text": "tuổi",
@@ -9245,5 +9237,37 @@
   "file": "vi-web1225-1.m4a",
   "from": "網頁錄音 12/25",
   "group": "20261225"
+ },
+ {
+  "id": "vi-23dec-57",
+  "lang": "vi",
+  "text": "Em ăn chay từ hồi nào?",
+  "file": "vi-23dec-57.m4a",
+  "from": "12/23 47:19 上課（剪掉 from）",
+  "group": "20261223"
+ },
+ {
+  "id": "vi-23dec-33t",
+  "lang": "vi",
+  "text": "từ hồi nào",
+  "file": "vi-23dec-33t.m4a",
+  "from": "12/23 47:20 上課（剪掉 from）",
+  "group": "20261223"
+ },
+ {
+  "id": "vi-23dec-32",
+  "lang": "vi",
+  "text": "ăn chay",
+  "file": "vi-23dec-32.m4a",
+  "from": "12/23 47:33 上課",
+  "group": "20261223"
+ },
+ {
+  "id": "vi-23dec-31",
+  "lang": "vi",
+  "text": "chay",
+  "file": "vi-23dec-31.m4a",
+  "from": "12/23 47:33 上課",
+  "group": "20261223"
  }
 ]
