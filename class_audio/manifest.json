@@ -9477,5 +9477,29 @@
   "file": "vi-23dec-ai51.m4a",
   "from": "AI 老師聲音 12/25（老師待確認）",
   "group": "20261223"
+ },
+ {
+  "id": "id-23dec-ai1",
+  "lang": "id",
+  "text": "Thailand terkenal sama makanan kaki lima yang enak dan murah.",
+  "file": "id-23dec-ai1.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261223"
+ },
+ {
+  "id": "id-23dec-ai2",
+  "lang": "id",
+  "text": "Banyak penjual makanan pakai gerobak.",
+  "file": "id-23dec-ai2.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261223"
+ },
+ {
+  "id": "id-23dec-ai3",
+  "lang": "id",
+  "text": "Makanan Vietnam sering pakai sayuran segar.",
+  "file": "id-23dec-ai3.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261223"
  }
 ]
