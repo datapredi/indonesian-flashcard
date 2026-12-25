@@ -12232,10 +12232,11 @@
   "ai": true
  },
  {
-  "id": "vi-ai-8eed86dcde",
+  "id": "vi-ai-8eed86dcde-hom",
   "lang": "vi",
   "text": "Anh tới Cairo hôm qua đúng không? - Đúng rồi.",
-  "file": "vi-ai-8eed86dcde.m4a",
+  "file": "vi-ai-8eed86dcde-hom.m4a",
+  "replaces": "vi-ai-8eed86dcde.m4a",
   "from": "AI 老師聲音",
   "group": "20261225",
   "ai": true
@@ -12322,10 +12323,11 @@
   "ai": true
  },
  {
-  "id": "vi-ai-42cbe36495",
+  "id": "vi-ai-42cbe36495-hom",
   "lang": "vi",
   "text": "Anh tới Pattaya hôm qua đúng không? - Không. Anh tới Pattaya 2 ngày trước.",
-  "file": "vi-ai-42cbe36495.m4a",
+  "file": "vi-ai-42cbe36495-hom.m4a",
+  "replaces": "vi-ai-42cbe36495.m4a",
   "from": "AI 老師聲音",
   "group": "20261225",
   "ai": true
@@ -12367,10 +12369,11 @@
   "ai": true
  },
  {
-  "id": "vi-ai-307b1bd9d1",
+  "id": "vi-ai-307b1bd9d1-hom",
   "lang": "vi",
   "text": "Hôm nay anh đi Central Pattaya.",
-  "file": "vi-ai-307b1bd9d1.m4a",
+  "file": "vi-ai-307b1bd9d1-hom.m4a",
+  "replaces": "vi-ai-307b1bd9d1.m4a",
   "from": "AI 老師聲音",
   "group": "20261225",
   "ai": true
@@ -13411,10 +13414,11 @@
   "ai": true
  },
  {
-  "id": "vi-ai-a9023455e6",
+  "id": "vi-ai-a9023455e6-hom",
   "lang": "vi",
   "text": "Ngày hôm sau khi anh tới Bali, anh tập thể dục ở phòng gym.",
-  "file": "vi-ai-a9023455e6.m4a",
+  "file": "vi-ai-a9023455e6-hom.m4a",
+  "replaces": "vi-ai-a9023455e6.m4a",
   "from": "AI 老師聲音",
   "group": "20261225",
   "ai": true
@@ -13942,10 +13946,11 @@
   "ai": true
  },
  {
-  "id": "vi-ai-84984b7681",
+  "id": "vi-ai-84984b7681-hom",
   "lang": "vi",
   "text": "Hôm nay anh tập gym mất khoảng một tiếng ba mươi phút.",
-  "file": "vi-ai-84984b7681.m4a",
+  "file": "vi-ai-84984b7681-hom.m4a",
+  "replaces": "vi-ai-84984b7681.m4a",
   "from": "AI 老師聲音",
   "group": "20261225",
   "ai": true
@@ -14671,10 +14676,11 @@
   "ai": true
  },
  {
-  "id": "vi-ai-49e3a226e2",
+  "id": "vi-ai-49e3a226e2-hom",
   "lang": "vi",
   "text": "Hôm nay anh dậy chắc là 8 giờ.",
-  "file": "vi-ai-49e3a226e2.m4a",
+  "file": "vi-ai-49e3a226e2-hom.m4a",
+  "replaces": "vi-ai-49e3a226e2.m4a",
   "from": "AI 老師聲音",
   "group": "20261225",
   "ai": true
@@ -14744,10 +14750,11 @@
   "ai": true
  },
  {
-  "id": "vi-ai-4a500ffb87",
+  "id": "vi-ai-4a500ffb87-hom",
   "lang": "vi",
   "text": "Hôm nay lướt sóng dù khó hơn lần trước.",
-  "file": "vi-ai-4a500ffb87.m4a",
+  "file": "vi-ai-4a500ffb87-hom.m4a",
+  "replaces": "vi-ai-4a500ffb87.m4a",
   "from": "AI 老師聲音",
   "group": "20261225",
   "ai": true
@@ -14825,10 +14832,11 @@
   "ai": true
  },
  {
-  "id": "vi-ai-de6c25aa62",
+  "id": "vi-ai-de6c25aa62-hom",
   "lang": "vi",
   "text": "Ngày hôm sau, sau khi ăn ghẹ, anh bị đau chân.",
-  "file": "vi-ai-de6c25aa62.m4a",
+  "file": "vi-ai-de6c25aa62-hom.m4a",
+  "replaces": "vi-ai-de6c25aa62.m4a",
   "from": "AI 老師聲音",
   "group": "20261225",
   "ai": true
@@ -15032,10 +15040,11 @@
   "ai": true
  },
  {
-  "id": "vi-ai-4d1c957c4c",
+  "id": "vi-ai-4d1c957c4c-hom",
   "lang": "vi",
   "text": "Hôm qua anh ngủ không ngon.",
-  "file": "vi-ai-4d1c957c4c.m4a",
+  "file": "vi-ai-4d1c957c4c-hom.m4a",
+  "replaces": "vi-ai-4d1c957c4c.m4a",
   "from": "AI 老師聲音",
   "group": "20261225",
   "ai": true
@@ -15275,10 +15284,11 @@
   "ai": true
  },
  {
-  "id": "vi-ai-d6b62f814a",
+  "id": "vi-ai-d6b62f814a-hom",
   "lang": "vi",
   "text": "Hôm nay anh có làm không?",
-  "file": "vi-ai-d6b62f814a.m4a",
+  "file": "vi-ai-d6b62f814a-hom.m4a",
+  "replaces": "vi-ai-d6b62f814a.m4a",
   "from": "AI 老師聲音",
   "group": "20261223",
   "ai": true
