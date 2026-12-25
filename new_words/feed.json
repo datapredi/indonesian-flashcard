@@ -3817,6 +3817,7 @@
     }
    ]
   },
-  {"id": "replace-th-24-20261225", "lang": "th", "op": "replace", "file": "new_words/th_24.json"}
+  {"id": "replace-th-24-20261225", "lang": "th", "op": "replace", "file": "new_words/th_24.json"},
+  {"id": "append-th-bar-20261225", "lang": "th", "op": "append", "file": "new_words/th_bar.json"}
  ]
 }

@@ -261,11 +261,12 @@
   <div class="toolbar">
     <button class="lang-btn" data-lang="id">🇮🇩 印尼文</button>
     <button class="lang-btn" data-lang="vi">🇻🇳 越南文</button>
+    <button class="lang-btn" data-lang="th">🇹🇭 泰文</button>
     <button class="lang-btn" data-lang="en">🇺🇸 英文</button>
     <details class="lang-more" id="langMore">
       <summary>更多</summary>
       <div class="toolbar">
-      <button class="lang-btn" data-lang="th">🇹🇭 泰文</button> <button class="lang-btn" data-lang="ja">🇯🇵 日文</button> <button class="lang-btn" data-lang="ko">🇰🇷 韓文</button> <button class="lang-btn" data-lang="yue">🇭🇰 粵語</button> <button class="lang-btn" data-lang="arz">🇪🇬 埃及阿拉伯文</button>
+      <button class="lang-btn" data-lang="ja">🇯🇵 日文</button> <button class="lang-btn" data-lang="ko">🇰🇷 韓文</button> <button class="lang-btn" data-lang="yue">🇭🇰 粵語</button> <button class="lang-btn" data-lang="arz">🇪🇬 埃及阿拉伯文</button>
       </div>
     </details>
   </div>
@@ -10942,6 +10943,49 @@ const CLASS_AUDIO_SKIP_LS = "flashcard_class_audio_skip_v1";
 // Claude 從老師講義整理出每堂課的新單字／例句（附中文），放在這個檔案。開頁時
 // 沒處理過的批次放進匯入收件匣，上方會出現「匯入」通知，按下去就用檔案給的中文加進單字表，
 // 分組用那堂課的日期；匯入完馬上接老師上課錄音（class_audio/manifest.json）。
+const PRIVATE_AUDIO_LS = "flashcard_private_audio_v1";
+// 泰文老師＋AI 老師的聲音：不能放公開網站，放在私人 repo flashcard-sync 的 th-audio/，
+// 用同步的那把金鑰抓，存成這台的錄音（★）。每課一包，抓過的不再抓。2026-12-25。
+async function applyPrivateAudio(){
+  if(currentLang !== "th" || !allWords.length) return;
+  const bar = document.createElement("div");
+  bar.id = "privateAudioBar";
+  bar.style.cssText = "background:var(--card); border:2px solid var(--accent2); border-radius:12px; padding:10px 12px; margin:0 0 12px;";
+  const say = t => { bar.textContent = t; if(!bar.parentNode) document.getElementById("screen-select").prepend(bar); };
+  const tk = kvStore.getItem("flashcard_sync_token_v1");
+  if(!tk){ say("🎙️ 這台還沒貼同步金鑰，所以聽不到老師的聲音。到同步設定貼上跟越南文、印尼文同一把就好。"); return; }
+  const get = async f => {
+    const r = await fetch("https://api.github.com/repos/datapredi/flashcard-sync/contents/th-audio/" + f, { cache: "no-store", headers: { Authorization: "Bearer " + tk, Accept: "application/vnd.github.raw+json" } });
+    if(!r.ok) throw new Error("GitHub " + r.status);
+    return r.json();
+  };
+  let done = {};
+  try{ done = JSON.parse(kvStore.getItem(lsKey(PRIVATE_AUDIO_LS))) || {}; }catch(e){}
+  let got = 0;
+  try{
+    const todo = (await get("index.json")).filter(x => done[x.f] !== x.v);
+    if(!todo.length) return;
+    const byText = new Map(allWords.map(w => [w.text, w]));
+    for(let i = 0; i < todo.length; i++){
+      say(`🎙️ 下載老師的聲音… ${i + 1} / ${todo.length} 課（只要下載一次，先別關）`);
+      const pack = await get(todo[i].f);
+      let missing = 0;
+      for(const t of Object.keys(pack)){
+        const w = byText.get(t);
+        if(!w){ missing++; continue; }
+        const bin = atob(pack[t]), a = new Uint8Array(bin.length);
+        for(let k = 0; k < bin.length; k++) a[k] = bin.charCodeAt(k);
+        await setUserRecording(recKeyFor(t), new Blob([a], { type: "audio/mp4" }));
+        useRecordingIds.add(w.id); got++;
+      }
+      saveUseRecordingIds();
+      if(!missing){ done[todo[i].f] = todo[i].v; kvStore.setItem(lsKey(PRIVATE_AUDIO_LS), JSON.stringify(done)); }
+    }
+    say(`🎙️ 老師的聲音好了，這次加了 ${got} 個。`);
+    renderList();
+    setTimeout(() => bar.remove(), 8000);
+  }catch(e){ say(`🎙️ 老師的聲音沒下載完（${e.message}）。已經好的 ${got} 個可以用，重新整理會接著下載。`); }
+}
 async function applyNewWordsFeed(){
   let data;
   try{
@@ -10968,7 +11012,7 @@ async function applyNewWordsFeed(){
       db[c.t] = { zh: c.zh, en: "", nativeScript: c.n, cefr: "A1", quizEn: c.zh, correct: c.t, distractors: c.x, correctNative: c.n, distractorsNative: c.xn };
       groups[id] = c.g;
     });
-    BACKUP_PER_LANG_BASES.concat([SRS_EXTRA_LS, SRS_WEAK_LS, SRS_LITE_LS]).filter(k => k !== CARD_DIRECTION_LS)
+    BACKUP_PER_LANG_BASES.concat([SRS_EXTRA_LS, SRS_WEAK_LS, SRS_LITE_LS, PRIVATE_AUDIO_LS]).filter(k => k !== CARD_DIRECTION_LS)
       .forEach(k => kvStore.removeItem(lsKey(k)));
     kvStore.setItem(lsKey(LS_KEY), JSON.stringify(list));
     kvStore.setItem(lsKey(CUSTOM_DB_LS), JSON.stringify(db));
@@ -10978,6 +11022,25 @@ async function applyNewWordsFeed(){
     await kvStore.flush();
     location.reload();
     return;
+  }
+  // 加一批整理好的卡（不清舊的、不經過 AI）：op:"append"，檔案格式跟 replace 一樣。
+  for(const b of (data && Array.isArray(data.batches) ? data.batches : [])){
+    if(!b || b.op !== "append" || !b.id || b.lang !== currentLang || done.has(b.id)) continue;
+    let cards;
+    try{ const r = await fetch(b.file + "?r=" + Date.now(), { cache: "no-store" }); if(!r.ok) continue; cards = await r.json(); }catch(e){ continue; }
+    if(!Array.isArray(cards)) continue;
+    let id = allWords.reduce((m, w) => Math.max(m, w.id), 0);
+    cards.forEach(c => {
+      if(allWords.some(w => w.text === c.t)) return;
+      allWords.push({ id: ++id, text: c.t });
+      if(typeof nextId === "number" && nextId < id) nextId = id;
+      customDB[c.t] = { zh: c.zh, en: "", nativeScript: c.n, cefr: "A1", quizEn: c.zh, correct: c.t, distractors: c.x, correctNative: c.n, distractorsNative: c.xn };
+      setWordGroups(id, c.g);
+      selected.add(id);
+    });
+    saveWordList(allWords); saveCustomDB(); saveWordGroups(); saveSelected();
+    markInboxDone(b.id); done.add(b.id);
+    try{ renderList(); updateGroupFilterOptions(); }catch(e){}
   }
   // 一次性清空某語言全部卡片：feed 裡 {"id":..., "lang":"en", "op":"clear"}。
   // 切到那個語言（切換會重新載入頁面）時執行一次；每台裝置各自做（英文卡不在雲端同步裡）。
@@ -11197,7 +11260,7 @@ async function applyClassAudio(){
   if(n){ saveWordGroups(); if(typeof updateGroupFilterOptions === "function") updateGroupFilterOptions(); if(typeof refreshAllGroupSelects === "function") refreshAllGroupSelects(); renderList(); }
   kvStore.setItem(lsKey(FIX), String(n));
 })();
-applyNewWordsFeed().finally(applyClassAudio);
+applyNewWordsFeed().finally(() => { applyClassAudio(); applyPrivateAudio(); });
 
 // ================= 自動分類（word_tags/） =================
 // word_tags/<語言>.json 列出 { text, cat, gr:[文法…] }，開頁時自動套用：
