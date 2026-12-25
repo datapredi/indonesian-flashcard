@@ -9373,5 +9373,21 @@
   "file": "vi-23dec-56.m4a",
   "from": "12/23 45:59 上課",
   "group": "20261223"
+ },
+ {
+  "id": "vi-23dec-41",
+  "lang": "vi",
+  "text": "Anh học tiếng Thái trên Italki.",
+  "file": "vi-23dec-41.m4a",
+  "from": "12/23 1:35 上課（拼接）",
+  "group": "20261223"
+ },
+ {
+  "id": "vi-23dec-54",
+  "lang": "vi",
+  "text": "Tháng 12 trời hơi lạnh.",
+  "file": "vi-23dec-54.m4a",
+  "from": "12/23 43:27＋11/23 上課（拼接）",
+  "group": "20261223"
  }
 ]
