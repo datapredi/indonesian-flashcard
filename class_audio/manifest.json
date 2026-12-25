@@ -14725,10 +14725,11 @@
   "ai": true
  },
  {
-  "id": "vi-ai-f7b124f64f",
+  "id": "vi-ai-f7b124f64f-hom",
   "lang": "vi",
   "text": "Anh quay lại Đài Loan hôm qua.",
-  "file": "vi-ai-f7b124f64f.m4a",
+  "file": "vi-ai-f7b124f64f-hom.m4a",
+  "replaces": "vi-ai-f7b124f64f.m4a",
   "from": "AI 老師聲音",
   "group": "20261225",
   "ai": true

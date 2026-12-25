@@ -11150,7 +11150,14 @@ async function applyClassAudio(){
         const key = recKeyFor(w.text);
         const old = await getUserRecording(key);
         // AI 老師聲音（manifest 的 ai:true）只補沒有錄音的卡，已經有任何錄音就不動。
-        if(old && it.ai){ handled.add(w.id); done.add(dk); continue; }
+        // 例外：manifest 寫了 replaces（唸錯、重做過的舊 AI 音檔），而卡片上的就是那個舊檔（大小相同）→ 換成新的。
+        let redoAi = false;
+        if(old && it.ai && it.replaces){
+          const rb = await clipBuf(it.replaces);
+          if(!rb){ fetchFailed = true; continue; }
+          redoAi = rb.byteLength === old.size;
+        }
+        if(old && it.ai && !redoAi){ handled.add(w.id); done.add(dk); continue; }
         // 卡片上的錄音跟任何一個同字的老師錄音一模一樣（大小相同）→ 已經是老師的，不動。
         // 其他的是自己用手機對著影片錄的，音質比直接從影片剪的差，換成老師的；舊的另存一份 "#手機錄音" 備份。
         let fromClass = false;
@@ -11170,7 +11177,7 @@ async function applyClassAudio(){
         if(fromClass){
           handled.add(w.id);
         }else{
-          if(old){
+          if(old && !redoAi){
             await setUserRecording(key + "#手機錄音", old);
             kept.push(w.text);
           }
