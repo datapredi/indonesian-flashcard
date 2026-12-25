@@ -10950,6 +10950,35 @@ async function applyNewWordsFeed(){
     data = await r.json();
   }catch(e){ return; }
   const done = inboxDoneIds(), inbox = readYtInbox();
+  // 整批換掉某語言的卡：{"id":..., "lang":"th", "op":"replace", "file":"new_words/th_24.json"}。
+  // 舊卡、舊進度全清，換成檔案裡整理好的卡（不經過 AI）。先抓到檔案才清，抓不到就下次再試。2026-12-25 泰文 24 課。
+  for(const b of (data && Array.isArray(data.batches) ? data.batches : [])){
+    if(!b || b.op !== "replace" || !b.id || b.lang !== currentLang || done.has(b.id)) continue;
+    let cards;
+    try{
+      const r = await fetch(b.file + "?r=" + Date.now(), { cache: "no-store" });
+      if(!r.ok) return;
+      cards = await r.json();
+    }catch(e){ return; }
+    if(!Array.isArray(cards) || !cards.length) return;
+    const list = [], db = {}, groups = {};
+    cards.forEach((c, i) => {
+      const id = i + 1;
+      list.push({ id, text: c.t });
+      db[c.t] = { zh: c.zh, en: "", nativeScript: c.n, cefr: "A1", quizEn: c.zh, correct: c.t, distractors: c.x, correctNative: c.n, distractorsNative: c.xn };
+      groups[id] = c.g;
+    });
+    BACKUP_PER_LANG_BASES.concat([SRS_EXTRA_LS, SRS_WEAK_LS, SRS_LITE_LS]).filter(k => k !== CARD_DIRECTION_LS)
+      .forEach(k => kvStore.removeItem(lsKey(k)));
+    kvStore.setItem(lsKey(LS_KEY), JSON.stringify(list));
+    kvStore.setItem(lsKey(CUSTOM_DB_LS), JSON.stringify(db));
+    kvStore.setItem(lsKey(WORD_GROUP_LS), JSON.stringify(groups));
+    kvStore.setItem(lsKey(SELECTED_LS), JSON.stringify(list.map(w => w.id)));
+    markInboxDone(b.id);
+    await kvStore.flush();
+    location.reload();
+    return;
+  }
   // 一次性清空某語言全部卡片：feed 裡 {"id":..., "lang":"en", "op":"clear"}。
   // 切到那個語言（切換會重新載入頁面）時執行一次；每台裝置各自做（英文卡不在雲端同步裡）。
   for(const b of (data && Array.isArray(data.batches) ? data.batches : [])){
@@ -10963,7 +10992,7 @@ async function applyNewWordsFeed(){
     console.log(`已清空 ${currentLang} 的 ${n} 張卡（${b.id}）`);
   }
   const fresh = (data && Array.isArray(data.batches) ? data.batches : [])
-    .filter(b => b && b.id && b.lang && b.op !== "clear" && Array.isArray(b.items) && !done.has(b.id) && !inbox.some(x => x.id === b.id));
+    .filter(b => b && b.id && b.lang && !b.op && Array.isArray(b.items) && !done.has(b.id) && !inbox.some(x => x.id === b.id));
   if(fresh.length){ writeYtInbox(inbox.concat(fresh)); showYtInboxBanner(); }
   // 自動匯入（不用按「匯入」）：標了 "auto": true 的（口說卡住的句子）、每堂課的新單字（newwords-，含截圖勾選加卡的）。
   // 切到那個語言（切換會重新載入頁面）就自動匯入。2026-12-13 使用者要的。
@@ -11783,7 +11812,11 @@ function triageRenderCard(){
   document.getElementById("triageGroupLabel").textContent = wordGroupsLabel(w.id);
   document.getElementById("triageFront").textContent = triageMeaning(w);
   const back = document.getElementById("triageBack");
-  back.textContent = triageAnswer(w);
+  // 泰文：使用者看不懂泰文字，主要看拼音＋聲調，泰文字放第二行
+  back.textContent = currentLang === "th" ? w.text : triageAnswer(w);
+  if(currentLang === "th" && triageAnswer(w) !== w.text){
+    const n = document.createElement("div"); n.className = "usage-note"; n.textContent = triageAnswer(w); back.appendChild(n);
+  }
   back.classList.add("hidden");
   // 記憶點（自己的諧音／拆字）：翻面才顯示
   const mn = document.getElementById("triageMnemonic");
@@ -11851,6 +11884,8 @@ function triageNorm(s){
     .replace(/\s+/g, " ").trim();
 }
 function triageStartDict(){
+  // 泰文不聽寫（打不出泰文字）：標「已會」就算已熟練
+  if(currentLang === "th"){ triageDictList.forEach(w => { triageResult.pass++; triageSetDict(w, true); }); triageDictList = []; }
   if(!triageDictList.length){ triageFinish(); return; }
   triageDictList = shuffleArr(triageDictList);
   triageDictIdx = 0;
@@ -11944,7 +11979,7 @@ function triageFinish(){
   const r = triageResult;
   triageOpenSetup();
   const done = r.known + r.fuzzy + r.unknown;
-  if(done) alert(`這一輪分了 ${done} 張：\n✅ 已會 ${r.known}（聽寫對 ${r.pass}、錯 ${r.fail}）\n🟡 模糊 ${r.fuzzy}\n❌ 不會 ${r.unknown}`);
+  if(done) alert(`這一輪分了 ${done} 張：\n✅ 已會 ${r.known}${currentLang === "th" ? "" : `（聽寫對 ${r.pass}、錯 ${r.fail}）`}\n🟡 模糊 ${r.fuzzy}\n❌ 不會 ${r.unknown}`);
 }
 function triageWeakWords(){
   const g = document.getElementById("triageGroup").value;
@@ -12204,7 +12239,7 @@ document.getElementById("btnTriagePlanCreate").onclick = () => {
 document.getElementById("btnTriageCopyWeak").onclick = async () => {
   const list = triageWeakWords();
   if(!list.length){ alert("這一組目前沒有「模糊＋不會」的字。"); return; }
-  const txt = `${L().label}「模糊＋不會」（${list.length} 個）：\n` + list.map(w => `${triageAnswer(w)} = ${triageMeaning(w)}（${TRIAGE_LABEL[triageData[w.text].s]}）`).join("\n");
+  const txt = `${L().label}「模糊＋不會」（${list.length} 個）：\n` + list.map(w => `${currentLang === "th" ? w.text : triageAnswer(w)} = ${triageMeaning(w)}（${TRIAGE_LABEL[triageData[w.text].s]}）`).join("\n");
   try{ await navigator.clipboard.writeText(txt); alert(`已複製 ${list.length} 個字。`); }
   catch(e){ prompt("複製失敗，請手動複製：", txt); }
 };

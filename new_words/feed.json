@@ -3816,6 +3816,7 @@
      "zh": "也許兩個禮拜到一個月比較好。"
     }
    ]
-  }
+  },
+  {"id": "replace-th-24-20261225", "lang": "th", "op": "replace", "file": "new_words/th_24.json"}
  ]
 }
