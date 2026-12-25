@@ -3818,6 +3818,266 @@
    ]
   },
   {"id": "replace-th-24-20261225", "lang": "th", "op": "replace", "file": "new_words/th_24.json"},
-  {"id": "append-th-bar-20261225", "lang": "th", "op": "append", "file": "new_words/th_bar.json"}
+  {"id": "append-th-bar-20261225", "lang": "th", "op": "append", "file": "new_words/th_bar.json"},
+  {
+   "id": "newwords-vi-20261225",
+   "lang": "vi",
+   "group": "20261225",
+   "title": "25 Dec 新單字",
+   "items": [
+    {
+     "term": "mua sắm",
+     "zh": "購物"
+    },
+    {
+     "term": "tất cả",
+     "zh": "全部"
+    },
+    {
+     "term": "rất gần",
+     "zh": "很近"
+    },
+    {
+     "term": "đi Grab",
+     "zh": "搭 Grab"
+    },
+    {
+     "term": "trong vòng",
+     "zh": "在…之內（時間）"
+    },
+    {
+     "term": "trong vòng 10 phút",
+     "zh": "10 分鐘之內"
+    },
+    {
+     "term": "thuốc bổ",
+     "zh": "保健食品、補品"
+    },
+    {
+     "term": "lọ",
+     "zh": "小瓶子、小罐"
+    },
+    {
+     "term": "hai lọ",
+     "zh": "兩小瓶"
+    },
+    {
+     "term": "một là",
+     "zh": "要嘛、一是（một là … một là …）"
+    },
+    {
+     "term": "canxi",
+     "zh": "鈣"
+    },
+    {
+     "term": "riêng",
+     "zh": "分開的、私人的"
+    },
+    {
+     "term": "thiếu",
+     "zh": "缺少、不足"
+    },
+    {
+     "term": "dầu",
+     "zh": "油"
+    },
+    {
+     "term": "dầu cá",
+     "zh": "魚油"
+    },
+    {
+     "term": "kẽm",
+     "zh": "鋅"
+    },
+    {
+     "term": "sắt",
+     "zh": "鐵"
+    },
+    {
+     "term": "tim",
+     "zh": "心臟"
+    },
+    {
+     "term": "tốt cho",
+     "zh": "對…好"
+    },
+    {
+     "term": "dầu ô-liu",
+     "zh": "橄欖油"
+    },
+    {
+     "term": "tiêu hoá",
+     "zh": "消化"
+    },
+    {
+     "term": "sữa lạnh",
+     "zh": "冰牛奶"
+    },
+    {
+     "term": "mật ong",
+     "zh": "蜂蜜"
+    },
+    {
+     "term": "buổi sáng",
+     "zh": "早上"
+    },
+    {
+     "term": "phân tích",
+     "zh": "分析"
+    },
+    {
+     "term": "giấc ngủ",
+     "zh": "睡眠"
+    },
+    {
+     "term": "trước đây",
+     "zh": "以前"
+    },
+    {
+     "term": "nhắc",
+     "zh": "提醒"
+    },
+    {
+     "term": "ngày càng nhiều",
+     "zh": "越來越多"
+    },
+    {
+     "term": "khi có thời gian",
+     "zh": "有時間的時候"
+    },
+    {
+     "term": "thử nghiệm",
+     "zh": "實驗、試驗"
+    },
+    {
+     "term": "nhiều thứ mới",
+     "zh": "很多新東西"
+    },
+    {
+     "term": "không cần",
+     "zh": "不需要"
+    },
+    {
+     "term": "mất việc",
+     "zh": "失業、丟工作"
+    },
+    {
+     "term": "mất tiền",
+     "zh": "損失錢、丟錢"
+    },
+    {
+     "term": "làm được",
+     "zh": "做得到"
+    },
+    {
+     "term": "tốt hơn",
+     "zh": "更好"
+    },
+    {
+     "term": "10 lần",
+     "zh": "10 倍、10 次"
+    },
+    {
+     "term": "cũng vậy",
+     "zh": "也一樣"
+    },
+    {
+     "term": "nghỉ",
+     "zh": "休息、放假"
+    },
+    {
+     "term": "nghỉ làm",
+     "zh": "休假不上班"
+    },
+    {
+     "term": "thứ 6 tuần sau",
+     "zh": "下星期五"
+    },
+    {
+     "term": "Tết Tây",
+     "zh": "元旦（西曆新年）"
+    },
+    {
+     "term": "Tết Ta",
+     "zh": "越南農曆新年"
+    },
+    {
+     "term": "Tết Nguyên Đán",
+     "zh": "農曆新年（正式說法）"
+    },
+    {
+     "term": "Anh nghe rồi.",
+     "zh": "我聽到了。"
+    },
+    {
+     "term": "Tất cả rất gần.",
+     "zh": "全部都很近。"
+    },
+    {
+     "term": "Đi Grab trong vòng 10 phút thôi.",
+     "zh": "搭 Grab 10 分鐘內就到。"
+    },
+    {
+     "term": "Dầu cá tốt cho não và tim.",
+     "zh": "魚油對大腦和心臟好。"
+    },
+    {
+     "term": "AI phân tích giấc ngủ của anh để giúp anh ngủ ngon hơn.",
+     "zh": "AI 分析我的睡眠，幫我睡得更好。"
+    },
+    {
+     "term": "Dùng AI rất là vui.",
+     "zh": "用 AI 很好玩。"
+    },
+    {
+     "term": "Mỗi tối anh muốn dùng thêm một chút, giống hẹn hò với AI.",
+     "zh": "每天晚上我都想再多用一下，像跟 AI 約會。"
+    },
+    {
+     "term": "Trước đây, anh không thích viết nhật ký, vì hơi chán.",
+     "zh": "以前我不喜歡寫日記，因為有點無聊。"
+    },
+    {
+     "term": "Bây giờ, mỗi ngày AI nhắc anh viết nhật ký.",
+     "zh": "現在 AI 每天提醒我寫日記。"
+    },
+    {
+     "term": "AI giúp anh làm ngày càng nhiều việc.",
+     "zh": "AI 幫我做越來越多事。"
+    },
+    {
+     "term": "Thỉnh thoảng anh ngủ rồi, còn AI vẫn làm việc.",
+     "zh": "有時候我睡了，AI 還在工作。"
+    },
+    {
+     "term": "Anh dùng AI ngày càng nhiều, nên là anh phải trả nhiều tiền hơn.",
+     "zh": "我用 AI 越來越多，所以要付更多錢。"
+    },
+    {
+     "term": "Khi có thời gian, anh thử nghiệm nhiều thứ mới.",
+     "zh": "有時間的時候，我會試很多新東西。"
+    },
+    {
+     "term": "Nếu AI ngày càng thông minh, anh nghĩ là trong tương lai anh không cần làm việc.",
+     "zh": "如果 AI 越來越聰明，我覺得未來我不用工作。"
+    },
+    {
+     "term": "Khi anh đang ngủ thì AI làm việc của anh.",
+     "zh": "我在睡覺的時候，AI 做我的工作。"
+    },
+    {
+     "term": "AI làm được công việc của anh tốt hơn anh 10 lần.",
+     "zh": "AI 做我的工作能比我好 10 倍。"
+    },
+    {
+     "term": "Công việc của em cũng vậy.",
+     "zh": "我的工作也一樣。（老師說的）"
+    },
+    {
+     "term": "Hôm nay anh nghỉ làm.",
+     "zh": "我今天休假不上班。"
+    }
+   ]
+  }
  ]
 }
