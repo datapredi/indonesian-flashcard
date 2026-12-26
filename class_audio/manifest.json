@@ -15463,5 +15463,141 @@
   "from": "AI 老師聲音",
   "group": "20261223",
   "ai": true
+ },
+ {
+  "id": "vi-25dec-4",
+  "lang": "vi",
+  "text": "đi Grab",
+  "file": "vi-25dec-4.m4a",
+  "from": "25 Dec 上課",
+  "group": "20261225"
+ },
+ {
+  "id": "vi-25dec-20",
+  "lang": "vi",
+  "text": "dầu ô-liu",
+  "file": "vi-25dec-20.m4a",
+  "from": "25 Dec 上課",
+  "group": "20261225"
+ },
+ {
+  "id": "vi-25dec-21",
+  "lang": "vi",
+  "text": "tiêu hoá",
+  "file": "vi-25dec-21.m4a",
+  "from": "25 Dec 上課",
+  "group": "20261225"
+ },
+ {
+  "id": "vi-25dec-24",
+  "lang": "vi",
+  "text": "buổi sáng",
+  "file": "vi-25dec-24.m4a",
+  "from": "25 Dec 上課",
+  "group": "20261225"
+ },
+ {
+  "id": "vi-25dec-27",
+  "lang": "vi",
+  "text": "trước đây",
+  "file": "vi-25dec-27.m4a",
+  "from": "25 Dec 上課",
+  "group": "20261225"
+ },
+ {
+  "id": "vi-25dec-28",
+  "lang": "vi",
+  "text": "nhắc",
+  "file": "vi-25dec-28.m4a",
+  "from": "25 Dec 上課",
+  "group": "20261225"
+ },
+ {
+  "id": "vi-25dec-32",
+  "lang": "vi",
+  "text": "nhiều thứ mới",
+  "file": "vi-25dec-32.m4a",
+  "from": "25 Dec 上課",
+  "group": "20261225"
+ },
+ {
+  "id": "vi-25dec-38",
+  "lang": "vi",
+  "text": "10 lần",
+  "file": "vi-25dec-38.m4a",
+  "from": "25 Dec 上課",
+  "group": "20261225"
+ },
+ {
+  "id": "vi-25dec-39",
+  "lang": "vi",
+  "text": "cũng vậy",
+  "file": "vi-25dec-39.m4a",
+  "from": "25 Dec 上課",
+  "group": "20261225"
+ },
+ {
+  "id": "vi-25dec-41",
+  "lang": "vi",
+  "text": "nghỉ làm",
+  "file": "vi-25dec-41.m4a",
+  "from": "25 Dec 上課",
+  "group": "20261225"
+ },
+ {
+  "id": "vi-25dec-42",
+  "lang": "vi",
+  "text": "thứ 6 tuần sau",
+  "file": "vi-25dec-42.m4a",
+  "from": "25 Dec 上課",
+  "group": "20261225"
+ },
+ {
+  "id": "vi-25dec-43",
+  "lang": "vi",
+  "text": "Tết Tây",
+  "file": "vi-25dec-43.m4a",
+  "from": "25 Dec 上課",
+  "group": "20261225"
+ },
+ {
+  "id": "vi-25dec-44",
+  "lang": "vi",
+  "text": "Tết Ta",
+  "file": "vi-25dec-44.m4a",
+  "from": "25 Dec 上課",
+  "group": "20261225"
+ },
+ {
+  "id": "vi-25dec-45",
+  "lang": "vi",
+  "text": "Tết Nguyên Đán",
+  "file": "vi-25dec-45.m4a",
+  "from": "25 Dec 上課",
+  "group": "20261225"
+ },
+ {
+  "id": "vi-25dec-51",
+  "lang": "vi",
+  "text": "Dùng AI rất là vui.",
+  "file": "vi-25dec-51.m4a",
+  "from": "25 Dec 上課",
+  "group": "20261225"
+ },
+ {
+  "id": "vi-25dec-55",
+  "lang": "vi",
+  "text": "AI giúp anh làm ngày càng nhiều việc.",
+  "file": "vi-25dec-55.m4a",
+  "from": "25 Dec 上課",
+  "group": "20261225"
+ },
+ {
+  "id": "vi-25dec-63",
+  "lang": "vi",
+  "text": "Hôm nay anh có nghỉ làm không?",
+  "file": "vi-25dec-63.m4a",
+  "from": "25 Dec 上課",
+  "group": "20261225"
  }
 ]

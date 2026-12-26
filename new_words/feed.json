@@ -3842,20 +3842,12 @@
      "zh": "搭 Grab"
     },
     {
-     "term": "trong vòng",
-     "zh": "在…之內（時間）"
-    },
-    {
      "term": "trong vòng 10 phút",
      "zh": "10 分鐘之內"
     },
     {
      "term": "thuốc bổ",
      "zh": "保健食品、補品"
-    },
-    {
-     "term": "lọ",
-     "zh": "小瓶子、小罐"
     },
     {
      "term": "hai lọ",
@@ -3876,10 +3868,6 @@
     {
      "term": "thiếu",
      "zh": "缺少、不足"
-    },
-    {
-     "term": "dầu",
-     "zh": "油"
     },
     {
      "term": "dầu cá",
@@ -3982,10 +3970,6 @@
      "zh": "也一樣"
     },
     {
-     "term": "nghỉ",
-     "zh": "休息、放假"
-    },
-    {
      "term": "nghỉ làm",
      "zh": "休假不上班"
     },
@@ -4074,8 +4058,21 @@
      "zh": "我的工作也一樣。（老師說的）"
     },
     {
-     "term": "Hôm nay anh nghỉ làm.",
-     "zh": "我今天休假不上班。"
+     "term": "Hôm nay anh có nghỉ làm không?",
+     "zh": "你今天有休假嗎？（老師說的）"
+    }
+   ]
+  },
+  {"id": "remove-vi-20261226", "lang": "vi", "op": "remove", "group": "20261225", "terms": ["lọ", "dầu", "trong vòng", "nghỉ", "Hôm nay anh nghỉ làm."]},
+  {
+   "id": "newwords-vi-20261225b",
+   "lang": "vi",
+   "group": "20261225",
+   "title": "25 Dec 新單字（改句）",
+   "items": [
+    {
+     "term": "Hôm nay anh có nghỉ làm không?",
+     "zh": "你今天有休假嗎？（老師說的）"
     }
    ]
   }

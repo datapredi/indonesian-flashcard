@@ -8786,9 +8786,9 @@ function updateCount(){
   if(typeof updateReduplToggleLabel === "function") updateReduplToggleLabel();
   if(typeof updateHiddenToggleLabel === "function") updateHiddenToggleLabel();
 }
-function deleteWord(id){
+function deleteWord(id, silent){
   const target = allWords.find(w => w.id === id);
-  if(target && !confirm(`確定要刪除「${target.text}」嗎？這個動作沒辦法復原。`)) return;
+  if(target && !silent && !confirm(`確定要刪除「${target.text}」嗎？這個動作沒辦法復原。`)) return;
   allWords = allWords.filter(w => w.id !== id);
   saveWordList(allWords);
   selected.delete(id);
@@ -11041,6 +11041,19 @@ async function applyNewWordsFeed(){
     saveWordList(allWords); saveCustomDB(); saveWordGroups(); saveSelected();
     markInboxDone(b.id); done.add(b.id);
     try{ renderList(); updateGroupFilterOptions(); }catch(e){}
+  }
+  // 刪掉某堂課的幾張卡：{"id":..., "lang":"vi", "op":"remove", "group":"20261225", "terms":["lọ", …]}。
+  // 只刪分組是那堂課、文字（或帶聲調的 nativeScript）完全一樣的卡；別堂課的同一個字不動。
+  // 2026-12-26：Matt 要單字跟詞組只留詞組（lọ → 只留 hai lọ）。
+  for(const b of (data && Array.isArray(data.batches) ? data.batches : [])){
+    if(!b || b.op !== "remove" || !b.id || b.lang !== currentLang || done.has(b.id) || !Array.isArray(b.terms)) continue;
+    const k = s => String(s || "").normalize("NFC").toLowerCase().replace(/[^\p{L}\p{M}\p{N}]+/gu, " ").trim();
+    const want = new Set(b.terms.map(k));
+    const ids = allWords.filter(w => (want.has(k(w.text)) || want.has(k((lookup(w.text) || {}).nativeScript)))
+      && (!b.group || getWordGroups(w.id).includes(String(b.group)))).map(w => w.id);
+    ids.forEach(id => { try{ deleteWord(id, true); }catch(e){} });
+    markInboxDone(b.id); done.add(b.id);
+    console.log(`刪掉 ${ids.length} 張卡（${b.id}）`);
   }
   // 一次性清空某語言全部卡片：feed 裡 {"id":..., "lang":"en", "op":"clear"}。
   // 切到那個語言（切換會重新載入頁面）時執行一次；每台裝置各自做（英文卡不在雲端同步裡）。
