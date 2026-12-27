@@ -255,18 +255,18 @@
   .write-feedback .ref{color:var(--muted); margin:8px 0 0;}
 
   .flip-btn{display:none;}   /* 只有手機版有：等於點一下卡片 */
-  /* 手機單手（右手）操作：卡片畫面的按鈕變成右下角兩排圓形圖示，位置固定不跳動。
+  /* 手機單手（右手）操作：卡片畫面的按鈕變成右下角圓形圖示，位置固定不跳動。
      按鈕原本的文字留在 HTML 裡（字級設 0），圖示用 ::before 畫。 */
   @media (max-width:600px){
-    #screen-cards, #screen-alpha-cards, #screen-spell-cards{padding-bottom:290px;}
+    #screen-cards, #screen-alpha-cards, #screen-spell-cards{padding-bottom:222px;}
     #cardSpeak, #btnCardWrong, #btnCardRight, #btnPrev, #btnShuffleCards, #btnNext, #btnBackFromCards, #alphaCardSpeak, #btnAlphaCardWrong, #btnAlphaCardRight, #btnAlphaPrev, #btnAlphaShuffle, #btnAlphaNext, #btnBackFromAlphaCards, #spellCardSpeak, #btnSpellPrev, #btnSpellShuffle, #btnSpellNext, #btnBackFromSpellCards, .flip-btn{
       position:fixed; z-index:40; width:58px; height:58px; margin:0; padding:0; border-radius:50%; font-size:0;
       right:calc(16px + var(--col) * 70px); bottom:calc(16px + env(safe-area-inset-bottom, 0px) + var(--row) * 68px);
       touch-action:manipulation;
     }
-    #btnBackFromCards, #btnBackFromAlphaCards, #btnBackFromSpellCards{--col:1; --row:3;}
+    #btnBackFromCards, #btnBackFromAlphaCards, #btnBackFromSpellCards{--col:2; --row:2;}
     #btnBackFromCards::before, #btnBackFromAlphaCards::before, #btnBackFromSpellCards::before{content:"↩"; font-size:1.5rem; line-height:1;}
-    #btnShuffleCards, #btnAlphaShuffle, #btnSpellShuffle{--col:0; --row:3;}
+    #btnShuffleCards, #btnAlphaShuffle, #btnSpellShuffle{--col:2; --row:1;}
     #btnShuffleCards::before, #btnAlphaShuffle::before, #btnSpellShuffle::before{content:"🔀"; font-size:1.5rem; line-height:1;}
     #btnPrev, #btnAlphaPrev, #btnSpellPrev{--col:1; --row:2;}
     #btnPrev::before, #btnAlphaPrev::before, #btnSpellPrev::before{content:"←"; font-size:1.5rem; line-height:1;}
