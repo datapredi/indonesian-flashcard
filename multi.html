@@ -254,7 +254,7 @@
   .write-feedback .verdict.no{color:var(--danger);}
   .write-feedback .ref{color:var(--muted); margin:8px 0 0;}
 
-  .flip-btn{display:none;}   /* 只有手機版有：等於點一下卡片 */
+  .flip-btn, .hand-btn{display:none;}   /* 只有手機版有：等於點一下卡片 */
   /* 手機單手（右手）操作：卡片畫面的按鈕變成右下角圓形圖示，位置固定不跳動。
      按鈕原本的文字留在 HTML 裡（字級設 0），圖示用 ::before 畫。 */
   @media (max-width:600px){
@@ -284,6 +284,17 @@
     /* 其他練習畫面：按鈕靠右，主要按鈕在最右邊 */
     #screen-alpha-cards .actions, #screen-triage .nav, #screen-triage .actions, #screen-listen .actions{justify-content:flex-end !important;}
     #screen-quiz .actions, #screen-write .actions, #screen-result .actions{flex-direction:row-reverse; justify-content:flex-start;}
+    /* 左右手切換：html.left-hand 時整組左右鏡像 */
+    .hand-btn{display:block; position:fixed; z-index:40; left:16px; bottom:calc(84px + env(safe-area-inset-bottom, 0px));
+      height:58px; padding:0 12px; border-radius:29px; font-size:0.85rem; color:var(--muted); touch-action:manipulation;}
+    .left-hand .hand-btn{left:auto; right:16px;}
+    /* 字母卡的「重置」放在圖示下面的空位，不然會被圖示蓋住 */
+    #btnResetAlphaMastered{position:fixed; z-index:40; right:16px; bottom:calc(24px + env(safe-area-inset-bottom, 0px));}
+    .left-hand #btnResetAlphaMastered{right:auto; left:16px;}
+    .left-hand :is(#screen-cards, #screen-alpha-cards, #screen-spell-cards) :is(.nav, .actions, .card-area) > button:not(.hand-btn):not(#btnResetAlphaMastered){
+      right:auto; left:calc(86px + var(--col) * 70px);}
+    .left-hand :is(#screen-alpha-cards .actions, #screen-triage .nav, #screen-triage .actions, #screen-listen .actions){justify-content:flex-start !important;}
+    .left-hand :is(#screen-quiz, #screen-write, #screen-result) .actions{flex-direction:row;}
   }
 </style>
 </head>
@@ -584,6 +595,7 @@
       <button class="secondary" id="btnCardRight">✓ 記得了，不再出現</button>
     </div>
     <div class="nav">
+      <button type="button" class="hand-btn" onclick="toggleHand()">換左手</button>
       <button type="button" class="flip-btn" onclick="document.getElementById('cardArea').click()">翻面</button>
       <button id="btnPrev">← 上一個</button>
       <button id="btnShuffleCards">🔀 洗牌</button>
@@ -607,6 +619,7 @@
       <button class="secondary" id="btnAlphaCardRight">✓ 記得了，不再出現</button>
     </div>
     <div class="nav">
+      <button type="button" class="hand-btn" onclick="toggleHand()">換左手</button>
       <button type="button" class="flip-btn" onclick="document.getElementById('alphaCardArea').click()">翻面</button>
       <button id="btnAlphaPrev">← 上一個</button>
       <button id="btnAlphaShuffle">🔀 洗牌</button>
@@ -628,6 +641,7 @@
       <div class="back hidden" id="spellCardBack" style="text-align:right; width:100%;"></div>
     </div>
     <div class="nav">
+      <button type="button" class="hand-btn" onclick="toggleHand()">換左手</button>
       <button type="button" class="flip-btn" onclick="document.getElementById('spellCardArea').click()">翻面</button>
       <button id="btnSpellPrev">← 上一個</button>
       <button id="btnSpellShuffle">🔀 洗牌</button>
@@ -11583,6 +11597,19 @@ function renderCard(){
   cardNative.classList.add("hidden");
   document.getElementById("cardAssessRow").classList.add("hidden");
 }
+// 手機左右手切換：記在這台裝置（不同步，手機和 iPad 可以不一樣），預設右手
+const HAND_LS = "flashcard_left_hand";
+function applyHand(left){
+  document.documentElement.classList.toggle("left-hand", left);
+  document.querySelectorAll(".hand-btn").forEach(b => { b.textContent = left ? "換右手" : "換左手"; });
+}
+function toggleHand(){
+  const left = !document.documentElement.classList.contains("left-hand");
+  applyHand(left);
+  try{ localStorage.setItem(HAND_LS, left ? "1" : "0"); }catch(e){ /* 存不了就這次有效 */ }
+}
+try{ applyHand(localStorage.getItem(HAND_LS) === "1"); }catch(e){ applyHand(false); }
+
 document.getElementById("cardArea").onclick = () => {
   document.getElementById("cardBack").classList.toggle("hidden");
   document.getElementById("cardNative").classList.toggle("hidden");
