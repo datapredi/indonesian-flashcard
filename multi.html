@@ -254,11 +254,12 @@
   .write-feedback .verdict.no{color:var(--danger);}
   .write-feedback .ref{color:var(--muted); margin:8px 0 0;}
 
+  .flip-btn{display:none;}   /* 只有手機版有：等於點一下卡片 */
   /* 手機單手（右手）操作：卡片畫面的按鈕變成右下角兩排圓形圖示，位置固定不跳動。
      按鈕原本的文字留在 HTML 裡（字級設 0），圖示用 ::before 畫。 */
   @media (max-width:600px){
     #screen-cards, #screen-alpha-cards, #screen-spell-cards{padding-bottom:290px;}
-    #cardSpeak, #btnCardWrong, #btnCardRight, #btnPrev, #btnShuffleCards, #btnNext, #btnBackFromCards, #alphaCardSpeak, #btnAlphaCardWrong, #btnAlphaCardRight, #btnAlphaPrev, #btnAlphaShuffle, #btnAlphaNext, #btnBackFromAlphaCards, #spellCardSpeak, #btnSpellPrev, #btnSpellShuffle, #btnSpellNext, #btnBackFromSpellCards{
+    #cardSpeak, #btnCardWrong, #btnCardRight, #btnPrev, #btnShuffleCards, #btnNext, #btnBackFromCards, #alphaCardSpeak, #btnAlphaCardWrong, #btnAlphaCardRight, #btnAlphaPrev, #btnAlphaShuffle, #btnAlphaNext, #btnBackFromAlphaCards, #spellCardSpeak, #btnSpellPrev, #btnSpellShuffle, #btnSpellNext, #btnBackFromSpellCards, .flip-btn{
       position:fixed; z-index:40; width:58px; height:58px; margin:0; padding:0; border-radius:50%; font-size:0;
       right:calc(16px + var(--col) * 70px); bottom:calc(16px + env(safe-area-inset-bottom, 0px) + var(--row) * 68px);
       touch-action:manipulation;
@@ -277,6 +278,8 @@
     #btnCardRight::before, #btnAlphaCardRight::before{content:"✓"; font-size:1.5rem; line-height:1;}
     #btnCardWrong, #btnAlphaCardWrong{--col:0; --row:0;}
     #btnCardWrong::before, #btnAlphaCardWrong::before{content:"✗"; font-size:1.5rem; line-height:1;}
+    .flip-btn{display:block; --col:1; --row:1; border-color:var(--accent);}
+    .flip-btn::before{content:"👆"; font-size:1.5rem; line-height:1;}
     #btnCardWrong, #btnAlphaCardWrong{background:var(--accent); border-color:var(--accent); color:#fff;}
     /* 其他練習畫面：按鈕靠右，主要按鈕在最右邊 */
     #screen-alpha-cards .actions, #screen-triage .nav, #screen-triage .actions, #screen-listen .actions{justify-content:flex-end !important;}
@@ -581,6 +584,7 @@
       <button class="secondary" id="btnCardRight">✓ 記得了，不再出現</button>
     </div>
     <div class="nav">
+      <button type="button" class="flip-btn" onclick="document.getElementById('cardArea').click()">翻面</button>
       <button id="btnPrev">← 上一個</button>
       <button id="btnShuffleCards">🔀 洗牌</button>
       <button id="btnNext">下一個 →</button>
@@ -603,6 +607,7 @@
       <button class="secondary" id="btnAlphaCardRight">✓ 記得了，不再出現</button>
     </div>
     <div class="nav">
+      <button type="button" class="flip-btn" onclick="document.getElementById('alphaCardArea').click()">翻面</button>
       <button id="btnAlphaPrev">← 上一個</button>
       <button id="btnAlphaShuffle">🔀 洗牌</button>
       <button id="btnAlphaNext">下一個 →</button>
@@ -623,6 +628,7 @@
       <div class="back hidden" id="spellCardBack" style="text-align:right; width:100%;"></div>
     </div>
     <div class="nav">
+      <button type="button" class="flip-btn" onclick="document.getElementById('spellCardArea').click()">翻面</button>
       <button id="btnSpellPrev">← 上一個</button>
       <button id="btnSpellShuffle">🔀 洗牌</button>
       <button id="btnSpellNext">下一個 →</button>
