@@ -3817,8 +3817,18 @@
     }
    ]
   },
-  {"id": "replace-th-24-20261225", "lang": "th", "op": "replace", "file": "new_words/th_24.json"},
-  {"id": "append-th-bar-20261225", "lang": "th", "op": "append", "file": "new_words/th_bar.json"},
+  {
+   "id": "replace-th-24-20261225",
+   "lang": "th",
+   "op": "replace",
+   "file": "new_words/th_24.json"
+  },
+  {
+   "id": "append-th-bar-20261225",
+   "lang": "th",
+   "op": "append",
+   "file": "new_words/th_bar.json"
+  },
   {
    "id": "newwords-vi-20261225",
    "lang": "vi",
@@ -4063,7 +4073,19 @@
     }
    ]
   },
-  {"id": "remove-vi-20261226", "lang": "vi", "op": "remove", "group": "20261225", "terms": ["lọ", "dầu", "trong vòng", "nghỉ", "Hôm nay anh nghỉ làm."]},
+  {
+   "id": "remove-vi-20261226",
+   "lang": "vi",
+   "op": "remove",
+   "group": "20261225",
+   "terms": [
+    "lọ",
+    "dầu",
+    "trong vòng",
+    "nghỉ",
+    "Hôm nay anh nghỉ làm."
+   ]
+  },
   {
    "id": "newwords-vi-20261225b",
    "lang": "vi",
@@ -4075,6 +4097,12 @@
      "zh": "你今天有休假嗎？（老師說的）"
     }
    ]
+  },
+  {
+   "id": "append-th-add-20261227",
+   "lang": "th",
+   "op": "append",
+   "file": "new_words/th_add.json"
   }
  ]
 }
