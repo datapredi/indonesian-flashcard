@@ -261,7 +261,7 @@
      按鈕原本的文字留在 HTML 裡（字級設 0），圖示用 ::before 畫。 */
   @media (max-width:600px){
     #screen-cards, #screen-alpha-cards, #screen-spell-cards{padding-bottom:290px;}
-    #cardSpeak, #btnCardWrong, #btnCardRight, #btnPrev, #btnShuffleCards, #btnNext, #btnBackFromCards, #alphaCardSpeak, #btnAlphaCardWrong, #btnAlphaCardRight, #btnAlphaPrev, #btnAlphaShuffle, #btnAlphaNext, #btnBackFromAlphaCards, #spellCardSpeak, #btnSpellPrev, #btnSpellShuffle, #btnSpellNext, #btnBackFromSpellCards, .flip-btn{
+    #cardSpeak, #cardCopyTh, #btnCardWrong, #btnCardRight, #btnPrev, #btnShuffleCards, #btnNext, #btnBackFromCards, #alphaCardSpeak, #btnAlphaCardWrong, #btnAlphaCardRight, #btnAlphaPrev, #btnAlphaShuffle, #btnAlphaNext, #btnBackFromAlphaCards, #spellCardSpeak, #btnSpellPrev, #btnSpellShuffle, #btnSpellNext, #btnBackFromSpellCards, .flip-btn{
       position:fixed; z-index:40; width:58px; height:58px; margin:0; padding:0; border-radius:50%; font-size:0;
       right:calc(86px + var(--col) * 70px); bottom:calc(84px + env(safe-area-inset-bottom, 0px) + var(--row) * 68px);
       touch-action:manipulation;
@@ -276,6 +276,10 @@
     #btnNext::before, #btnAlphaNext::before, #btnSpellNext::before{content:"→"; font-size:1.5rem; line-height:1;}
     #cardSpeak, #alphaCardSpeak, #spellCardSpeak{--col:0; --row:1;}
     #cardSpeak::before, #alphaCardSpeak::before, #spellCardSpeak::before{content:"🔊"; font-size:1.5rem; line-height:1;}
+    #cardCopyTh{--col:2; --row:0;}
+    #cardCopyTh::before{content:"📋"; font-size:1.5rem; line-height:1;}
+    #cardCopyTh.copied::before{content:"✅";}
+    #cardCopyTh.failed::before{content:"❌";}
     #btnCardRight, #btnAlphaCardRight{--col:1; --row:0;}
     #btnCardRight::before, #btnAlphaCardRight::before{content:"✓"; font-size:1.5rem; line-height:1;}
     #btnCardWrong, #btnAlphaCardWrong{--col:0; --row:0;}
@@ -590,6 +594,7 @@
       <div class="front" id="cardFront"></div>
       <div class="front-pron" id="cardPron"></div>
       <button type="button" class="listen-btn" id="cardSpeak">🔊 播放發音</button>
+      <button type="button" class="listen-btn hidden" id="cardCopyTh" aria-label="複製泰文">📋 複製泰文</button>
       <div class="back hidden" id="cardBack"></div>
       <div class="card-native native-jp hidden" id="cardNative"></div>
     </div>
@@ -11610,6 +11615,10 @@ function renderCard(){
     cardNative.textContent = [nativeText, replyText, mnemonicSummary(w.text)].filter(Boolean).join("　");
   }
   document.getElementById("cardBack").classList.add("hidden");
+  // 複製泰文鈕：只有泰文、而且這張有泰文字母時才出現
+  const copyTh = document.getElementById("cardCopyTh");
+  copyTh.classList.toggle("hidden", !(currentLang === "th" && data && data.nativeScript));
+  resetCopyTh(copyTh);
   cardNative.classList.add("hidden");
   document.getElementById("cardAssessRow").classList.add("hidden");
 }
@@ -11631,6 +11640,27 @@ document.getElementById("cardArea").onclick = () => {
   document.getElementById("cardNative").classList.toggle("hidden");
   document.getElementById("cardAssessRow").classList.toggle("hidden");
 };
+let copyThTimer = null;
+function resetCopyTh(btn){
+  clearTimeout(copyThTimer);
+  btn.classList.remove("copied", "failed");
+  btn.textContent = "📋 複製泰文";
+}
+document.getElementById("cardCopyTh").addEventListener("click", async (e) => {
+  e.stopPropagation(); // 不要順便翻面
+  const btn = e.currentTarget;
+  const w = cardSession[cardIndex];
+  const text = (lookup(w.text) || {}).nativeScript;
+  if(!text) return;
+  let ok = true;
+  try{ await navigator.clipboard.writeText(text); }
+  catch(err){ ok = false; prompt("自動複製失敗，請手動全選複製：", text); }
+  if(cardSession[cardIndex] !== w) return; // 複製途中已經換下一張
+  resetCopyTh(btn);
+  btn.classList.add(ok ? "copied" : "failed");
+  btn.textContent = ok ? "✅ 已複製" : "❌ 沒複製到";
+  copyThTimer = setTimeout(() => resetCopyTh(btn), 1500);
+});
 document.getElementById("cardSpeak").addEventListener("click", (e) => {
   e.stopPropagation();
   const w = cardSession[cardIndex];
