@@ -212,6 +212,8 @@
 
   .card-area{background:var(--card); border:1px solid var(--border); border-radius:18px; padding:32px 20px; text-align:center; min-height:220px; display:flex; flex-direction:column; align-items:center; justify-content:center; cursor:pointer; user-select:none;}
   .card-area .front{font-size:1.5rem; font-weight:700;}
+  .card-lesson{font-size:0.85rem; color:var(--muted); margin-bottom:8px;}
+  .card-lesson:empty{display:none;}
   .front-pron{font-size:0.95rem; color:var(--muted); margin-top:4px;}
   .item .pron{color:var(--muted); font-weight:400; font-size:0.85rem;}
   .schwa-e{color:var(--danger); font-weight:700;}
@@ -584,6 +586,7 @@
   <div id="screen-cards" class="hidden">
     <div class="progress" id="cardProgress"></div>
     <div class="card-area" id="cardArea">
+      <div class="card-lesson" id="cardLesson"></div>
       <div class="front" id="cardFront"></div>
       <div class="front-pron" id="cardPron"></div>
       <button type="button" class="listen-btn" id="cardSpeak">🔊 播放發音</button>
@@ -1979,6 +1982,18 @@ function addWordGroup(id, g){
   return true;
 }
 function wordGroupsLabel(id){ const g = getWordGroups(id); return g.length ? g.join("、") : ""; }
+// Flash Card 單字上面那行「第幾課」：分組「泰文 L04」→ 第 4 課；日期分組 20261225 → 12/25
+// （不是今年的加年份）。兩種都沒有就照原本的分組名稱（去掉開頭的語言名）。
+function wordLessonLabel(id){
+  const groups = getWordGroups(id), out = [];
+  groups.forEach(g => {
+    let m = g.match(/(?:^|\s)L0*(\d+)$/);
+    if(m){ out.push(`第 ${m[1]} 課`); return; }
+    m = g.match(/^(20\d\d)(\d\d)(\d\d)$/);
+    if(m) out.push((+m[1] === new Date().getFullYear() ? "" : m[1] + "/") + `${+m[2]}/${+m[3]}`);
+  });
+  return (out.length ? out : groups.map(g => g.replace(/^(泰文|越南文|印尼文|英文)\s+/, ""))).join("、");
+}
 function distinctGroups(){
   return [...new Set(Object.keys(wordGroups).flatMap(id => getWordGroups(id)))]
     .sort((a, b) => a.localeCompare(b));
@@ -11556,6 +11571,7 @@ function renderCard(){
   const w = cardSession[cardIndex];
   const data = lookup(w.text);
   document.getElementById("cardProgress").textContent = `第 ${cardIndex+1} / ${cardSession.length} 張`;
+  document.getElementById("cardLesson").textContent = wordLessonLabel(w.id);
   const pronText = (data && data.pron && data.pron !== w.text) ? ` [${data.pron}]` : "";
   // 日文漢字假名原文（其他 hasScript 語言的原生文字刻意不顯示，見 CSS 註解）
   const nativeText = (currentLang === "ja" && data && data.nativeScript) ? data.nativeScript : "";
