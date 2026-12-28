@@ -1459,6 +1459,14 @@ async function speak(text, btn, langOverride, recordingOverrideKey, instructions
   if(recordingOverrideKey){
     let rec = null;
     try{ rec = await getUserRecording(recordingOverrideKey); }catch(e){ /* 讀錄音失敗就照舊走 AI 發音，不要卡住播放 */ }
+    if(!rec){
+      // 抓音檔要一點時間，Safari 可能因此擋播放，先播一段無聲的解鎖（同下面 GPT 那段）。
+      const unlockEl = document.getElementById("listenAudio");
+      unlockEl.src = SILENT_AUDIO_DATA_URI;
+      unlockEl.play().then(() => { if(unlockEl.src === SILENT_AUDIO_DATA_URI) unlockEl.pause(); }).catch(() => {});
+      rec = await fetchTeacherClip(recordingOverrideKey);
+    }
+    if(myGeneration !== speakGeneration) return false;
     if(rec){
       if(btn){ btn.disabled = true; btn.classList.add('speaking'); }
       try{
@@ -1846,6 +1854,14 @@ async function getAllUserRecordings(){
       out.push([cur.key, cur.value]);
       cur.continue();
     };
+    req.onerror = () => reject(req.error);
+  });
+}
+async function getAllUserRecordingKeys(){
+  const db = await openRecDB();
+  return new Promise((resolve, reject) => {
+    const req = db.transaction(REC_STORE_NAME, "readonly").objectStore(REC_STORE_NAME).getAllKeys();
+    req.onsuccess = () => resolve(req.result);
     req.onerror = () => reject(req.error);
   });
 }
@@ -7468,7 +7484,7 @@ function createWordItem(w){
   speakBtn.textContent = "🔊";
   speakBtn.setAttribute("aria-label", `連續播放 3 次 ${w.text} 發音`);
   speakBtn.title = "連續播放 3 次";
-  speakBtn.addEventListener("click", (e) => { e.stopPropagation(); speakRepeat(getSpeechText(w), speakBtn, 1, null, useRecordingIds.has(w.id) ? recKeyFor(w.text) : null); });
+  speakBtn.addEventListener("click", (e) => { e.stopPropagation(); speakRepeat(getSpeechText(w), speakBtn, 1, null, recKeyFor(w.text))   /* 有錄音就播錄音，跟 Flash Card 一樣 */; });
   row.appendChild(speakBtn);
 
   const playRecBtn = document.createElement("button");
@@ -7487,32 +7503,15 @@ function createWordItem(w){
     audioEl.play().catch(() => {});
     audioEl.onended = () => URL.revokeObjectURL(url);
   });
-  const useRecBtn = document.createElement("button");
-  useRecBtn.type = "button";
-  useRecBtn.className = "speak-btn";
-  useRecBtn.style.display = "none";
-  function refreshUseRecBtn(){
-    const on = useRecordingIds.has(w.id);
-    useRecBtn.textContent = on ? "★ 用我的錄音" : "☆ 用我的錄音";
-    useRecBtn.title = on ? "🔊 播放按鈕目前播的是你的錄音，點一下改回 AI 發音" : "確認 AI 這個字唸錯了？點一下讓 🔊 播放按鈕改播你的錄音";
-  }
-  useRecBtn.addEventListener("click", (e) => {
-    e.stopPropagation();
-    if(useRecordingIds.has(w.id)) useRecordingIds.delete(w.id); else useRecordingIds.add(w.id);
-    saveUseRecordingIds();
-    refreshUseRecBtn();
-  });
   async function refreshPlayRecBtn(){
     const rec = await getUserRecording(recKeyFor(w.text));
     playRecBtn.style.display = rec ? "" : "none";
-    useRecBtn.style.display = rec ? "" : "none";
     if(!rec && useRecordingIds.has(w.id)){
       // 錄音被刪掉了（例如重錄前的舊檔案），標記也跟著失效，不然會卡在
       // 「明明沒有錄音，卻一直想播錄音」的狀態。
       useRecordingIds.delete(w.id);
       saveUseRecordingIds();
     }
-    refreshUseRecBtn();
   }
   refreshPlayRecBtn();
 
@@ -7541,7 +7540,6 @@ function createWordItem(w){
   });
   row.appendChild(recBtn);
   row.appendChild(playRecBtn);
-  row.appendChild(useRecBtn);
 
   const forvoBtn = document.createElement("button");
   forvoBtn.type = "button";
@@ -11003,7 +11001,7 @@ document.addEventListener("visibilitychange", () => { if(document.visibilityStat
 // ================= 老師上課的錄音（class_audio/） =================
 // 從上課影片剪出老師唸每個字的聲音，放在網站的 class_audio/ 資料夾，
 // manifest.json 列出 { id, lang, text, file, from }。開頁時自動抓：單字表裡有
-// 這個字、而且這個字還沒有錄音，就存成它的「🎙️ 我的錄音」並設成「★ 用我的錄音」。
+// 這個字、而且這個字還沒有錄音，就存成它的「🎙️ 我的錄音」（🔊 有錄音就播錄音）。
 // 已經有自己錄音（手機對著影片錄的）的字，換成老師的，舊的另存 "<key>#手機錄音"。
 // 字還沒匯入的先跳過，之後匯入了，下次開頁會補上。
 const CLASS_AUDIO_DONE_LS = "flashcard_class_audio_done_v1";
@@ -11146,14 +11144,44 @@ async function applyNewWordsFeed(){
     if(!(await importYtInboxBatch(b))) break;
   }
 }
+// 老師音檔還沒下載進這台時，按 🔊 直接從網站抓那一個來播，不用等全部下載完。
+// 比對規則跟 applyClassAudio 一樣（忽略大小寫標點、只差聲調的別字不算）；真人優先，沒有才用 AI 老師聲音。
+let classAudioManifestPromise = null;
+function loadClassAudioManifest(){
+  if(!classAudioManifestPromise){
+    classAudioManifestPromise = fetch("class_audio/manifest.json?r=" + Date.now(), { cache: "no-store" })
+      .then(r => { if(!r.ok) throw new Error("manifest " + r.status); return r.json(); })
+      .then(l => { if(!Array.isArray(l)) throw new Error("manifest"); return l.filter(Boolean); })
+      .catch(e => { classAudioManifestPromise = null; throw e; });
+  }
+  return classAudioManifestPromise;
+}
+async function fetchTeacherClip(recKey){
+  try{
+    const lang = recKey.slice(0, recKey.indexOf("::")), text = recKey.slice(recKey.indexOf("::") + 2);
+    if(lang !== currentLang) return null;
+    const list = await withTimeout(loadClassAudioManifest(), 4000, "timeout");
+    const keyOf = s => String(s || "").normalize("NFC").toLowerCase().replace(/[^\p{L}\p{M}\p{N}]+/gu, " ").trim();
+    const toneless = s => String(s || "").normalize("NFD").replace(/[đĐ]/g, "d").replace(/\p{M}/gu, "").normalize("NFC");
+    const w = allWords.find(x => x.text.toLowerCase() === text);
+    const ns = keyOf((lookup(w ? w.text : text) || {}).nativeScript), tk = keyOf(text);
+    const hits = list.filter(it => {
+      if(it.lang !== lang || !it.file) return false;
+      const c = keyOf(it.text);
+      if(!c || (c !== tk && c !== ns)) return false;
+      return !(ns && ns !== c && toneless(ns) === toneless(c));
+    });
+    const it = hits.find(x => !x.ai) || hits[hits.length - 1];
+    if(!it) return null;
+    const buf = await withTimeout(fetch("class_audio/" + encodeURIComponent(it.file)).then(r => r.ok ? r.arrayBuffer() : null), 6000, "timeout");
+    return buf ? new Blob([buf], { type: "audio/mp4" }) : null;
+  }catch(e){ return null; }   // 抓不到就照舊走 AI 語音
+}
 async function applyClassAudio(){
   let list;
   try{
-    const r = await fetch("class_audio/manifest.json?r=" + Date.now(), { cache: "no-store" });
-    if(!r.ok) return;
-    list = await r.json();
+    list = await loadClassAudioManifest();
   }catch(e){ return; }
-  if(!Array.isArray(list)) return;
   // 真人的排前面、AI 老師聲音（ai:true）排最後：同一個字兩種都有時用真人的。
   list = list.filter(Boolean).sort((a, b) => (a.ai ? 1 : 0) - (b.ai ? 1 : 0));
   let done;
@@ -11220,6 +11248,30 @@ async function applyClassAudio(){
   // 把標記清掉，最新挑的那筆反而被當成「已經是老師的」跳過。
   const lastIdOfKey = new Map();
   for(const it of list){ if(it && it.lang === currentLang && it.id && !(it.ai && lastIdOfKey.has(keyOf(it.text)))) lastIdOfKey.set(keyOf(it.text), it.id); }
+  // 這台還沒有錄音的卡：先 8 個一起下載（下面的迴圈照順序存），上方顯示進度。
+  const queue = [], queued = new Set();
+  let haveKeys = new Set();
+  try{ haveKeys = new Set((await getAllUserRecordingKeys()).map(String)); }catch(e){}
+  for(const it of list){
+    if(it.lang !== currentLang || !it.id) continue;
+    for(const w of cardsFor(it)){
+      if(queued.has(w.id) || haveKeys.has(recKeyFor(w.text)) || (done.has(`${it.id}@${w.id}`) && !recheck)) continue;
+      queued.add(w.id); queue.push(it.file);
+    }
+  }
+  const total = queued.size;
+  let progBar = null, saved = 0;
+  if(total >= 5){
+    progBar = document.createElement("div");
+    progBar.id = "classAudioProgress";
+    progBar.style.cssText = "background:var(--card); border:2px solid var(--accent2); border-radius:12px; padding:10px 12px; margin:0 0 12px;";
+    document.getElementById("screen-select").prepend(progBar);
+  }
+  const showProg = () => { if(progBar) progBar.textContent = `🎙️ 老師音檔下載中 ${saved} / ${total}（可以先練，按 🔊 會直接抓那個字的）`; };
+  showProg();
+  let qi = 0;
+  const worker = async () => { while(qi < queue.length) await clipBuf(queue[qi++]); };
+  for(let n = 0; n < 8; n++) worker();
   for(const it of list){
     if(!it || it.lang !== currentLang || !it.id) continue;
     for(const w of cardsFor(it)){
@@ -11269,12 +11321,14 @@ async function applyClassAudio(){
           useRecordingIds.add(w.id);
           handled.add(w.id);
           added.push(w.text);
+          if(queued.has(w.id)){ saved++; showProg(); }
           if(teacherAudioWant[w.text]){ delete teacherAudioWant[w.text]; saveTeacherAudioWant(); }
         }
         done.add(dk);
       }catch(e){ /* 這次抓不到，下次開頁再試 */ }
     }
   }
+  if(progBar) progBar.remove();
   kvStore.setItem(lsKey(CLASS_AUDIO_DONE_LS), JSON.stringify([...done]));
   if(recheck && !fetchFailed) kvStore.setItem(lsKey(RECHECK_LS), "1");
   // 老師錄音裡有、但還沒有卡片的字（筆記裡拆得比卡片細的那些：nên、gió、Sài Gòn…）：
@@ -11303,7 +11357,7 @@ async function applyClassAudio(){
   msg.style.cssText = "flex:1 1 220px; white-space:pre-wrap;";
   msg.textContent = [
     toneFixed.length ? `🔧 修正 ${toneFixed.length} 個接錯的老師音檔（之前接到只差聲調的別的字）：${toneFixed.join("、")}` : "",
-    added.length ? `🎙️ 加了 ${added.length} 個老師上課的錄音（已設成 ★ 用我的錄音）：${added.join("、")}` : "",
+    added.length ? `🎙️ 加了 ${added.length} 個老師的錄音（按 🔊 就會播）：${added.join("、")}` : "",
     kept.length ? `其中 ${kept.length} 個原本是手機錄的，換成老師的乾淨音檔了（舊的有留備份）：${kept.join("、")}` : "",
     missing.length ? `🆕 老師錄音裡還有 ${missing.length} 個字沒有卡片：${missing.map(it => it.text).join("、")}` : ""
   ].filter(Boolean).join("\n");
@@ -12815,6 +12869,7 @@ async function runListenLoop(){
       // 不用先開「用我的錄音」開關，也就不用幫它生成 AI 語音。
       let recBlob = null;
       try{ recBlob = await getUserRecording(recKeyFor(w.text)); }catch(e){ /* 讀不到就照舊用 AI 語音 */ }
+      if(!recBlob) recBlob = await fetchTeacherClip(recKeyFor(w.text));
       if(voiceSource === "gpt"){
         document.getElementById("listenProgress").textContent = `第 ${listenIndex + 1} / ${listenSession.length} 個（生成語音中...）`;
         if(!recBlob) idBlob = await withTimeout(getWordAudioBlobFor(currentLang, getSpeechText(w)), 30000, "語音生成逾時，可能是網路或瀏覽器卡住");
