@@ -17154,5 +17154,131 @@
   "file": "id-auto-280e20cc.m4a",
   "from": "2026-12-09 1:13 上課",
   "group": "20261118"
+ },
+ {
+  "id": "vi-ai-e76ae4e9be",
+  "lang": "vi",
+  "text": "thiếu",
+  "file": "vi-ai-e76ae4e9be.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261228",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-e7821d4f55",
+  "lang": "vi",
+  "text": "sắt",
+  "file": "vi-ai-e7821d4f55.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261228",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-c8c2c70c58",
+  "lang": "vi",
+  "text": "mười lần",
+  "file": "vi-ai-c8c2c70c58.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261228",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-7a6d73640c",
+  "lang": "vi",
+  "text": "Anh nghe rồi.",
+  "file": "vi-ai-7a6d73640c.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261228",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-477962deac",
+  "lang": "vi",
+  "text": "Dầu cá tốt cho não và tim.",
+  "file": "vi-ai-477962deac.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261228",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-d51345c703",
+  "lang": "vi",
+  "text": "AI phân tích giấc ngủ của anh để giúp anh ngủ ngon hơn.",
+  "file": "vi-ai-d51345c703.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261228",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-535f590fc5",
+  "lang": "vi",
+  "text": "Mỗi tối anh muốn dùng thêm một chút, giống hẹn hò với AI.",
+  "file": "vi-ai-535f590fc5.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261228",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-62745ef7fd",
+  "lang": "vi",
+  "text": "Bây giờ, mỗi ngày AI nhắc anh viết nhật ký.",
+  "file": "vi-ai-62745ef7fd.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261228",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-7d0bcb6f89",
+  "lang": "vi",
+  "text": "Thỉnh thoảng anh ngủ rồi, còn AI vẫn làm việc.",
+  "file": "vi-ai-7d0bcb6f89.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261228",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-f4ce9f028d",
+  "lang": "vi",
+  "text": "Anh dùng AI ngày càng nhiều, nên là anh phải trả nhiều tiền hơn.",
+  "file": "vi-ai-f4ce9f028d.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261228",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-0ed97f40b2",
+  "lang": "vi",
+  "text": "Khi có thời gian, anh thử nghiệm nhiều thứ mới.",
+  "file": "vi-ai-0ed97f40b2.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261228",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-ce036f5322",
+  "lang": "vi",
+  "text": "Nếu AI ngày càng thông minh, anh nghĩ là trong tương lai anh không cần làm việc.",
+  "file": "vi-ai-ce036f5322.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261228",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-cf274ddbcd",
+  "lang": "vi",
+  "text": "Khi anh đang ngủ thì AI làm việc của anh.",
+  "file": "vi-ai-cf274ddbcd.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261228",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-be83af9b7d",
+  "lang": "vi",
+  "text": "AI làm được công việc của anh tốt hơn anh mười lần.",
+  "file": "vi-ai-be83af9b7d.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261228",
+  "ai": true
  }
 ]
