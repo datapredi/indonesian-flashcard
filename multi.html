@@ -8835,7 +8835,26 @@ function renderList(){
     if(typeof renderAutoplayControls === "function") renderAutoplayControls();
   }
 }
+// 練習（Flash Card、測驗、中翻、跑步）要抽哪些字：上面選了 📁 分組就只抽那一組
+// （組裡有勾選的只抽勾選的，一個都沒勾就整組）；沒選分組照原本用勾選的字。
+function practiceWords(){
+  if(!groupFilter) return allWords.filter(w => selected.has(w.id));
+  const inGroup = allWords.filter(w => {
+    if(hiddenIds.has(w.id)) return false;
+    const gs = getWordGroups(w.id);
+    return gs.indexOf(groupFilter) !== -1 || !!(groupFilter2 && gs.indexOf(groupFilter2) !== -1);
+  });
+  const ticked = inGroup.filter(w => selected.has(w.id));
+  return ticked.length ? ticked : inGroup;
+}
+function updateStartCardsLabel(){
+  const n = practiceWords().filter(w => !cardMasteredIds.has(w.id)).length;
+  document.getElementById("btnStartCards").textContent = groupFilter
+    ? `開始 Flash Card 複習（📁 ${groupFilter}${groupFilter2 ? "＋" + groupFilter2 : ""}：${n} 張）`
+    : `開始 Flash Card 複習（${n} 張）`;
+}
 function updateCount(){
+  updateStartCardsLabel();
   updatePendingSyncBar();
   if(typeof syncAutoplayStartField === "function") syncAutoplayStartField();
   const parts = [`已選 ${selected.size} / ${allWords.length} 個單字`];
@@ -11591,8 +11610,8 @@ document.getElementById("btnCardDirection").addEventListener("click", () => {
 });
 
 document.getElementById("btnStartCards").onclick = () => {
-  const list = allWords.filter(w => selected.has(w.id) && !cardMasteredIds.has(w.id));
-  if(list.length === 0){ alert("請至少選一個尚未在 Flash Card 標記已學會的單字"); return; }
+  const list = practiceWords().filter(w => !cardMasteredIds.has(w.id));
+  if(list.length === 0){ alert(groupFilter ? "這個分組的字都已經在 Flash Card 標記已學會了" : "請至少選一個尚未在 Flash Card 標記已學會的單字"); return; }
   cardSession = shuffleArr(list.slice());
   cardIndex = 0;
   showScreen("cards");
@@ -12236,6 +12255,8 @@ document.getElementById("btnTriageSelectWeak").onclick = () => {
   if(!confirm(`把目前的勾選換成這 ${list.length} 個「模糊＋不會」的字？`)) return;
   selected = new Set(list.map(w => w.id));
   saveSelected();
+  groupFilter = groupFilter2 = ""; // 清單的分組篩選要清掉，不然 Flash Card 只會抽那一組
+  updateGroupFilterOptions();
   alert(`已勾選 ${list.length} 個字，回清單按「開始 Flash Card 複習」就是這些字。`);
 };
 // ===== 📅 每日計劃（每張卡自己的複習日）=====
@@ -12506,7 +12527,7 @@ let quizMissed = [];
 let quizRetryPool = null;
 
 document.getElementById("btnStartQuiz").onclick = () => {
-  const list = allWords.filter(w => selected.has(w.id) && !quizMasteredIds.has(w.id));
+  const list = practiceWords().filter(w => !quizMasteredIds.has(w.id));
   const ready = list.filter(w => lookup(w.text) && lookup(w.text).correct);
   const skipped = list.length - ready.length;
   if(ready.length === 0){ alert("勾選的單字都還沒有測驗例句，或都已經在測驗標記學會了，請調整清單。"); return; }
@@ -12601,7 +12622,7 @@ let writeGrading = false;
 
 document.getElementById("btnStartWrite").onclick = async () => {
   if(!getApiKey()){ alert("這個模式需要用 AI 出題跟批改，請先在上面輸入並儲存 API Key。"); return; }
-  const list = allWords.filter(w => selected.has(w.id));
+  const list = practiceWords();
   const ready = list.filter(w => lookup(w.text));
   const skipped = list.length - ready.length;
   if(ready.length === 0){ alert("勾選的單字都還沒有翻譯資料，請先選有翻譯資料的單字，或用「AI 自動生成」補上。"); return; }
@@ -12775,7 +12796,7 @@ document.getElementById("btnStartListen").onclick = () => {
   const useRange = rangeFrom > 0 && rangeTo > 0;
   let list = useRange
     ? allWords.filter(w => w.id >= Math.min(rangeFrom, rangeTo) && w.id <= Math.max(rangeFrom, rangeTo) && lookup(w.text))
-    : allWords.filter(w => selected.has(w.id) && lookup(w.text));
+    : practiceWords().filter(w => lookup(w.text));
   // 難度篩選可以跟編號範圍或已勾選的字疊加使用，不是互斥的：例如「1~50 裡面
   // 只挑困難的」或「已勾選的字裡面只挑困難的」都可以。
   const diffFilter = document.getElementById("listenDifficultyFilter").value;
