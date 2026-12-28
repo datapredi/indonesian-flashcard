@@ -17280,5 +17280,3965 @@
   "from": "AI 老師聲音",
   "group": "20261228",
   "ai": true
+ },
+ {
+  "id": "id-ai-7def55ed",
+  "lang": "id",
+  "text": "bukan saya",
+  "file": "id-ai-7def55ed.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-2eab46b0",
+  "lang": "id",
+  "text": "tidak pernah",
+  "file": "id-ai-2eab46b0.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-e5473b66",
+  "lang": "id",
+  "text": "istirahat",
+  "file": "id-ai-e5473b66.m4a",
+  "from": "AI 老師聲音",
+  "group": "20260928",
+  "ai": true
+ },
+ {
+  "id": "id-ai-656e5f1e",
+  "lang": "id",
+  "text": "merasa",
+  "file": "id-ai-656e5f1e.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-2174fc04",
+  "lang": "id",
+  "text": "lebih siang",
+  "file": "id-ai-2174fc04.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-3d6acb22",
+  "lang": "id",
+  "text": "Umur kamu berapa?",
+  "file": "id-ai-3d6acb22.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-c1776b65",
+  "lang": "id",
+  "text": "ke kanan",
+  "file": "id-ai-c1776b65.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-1a7c2064",
+  "lang": "id",
+  "text": "kiri",
+  "file": "id-ai-1a7c2064.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-d50c06d6",
+  "lang": "id",
+  "text": "Sampai jumpa",
+  "file": "id-ai-d50c06d6.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-bffa783a",
+  "lang": "id",
+  "text": "ayam",
+  "file": "id-ai-bffa783a.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-10a308d5",
+  "lang": "id",
+  "text": "ikut",
+  "file": "id-ai-10a308d5.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-57ee1345",
+  "lang": "id",
+  "text": "susu",
+  "file": "id-ai-57ee1345.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-7f8f870e",
+  "lang": "id",
+  "text": "tunggu",
+  "file": "id-ai-7f8f870e.m4a",
+  "from": "AI 老師聲音",
+  "group": "20260916",
+  "ai": true
+ },
+ {
+  "id": "id-ai-49f3fe6c",
+  "lang": "id",
+  "text": "mie",
+  "file": "id-ai-49f3fe6c.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-bb9f601b",
+  "lang": "id",
+  "text": "nasi",
+  "file": "id-ai-bb9f601b.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261118",
+  "ai": true
+ },
+ {
+  "id": "id-ai-ce353be5",
+  "lang": "id",
+  "text": "goreng",
+  "file": "id-ai-ce353be5.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-1e69f7b2",
+  "lang": "id",
+  "text": "menyelam",
+  "file": "id-ai-1e69f7b2.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261012",
+  "ai": true
+ },
+ {
+  "id": "id-ai-90e2782b",
+  "lang": "id",
+  "text": "malam ini",
+  "file": "id-ai-90e2782b.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-5a635d60",
+  "lang": "id",
+  "text": "tiap hari",
+  "file": "id-ai-5a635d60.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-7336fab3",
+  "lang": "id",
+  "text": "minggu",
+  "file": "id-ai-7336fab3.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261029",
+  "ai": true
+ },
+ {
+  "id": "id-ai-b0b6fc9f",
+  "lang": "id",
+  "text": "taksi",
+  "file": "id-ai-b0b6fc9f.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-1d99d8a4",
+  "lang": "id",
+  "text": "masalah",
+  "file": "id-ai-1d99d8a4.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-07f140ae",
+  "lang": "id",
+  "text": "Nasi goreng aja.",
+  "file": "id-ai-07f140ae.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-18d4be59",
+  "lang": "id",
+  "text": "Santai aja!",
+  "file": "id-ai-18d4be59.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-6ac80ffa",
+  "lang": "id",
+  "text": "pulang kerja",
+  "file": "id-ai-6ac80ffa.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-6a038e6b",
+  "lang": "id",
+  "text": "tanggal",
+  "file": "id-ai-6a038e6b.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-cb4783de",
+  "lang": "id",
+  "text": "bioskop",
+  "file": "id-ai-cb4783de.m4a",
+  "from": "AI 老師聲音",
+  "group": "20260928",
+  "ai": true
+ },
+ {
+  "id": "id-ai-ac549eec",
+  "lang": "id",
+  "text": "mereka",
+  "file": "id-ai-ac549eec.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-90f411ae",
+  "lang": "id",
+  "text": "campur",
+  "file": "id-ai-90f411ae.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-c0637ac2",
+  "lang": "id",
+  "text": "bohong.",
+  "file": "id-ai-c0637ac2.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-86b19a00",
+  "lang": "id",
+  "text": "ikan",
+  "file": "id-ai-86b19a00.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-5a78a0f7",
+  "lang": "id",
+  "text": "bakso sapi",
+  "file": "id-ai-5a78a0f7.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-f4c35a32",
+  "lang": "id",
+  "text": "warung",
+  "file": "id-ai-f4c35a32.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261029",
+  "ai": true
+ },
+ {
+  "id": "id-ai-faf8f004",
+  "lang": "id",
+  "text": "cuci tangan",
+  "file": "id-ai-faf8f004.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-6697d8a7",
+  "lang": "id",
+  "text": "Saya mau bilas dulu.",
+  "file": "id-ai-6697d8a7.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-fbf55c6f",
+  "lang": "id",
+  "text": "bagus sekali",
+  "file": "id-ai-fbf55c6f.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-8cad938b",
+  "lang": "id",
+  "text": "Punya berapa teman?",
+  "file": "id-ai-8cad938b.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-b9494485",
+  "lang": "id",
+  "text": "satu sama lain",
+  "file": "id-ai-b9494485.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-6207ec64",
+  "lang": "id",
+  "text": "matahari terbit",
+  "file": "id-ai-6207ec64.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-d38531d0",
+  "lang": "id",
+  "text": "Timur",
+  "file": "id-ai-d38531d0.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-864a3342",
+  "lang": "id",
+  "text": "Barat",
+  "file": "id-ai-864a3342.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-3efaaaa3",
+  "lang": "id",
+  "text": "bawa jaket",
+  "file": "id-ai-3efaaaa3.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-ab62b23e",
+  "lang": "id",
+  "text": "takut",
+  "file": "id-ai-ab62b23e.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-503badf9",
+  "lang": "id",
+  "text": "paling suka",
+  "file": "id-ai-503badf9.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-07b3f05e",
+  "lang": "id",
+  "text": "Di sini banyak turis.",
+  "file": "id-ai-07b3f05e.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-7977d547",
+  "lang": "id",
+  "text": "Kamu bisa naik motor?",
+  "file": "id-ai-7977d547.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-bf33be46",
+  "lang": "id",
+  "text": "Kamu bisa nyetir mobil?",
+  "file": "id-ai-bf33be46.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-821a660b",
+  "lang": "id",
+  "text": "bertemu",
+  "file": "id-ai-821a660b.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-eab330d0",
+  "lang": "id",
+  "text": "makanya",
+  "file": "id-ai-eab330d0.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-cb956615",
+  "lang": "id",
+  "text": "Lagi ngapain?",
+  "file": "id-ai-cb956615.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-82dd66e0",
+  "lang": "id",
+  "text": "dorong",
+  "file": "id-ai-82dd66e0.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-b01fb703",
+  "lang": "id",
+  "text": "Aku haus",
+  "file": "id-ai-b01fb703.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-c87f3d6b",
+  "lang": "id",
+  "text": "sarapan",
+  "file": "id-ai-c87f3d6b.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261109",
+  "ai": true
+ },
+ {
+  "id": "id-ai-4cff54bd",
+  "lang": "id",
+  "text": "ada rekomendasi",
+  "file": "id-ai-4cff54bd.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-bb50a961",
+  "lang": "id",
+  "text": "semua orang",
+  "file": "id-ai-bb50a961.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-7a0379d8",
+  "lang": "id",
+  "text": "mengajar",
+  "file": "id-ai-7a0379d8.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-d0ff02d1",
+  "lang": "id",
+  "text": "artinya",
+  "file": "id-ai-d0ff02d1.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-cd473803",
+  "lang": "id",
+  "text": "Masih",
+  "file": "id-ai-cd473803.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-191078e3",
+  "lang": "id",
+  "text": "bulan ini",
+  "file": "id-ai-191078e3.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261116",
+  "ai": true
+ },
+ {
+  "id": "id-ai-9f5cc93a",
+  "lang": "id",
+  "text": "kaki",
+  "file": "id-ai-9f5cc93a.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-814a38fe",
+  "lang": "id",
+  "text": "nonton",
+  "file": "id-ai-814a38fe.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-78194d51",
+  "lang": "id",
+  "text": "penuh",
+  "file": "id-ai-78194d51.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-dde8a5e2",
+  "lang": "id",
+  "text": "cukup",
+  "file": "id-ai-dde8a5e2.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261029",
+  "ai": true
+ },
+ {
+  "id": "id-ai-a062edbe",
+  "lang": "id",
+  "text": "beberapa",
+  "file": "id-ai-a062edbe.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-c60c2ff1",
+  "lang": "id",
+  "text": "mengunjungi",
+  "file": "id-ai-c60c2ff1.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-4772077f",
+  "lang": "id",
+  "text": "latihan",
+  "file": "id-ai-4772077f.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-a80d36d7",
+  "lang": "id",
+  "text": "pegal",
+  "file": "id-ai-a80d36d7.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261104",
+  "ai": true
+ },
+ {
+  "id": "id-ai-860d6f39",
+  "lang": "id",
+  "text": "datang",
+  "file": "id-ai-860d6f39.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-416e2da9",
+  "lang": "id",
+  "text": "Susah banget.",
+  "file": "id-ai-416e2da9.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-db4d2f7c",
+  "lang": "id",
+  "text": "Agak susah.",
+  "file": "id-ai-db4d2f7c.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-0ff05ba0",
+  "lang": "id",
+  "text": "susu kedelai",
+  "file": "id-ai-0ff05ba0.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-8b968fff",
+  "lang": "id",
+  "text": "lari",
+  "file": "id-ai-8b968fff.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261019",
+  "ai": true
+ },
+ {
+  "id": "id-ai-ba8e1f92",
+  "lang": "id",
+  "text": "bahu",
+  "file": "id-ai-ba8e1f92.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-15449aba",
+  "lang": "id",
+  "text": "Toilet-nya di mana?",
+  "file": "id-ai-15449aba.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-5ef3b52b",
+  "lang": "id",
+  "text": "manis",
+  "file": "id-ai-5ef3b52b.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261029",
+  "ai": true
+ },
+ {
+  "id": "id-ai-b3990407",
+  "lang": "id",
+  "text": "Namamu siapa?",
+  "file": "id-ai-b3990407.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-cb9b2152",
+  "lang": "id",
+  "text": "Kamu dari mana?",
+  "file": "id-ai-cb9b2152.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-d6425872",
+  "lang": "id",
+  "text": "Kamu punya pacar?",
+  "file": "id-ai-d6425872.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-c693795e",
+  "lang": "id",
+  "text": "ini bahasa Indonesianya gimana?",
+  "file": "id-ai-c693795e.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-1c99c5a7",
+  "lang": "id",
+  "text": "mata",
+  "file": "id-ai-1c99c5a7.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-834ab2ca",
+  "lang": "id",
+  "text": "Kamu lagi ngapain?",
+  "file": "id-ai-834ab2ca.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-ad346a59",
+  "lang": "id",
+  "text": "Kamu lagi nonton apa?",
+  "file": "id-ai-ad346a59.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-036b61df",
+  "lang": "id",
+  "text": "Kamu lagi makan apa?",
+  "file": "id-ai-036b61df.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-bc6ef711",
+  "lang": "id",
+  "text": "Tunggu sebentar.",
+  "file": "id-ai-bc6ef711.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-bd5158ed",
+  "lang": "id",
+  "text": "kemana",
+  "file": "id-ai-bd5158ed.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-423ba663",
+  "lang": "id",
+  "text": "kenyang",
+  "file": "id-ai-423ba663.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261005",
+  "ai": true
+ },
+ {
+  "id": "id-ai-1fd21107",
+  "lang": "id",
+  "text": "Satu juta",
+  "file": "id-ai-1fd21107.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-431dc949",
+  "lang": "id",
+  "text": "Mulai kerja",
+  "file": "id-ai-431dc949.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-930cf141",
+  "lang": "id",
+  "text": "Sudah berapa lama kerja?",
+  "file": "id-ai-930cf141.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-7e812639",
+  "lang": "id",
+  "text": "Saya kerja online.",
+  "file": "id-ai-7e812639.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-8d8324e0",
+  "lang": "id",
+  "text": "Nasi putih",
+  "file": "id-ai-8d8324e0.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-0a8e2a42",
+  "lang": "id",
+  "text": "Pantat",
+  "file": "id-ai-0a8e2a42.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-15d91f7c",
+  "lang": "id",
+  "text": "Ini berapa?",
+  "file": "id-ai-15d91f7c.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-d1890319",
+  "lang": "id",
+  "text": "lain",
+  "file": "id-ai-d1890319.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261029",
+  "ai": true
+ },
+ {
+  "id": "id-ai-16f6c3f7",
+  "lang": "id",
+  "text": "taman",
+  "file": "id-ai-16f6c3f7.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261012",
+  "ai": true
+ },
+ {
+  "id": "id-ai-c84573e4",
+  "lang": "id",
+  "text": "sampai",
+  "file": "id-ai-c84573e4.m4a",
+  "from": "AI 老師聲音",
+  "group": "20260928",
+  "ai": true
+ },
+ {
+  "id": "id-ai-bcc5a4a1",
+  "lang": "id",
+  "text": "buka",
+  "file": "id-ai-bcc5a4a1.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-aa356215",
+  "lang": "id",
+  "text": "makin",
+  "file": "id-ai-aa356215.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-770ec0ac",
+  "lang": "id",
+  "text": "parkir",
+  "file": "id-ai-770ec0ac.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-cc0d24e2",
+  "lang": "id",
+  "text": "bicara",
+  "file": "id-ai-cc0d24e2.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261104",
+  "ai": true
+ },
+ {
+  "id": "id-ai-a1fb7f01",
+  "lang": "id",
+  "text": "anjing",
+  "file": "id-ai-a1fb7f01.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-b65845fc",
+  "lang": "id",
+  "text": "Kucing",
+  "file": "id-ai-b65845fc.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-a773a5ec",
+  "lang": "id",
+  "text": "namamu",
+  "file": "id-ai-a773a5ec.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-680b0695",
+  "lang": "id",
+  "text": "mangga",
+  "file": "id-ai-680b0695.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261116",
+  "ai": true
+ },
+ {
+  "id": "id-ai-55224c81",
+  "lang": "id",
+  "text": "kata",
+  "file": "id-ai-55224c81.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-1b7c1a6c",
+  "lang": "id",
+  "text": "luar",
+  "file": "id-ai-1b7c1a6c.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-a62d6d28",
+  "lang": "id",
+  "text": "sedang",
+  "file": "id-ai-a62d6d28.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-2db29db2",
+  "lang": "id",
+  "text": "gula",
+  "file": "id-ai-2db29db2.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-34f7e6dd",
+  "lang": "id",
+  "text": "malu",
+  "file": "id-ai-34f7e6dd.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-8da72688",
+  "lang": "id",
+  "text": "segera",
+  "file": "id-ai-8da72688.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-d33da72d",
+  "lang": "id",
+  "text": "air putih",
+  "file": "id-ai-d33da72d.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-8b9719b2",
+  "lang": "id",
+  "text": "permisi",
+  "file": "id-ai-8b9719b2.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-0705e037",
+  "lang": "id",
+  "text": "istri",
+  "file": "id-ai-0705e037.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-9d09fc20",
+  "lang": "id",
+  "text": "tidak tahu",
+  "file": "id-ai-9d09fc20.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-3f95cc68",
+  "lang": "id",
+  "text": "di dekat hotel",
+  "file": "id-ai-3f95cc68.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-33bd686f",
+  "lang": "id",
+  "text": "mandi",
+  "file": "id-ai-33bd686f.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-23dd06a1",
+  "lang": "id",
+  "text": "bawa",
+  "file": "id-ai-23dd06a1.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261104",
+  "ai": true
+ },
+ {
+  "id": "id-ai-e0ac9ae5",
+  "lang": "id",
+  "text": "keluar",
+  "file": "id-ai-e0ac9ae5.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-d37eaa54",
+  "lang": "id",
+  "text": "tanya",
+  "file": "id-ai-d37eaa54.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-fa7ae9bb",
+  "lang": "id",
+  "text": "Tidak masalah.",
+  "file": "id-ai-fa7ae9bb.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-27946274",
+  "lang": "id",
+  "text": "satu",
+  "file": "id-ai-27946274.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-a8c71f9b",
+  "lang": "id",
+  "text": "empat",
+  "file": "id-ai-a8c71f9b.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-67429235",
+  "lang": "id",
+  "text": "lima",
+  "file": "id-ai-67429235.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-0ac1a3dd",
+  "lang": "id",
+  "text": "tujuh",
+  "file": "id-ai-0ac1a3dd.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-106f0bb8",
+  "lang": "id",
+  "text": "delapan",
+  "file": "id-ai-106f0bb8.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-44683354",
+  "lang": "id",
+  "text": "sembilan",
+  "file": "id-ai-44683354.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-9af8f7f2",
+  "lang": "id",
+  "text": "sepuluh",
+  "file": "id-ai-9af8f7f2.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-84fed58e",
+  "lang": "id",
+  "text": "juta",
+  "file": "id-ai-84fed58e.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-3fa21ea7",
+  "lang": "id",
+  "text": "kerja sambil jalan jalan",
+  "file": "id-ai-3fa21ea7.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-a4e70fd2",
+  "lang": "id",
+  "text": "suami",
+  "file": "id-ai-a4e70fd2.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-6bced27a",
+  "lang": "id",
+  "text": "sambil",
+  "file": "id-ai-6bced27a.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-eb771a22",
+  "lang": "id",
+  "text": "sangat",
+  "file": "id-ai-eb771a22.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-d66c3134",
+  "lang": "id",
+  "text": "gitu",
+  "file": "id-ai-d66c3134.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-f03194e2",
+  "lang": "id",
+  "text": "abis",
+  "file": "id-ai-f03194e2.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-d7273ee7",
+  "lang": "id",
+  "text": "empat puluh lima",
+  "file": "id-ai-d7273ee7.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261116",
+  "ai": true
+ },
+ {
+  "id": "id-ai-da06ff0f",
+  "lang": "id",
+  "text": "mengerti",
+  "file": "id-ai-da06ff0f.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-b321caeb",
+  "lang": "id",
+  "text": "seribu",
+  "file": "id-ai-b321caeb.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-c54136e8",
+  "lang": "id",
+  "text": "setengah sembilan",
+  "file": "id-ai-c54136e8.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-bdcdb9ec",
+  "lang": "id",
+  "text": "jam setengah sembilan",
+  "file": "id-ai-bdcdb9ec.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-c53f9908",
+  "lang": "id",
+  "text": "minum",
+  "file": "id-ai-c53f9908.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-5c4dfef0",
+  "lang": "id",
+  "text": "hampir 2 tahun",
+  "file": "id-ai-5c4dfef0.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-f78c1f52",
+  "lang": "id",
+  "text": "salam kenal",
+  "file": "id-ai-f78c1f52.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-5dcc26cd",
+  "lang": "id",
+  "text": "oh gitu",
+  "file": "id-ai-5dcc26cd.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-bd4c70d4",
+  "lang": "id",
+  "text": "ibu",
+  "file": "id-ai-bd4c70d4.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261111",
+  "ai": true
+ },
+ {
+  "id": "id-ai-ad4e008e",
+  "lang": "id",
+  "text": "bapak",
+  "file": "id-ai-ad4e008e.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261111",
+  "ai": true
+ },
+ {
+  "id": "id-ai-158c9c96",
+  "lang": "id",
+  "text": "imut",
+  "file": "id-ai-158c9c96.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-77e69c13",
+  "lang": "id",
+  "text": "guru",
+  "file": "id-ai-77e69c13.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-e2075474",
+  "lang": "id",
+  "text": "ac",
+  "file": "id-ai-e2075474.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-f0b9b0d4",
+  "lang": "id",
+  "text": "jendela",
+  "file": "id-ai-f0b9b0d4.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261116",
+  "ai": true
+ },
+ {
+  "id": "id-ai-5fecce1b",
+  "lang": "id",
+  "text": "kursi",
+  "file": "id-ai-5fecce1b.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261104",
+  "ai": true
+ },
+ {
+  "id": "id-ai-dd7bc2bb",
+  "lang": "id",
+  "text": "kulkas",
+  "file": "id-ai-dd7bc2bb.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-480ecf76",
+  "lang": "id",
+  "text": "pertanyaan",
+  "file": "id-ai-480ecf76.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-93140e10",
+  "lang": "id",
+  "text": "bukan",
+  "file": "id-ai-93140e10.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-141a5e89",
+  "lang": "id",
+  "text": "rumahnya",
+  "file": "id-ai-141a5e89.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-de1322bf",
+  "lang": "id",
+  "text": "pernah",
+  "file": "id-ai-de1322bf.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261029",
+  "ai": true
+ },
+ {
+  "id": "id-ai-683dcbc1",
+  "lang": "id",
+  "text": "baca",
+  "file": "id-ai-683dcbc1.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-3f488ab8",
+  "lang": "id",
+  "text": "Dengan apa?",
+  "file": "id-ai-3f488ab8.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-56722954",
+  "lang": "id",
+  "text": "mulai jam 10 sampai jam 6",
+  "file": "id-ai-56722954.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-491577f8",
+  "lang": "id",
+  "text": "Kamu punya berapa kelas kitesurfing seminggu?",
+  "file": "id-ai-491577f8.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-15c4aa09",
+  "lang": "id",
+  "text": "Di sana musim apa sekarang?",
+  "file": "id-ai-15c4aa09.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-1b1233c0",
+  "lang": "id",
+  "text": "waktu Taiwan",
+  "file": "id-ai-1b1233c0.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-ecc7c90e",
+  "lang": "id",
+  "text": "berapa jam sehari",
+  "file": "id-ai-ecc7c90e.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-bdf2f096",
+  "lang": "id",
+  "text": "terus",
+  "file": "id-ai-bdf2f096.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-5f101416",
+  "lang": "id",
+  "text": "praktis",
+  "file": "id-ai-5f101416.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-0287bd45",
+  "lang": "id",
+  "text": "Sama siapa?",
+  "file": "id-ai-0287bd45.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-78e4cff0",
+  "lang": "id",
+  "text": "Uang siapa itu?",
+  "file": "id-ai-78e4cff0.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-faa2026b",
+  "lang": "id",
+  "text": "minggu lalu",
+  "file": "id-ai-faa2026b.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-bf75704f",
+  "lang": "id",
+  "text": "kamu lagi apa?",
+  "file": "id-ai-bf75704f.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-2e0243ad",
+  "lang": "id",
+  "text": "paprika hijau",
+  "file": "id-ai-2e0243ad.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-e9357576",
+  "lang": "id",
+  "text": "anggur",
+  "file": "id-ai-e9357576.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-148e0f3f",
+  "lang": "id",
+  "text": "sayuran",
+  "file": "id-ai-148e0f3f.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-e92cd57b",
+  "lang": "id",
+  "text": "goreng ayam dulu",
+  "file": "id-ai-e92cd57b.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-3c458811",
+  "lang": "id",
+  "text": "air",
+  "file": "id-ai-3c458811.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-a7e7552b",
+  "lang": "id",
+  "text": "sama sayuran.",
+  "file": "id-ai-a7e7552b.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-faef3a4e",
+  "lang": "id",
+  "text": "sebelas",
+  "file": "id-ai-faef3a4e.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-302efb14",
+  "lang": "id",
+  "text": "dua belas",
+  "file": "id-ai-302efb14.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-e768e6db",
+  "lang": "id",
+  "text": "besok",
+  "file": "id-ai-e768e6db.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-fe6b5f11",
+  "lang": "id",
+  "text": "kunci",
+  "file": "id-ai-fe6b5f11.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-04246ef4",
+  "lang": "id",
+  "text": "matematika",
+  "file": "id-ai-04246ef4.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-6d7f5a18",
+  "lang": "id",
+  "text": "jam setengah sebelas",
+  "file": "id-ai-6d7f5a18.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-e19f883b",
+  "lang": "id",
+  "text": "setengah",
+  "file": "id-ai-e19f883b.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-bbe21613",
+  "lang": "id",
+  "text": "lewat",
+  "file": "id-ai-bbe21613.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-dcdcf065",
+  "lang": "id",
+  "text": "lebih",
+  "file": "id-ai-dcdcf065.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261029",
+  "ai": true
+ },
+ {
+  "id": "id-ai-fdafe82a",
+  "lang": "id",
+  "text": "paham",
+  "file": "id-ai-fdafe82a.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-ccda1683",
+  "lang": "id",
+  "text": "aman",
+  "file": "id-ai-ccda1683.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-aecba923",
+  "lang": "id",
+  "text": "cita-cita",
+  "file": "id-ai-aecba923.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261118",
+  "ai": true
+ },
+ {
+  "id": "id-ai-6f170471",
+  "lang": "id",
+  "text": "idealnya",
+  "file": "id-ai-6f170471.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-cf8cd632",
+  "lang": "id",
+  "text": "Sarapan sehat",
+  "file": "id-ai-cf8cd632.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-607ad48a",
+  "lang": "id",
+  "text": "tidur siang",
+  "file": "id-ai-607ad48a.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261017",
+  "ai": true
+ },
+ {
+  "id": "id-ai-4e5bb9fd",
+  "lang": "id",
+  "text": "perlu",
+  "file": "id-ai-4e5bb9fd.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261104",
+  "ai": true
+ },
+ {
+  "id": "id-ai-0bdb24a5",
+  "lang": "id",
+  "text": "apalagi",
+  "file": "id-ai-0bdb24a5.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-81c42c4a",
+  "lang": "id",
+  "text": "durasi",
+  "file": "id-ai-81c42c4a.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-177a6173",
+  "lang": "id",
+  "text": "tergantung",
+  "file": "id-ai-177a6173.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-7752110b",
+  "lang": "id",
+  "text": "paling penting",
+  "file": "id-ai-7752110b.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-7d11eb3d",
+  "lang": "id",
+  "text": "masak sendiri",
+  "file": "id-ai-7d11eb3d.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-306e86e0",
+  "lang": "id",
+  "text": "banyak angin",
+  "file": "id-ai-306e86e0.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261118",
+  "ai": true
+ },
+ {
+  "id": "id-ai-70292449",
+  "lang": "id",
+  "text": "seperti biasa",
+  "file": "id-ai-70292449.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-1b0c6851",
+  "lang": "id",
+  "text": "ketemu",
+  "file": "id-ai-1b0c6851.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-2631be72",
+  "lang": "id",
+  "text": "mirip",
+  "file": "id-ai-2631be72.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-dd062296",
+  "lang": "id",
+  "text": "udah",
+  "file": "id-ai-dd062296.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-8e793f7d",
+  "lang": "id",
+  "text": "jus alpukat campur mangga",
+  "file": "id-ai-8e793f7d.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-3ea929cf",
+  "lang": "id",
+  "text": "bulan",
+  "file": "id-ai-3ea929cf.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-86ec0af9",
+  "lang": "id",
+  "text": "capek masak",
+  "file": "id-ai-86ec0af9.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-308973c2",
+  "lang": "id",
+  "text": "siap",
+  "file": "id-ai-308973c2.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-33f00a51",
+  "lang": "id",
+  "text": "kalimat",
+  "file": "id-ai-33f00a51.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-7ce56ad2",
+  "lang": "id",
+  "text": "pendapat",
+  "file": "id-ai-7ce56ad2.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-461e70f2",
+  "lang": "id",
+  "text": "sayur",
+  "file": "id-ai-461e70f2.m4a",
+  "from": "AI 老師聲音",
+  "group": "20260916",
+  "ai": true
+ },
+ {
+  "id": "id-ai-fb3b0c7d",
+  "lang": "id",
+  "text": "bumbu",
+  "file": "id-ai-fb3b0c7d.m4a",
+  "from": "AI 老師聲音",
+  "group": "20260916",
+  "ai": true
+ },
+ {
+  "id": "id-ai-473d62c7",
+  "lang": "id",
+  "text": "merica",
+  "file": "id-ai-473d62c7.m4a",
+  "from": "AI 老師聲音",
+  "group": "20260916",
+  "ai": true
+ },
+ {
+  "id": "id-ai-0fc78de9",
+  "lang": "id",
+  "text": "lada",
+  "file": "id-ai-0fc78de9.m4a",
+  "from": "AI 老師聲音",
+  "group": "20260916",
+  "ai": true
+ },
+ {
+  "id": "id-ai-6558a860",
+  "lang": "id",
+  "text": "jahe",
+  "file": "id-ai-6558a860.m4a",
+  "from": "AI 老師聲音",
+  "group": "20260916",
+  "ai": true
+ },
+ {
+  "id": "id-ai-8be217ca",
+  "lang": "id",
+  "text": "gosok gigi",
+  "file": "id-ai-8be217ca.m4a",
+  "from": "AI 老師聲音",
+  "group": "20260916",
+  "ai": true
+ },
+ {
+  "id": "id-ai-4e0865af",
+  "lang": "id",
+  "text": "pergi keluar",
+  "file": "id-ai-4e0865af.m4a",
+  "from": "AI 老師聲音",
+  "group": "20260916",
+  "ai": true
+ },
+ {
+  "id": "id-ai-e498b1de",
+  "lang": "id",
+  "text": "cuci piring",
+  "file": "id-ai-e498b1de.m4a",
+  "from": "AI 老師聲音",
+  "group": "20260916",
+  "ai": true
+ },
+ {
+  "id": "id-ai-5fcf3799",
+  "lang": "id",
+  "text": "pasti",
+  "file": "id-ai-5fcf3799.m4a",
+  "from": "AI 老師聲音",
+  "group": "20260928",
+  "ai": true
+ },
+ {
+  "id": "id-ai-9abb3141",
+  "lang": "id",
+  "text": "intirahat",
+  "file": "id-ai-9abb3141.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-6857f2c0",
+  "lang": "id",
+  "text": "dengan siapa",
+  "file": "id-ai-6857f2c0.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-9390fffe",
+  "lang": "id",
+  "text": "naik bus",
+  "file": "id-ai-9390fffe.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-12230713",
+  "lang": "id",
+  "text": "muka",
+  "file": "id-ai-12230713.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-267af761",
+  "lang": "id",
+  "text": "kejar dari jam 9 sampai jam 5 sore",
+  "file": "id-ai-267af761.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-e6577ef9",
+  "lang": "id",
+  "text": "siram bunga",
+  "file": "id-ai-e6577ef9.m4a",
+  "from": "AI 老師聲音",
+  "group": "20260918",
+  "ai": true
+ },
+ {
+  "id": "id-ai-83c493da",
+  "lang": "id",
+  "text": "2 telur per hari",
+  "file": "id-ai-83c493da.m4a",
+  "from": "AI 老師聲音",
+  "group": "20260918",
+  "ai": true
+ },
+ {
+  "id": "id-ai-77f75ed5",
+  "lang": "id",
+  "text": "aslinya",
+  "file": "id-ai-77f75ed5.m4a",
+  "from": "AI 老師聲音",
+  "group": "20260918",
+  "ai": true
+ },
+ {
+  "id": "id-ai-7049b254",
+  "lang": "id",
+  "text": "lihat nanti",
+  "file": "id-ai-7049b254.m4a",
+  "from": "AI 老師聲音",
+  "group": "20260918",
+  "ai": true
+ },
+ {
+  "id": "id-ai-48662fea",
+  "lang": "id",
+  "text": "karena itu",
+  "file": "id-ai-48662fea.m4a",
+  "from": "AI 老師聲音",
+  "group": "20260918",
+  "ai": true
+ },
+ {
+  "id": "id-ai-4dd5cf1b",
+  "lang": "id",
+  "text": "pengalaman",
+  "file": "id-ai-4dd5cf1b.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261017",
+  "ai": true
+ },
+ {
+  "id": "id-ai-4345ccbd",
+  "lang": "id",
+  "text": "naik sepeda",
+  "file": "id-ai-4345ccbd.m4a",
+  "from": "AI 老師聲音",
+  "group": "20260918",
+  "ai": true
+ },
+ {
+  "id": "id-ai-c7799407",
+  "lang": "id",
+  "text": "panas banget",
+  "file": "id-ai-c7799407.m4a",
+  "from": "AI 老師聲音",
+  "group": "20260918",
+  "ai": true
+ },
+ {
+  "id": "id-ai-36b1527a",
+  "lang": "id",
+  "text": "Selasa",
+  "file": "id-ai-36b1527a.m4a",
+  "from": "AI 老師聲音",
+  "group": "20260928",
+  "ai": true
+ },
+ {
+  "id": "id-ai-e3524c82",
+  "lang": "id",
+  "text": "Kamis",
+  "file": "id-ai-e3524c82.m4a",
+  "from": "AI 老師聲音",
+  "group": "20260928",
+  "ai": true
+ },
+ {
+  "id": "id-ai-7aaf8a91",
+  "lang": "id",
+  "text": "nonton film",
+  "file": "id-ai-7aaf8a91.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-d4699a8d",
+  "lang": "id",
+  "text": "belanja",
+  "file": "id-ai-d4699a8d.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-d8befc75",
+  "lang": "id",
+  "text": "makan di luar",
+  "file": "id-ai-d8befc75.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-4828b48e",
+  "lang": "id",
+  "text": "main sama temen",
+  "file": "id-ai-4828b48e.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-5fcf05c7",
+  "lang": "id",
+  "text": "dengerin musik",
+  "file": "id-ai-5fcf05c7.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-301c538a",
+  "lang": "id",
+  "text": "santai",
+  "file": "id-ai-301c538a.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261029",
+  "ai": true
+ },
+ {
+  "id": "id-ai-88215ce6",
+  "lang": "id",
+  "text": "minggu depan",
+  "file": "id-ai-88215ce6.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261109",
+  "ai": true
+ },
+ {
+  "id": "id-ai-171c3933",
+  "lang": "id",
+  "text": "jarang",
+  "file": "id-ai-171c3933.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261020",
+  "ai": true
+ },
+ {
+  "id": "id-ai-ed65dd2f",
+  "lang": "id",
+  "text": "belum pernah",
+  "file": "id-ai-ed65dd2f.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261012",
+  "ai": true
+ },
+ {
+  "id": "id-ai-6ce71132",
+  "lang": "id",
+  "text": "kantin",
+  "file": "id-ai-6ce71132.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-ab9acdec",
+  "lang": "id",
+  "text": "dengerin",
+  "file": "id-ai-ab9acdec.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-fc5e3fa0",
+  "lang": "id",
+  "text": "kantin kantor",
+  "file": "id-ai-fc5e3fa0.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-881eb6f5",
+  "lang": "id",
+  "text": "pergi belanja",
+  "file": "id-ai-881eb6f5.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-d74600e3",
+  "lang": "id",
+  "text": "ya",
+  "file": "id-ai-d74600e3.m4a",
+  "from": "AI 老師聲音",
+  "group": "20260928",
+  "ai": true
+ },
+ {
+  "id": "id-ai-5c0d0114",
+  "lang": "id",
+  "text": "waktu kecil",
+  "file": "id-ai-5c0d0114.m4a",
+  "from": "AI 老師聲音",
+  "group": "20260928",
+  "ai": true
+ },
+ {
+  "id": "id-ai-de24490d",
+  "lang": "id",
+  "text": "semangka",
+  "file": "id-ai-de24490d.m4a",
+  "from": "AI 老師聲音",
+  "group": "20260928",
+  "ai": true
+ },
+ {
+  "id": "id-ai-f9ee963e",
+  "lang": "id",
+  "text": "kamu pernah ke museum?",
+  "file": "id-ai-f9ee963e.m4a",
+  "from": "AI 老師聲音",
+  "group": "20260928",
+  "ai": true
+ },
+ {
+  "id": "id-ai-0ce946eb",
+  "lang": "id",
+  "text": "3 hari lalu",
+  "file": "id-ai-0ce946eb.m4a",
+  "from": "AI 老師聲音",
+  "group": "20260928",
+  "ai": true
+ },
+ {
+  "id": "id-ai-dff3b47f",
+  "lang": "id",
+  "text": "berapa kali",
+  "file": "id-ai-dff3b47f.m4a",
+  "from": "AI 老師聲音",
+  "group": "20260928",
+  "ai": true
+ },
+ {
+  "id": "id-ai-52017170",
+  "lang": "id",
+  "text": "banyak kali",
+  "file": "id-ai-52017170.m4a",
+  "from": "AI 老師聲音",
+  "group": "20260928",
+  "ai": true
+ },
+ {
+  "id": "id-ai-b6a58b35",
+  "lang": "id",
+  "text": "kalo",
+  "file": "id-ai-b6a58b35.m4a",
+  "from": "AI 老師聲音",
+  "group": "20260928",
+  "ai": true
+ },
+ {
+  "id": "id-ai-5cf29d44",
+  "lang": "id",
+  "text": "kerja sedikit",
+  "file": "id-ai-5cf29d44.m4a",
+  "from": "AI 老師聲音",
+  "group": "20260928",
+  "ai": true
+ },
+ {
+  "id": "id-ai-063009bb",
+  "lang": "id",
+  "text": "keras",
+  "file": "id-ai-063009bb.m4a",
+  "from": "AI 老師聲音",
+  "group": "20260928",
+  "ai": true
+ },
+ {
+  "id": "id-ai-84feead8",
+  "lang": "id",
+  "text": "aku dengar",
+  "file": "id-ai-84feead8.m4a",
+  "from": "AI 老師聲音",
+  "group": "20260928",
+  "ai": true
+ },
+ {
+  "id": "id-ai-d8a0c73b",
+  "lang": "id",
+  "text": "banjir",
+  "file": "id-ai-d8a0c73b.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261012",
+  "ai": true
+ },
+ {
+  "id": "id-ai-01c92d3c",
+  "lang": "id",
+  "text": "kopi",
+  "file": "id-ai-01c92d3c.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261005",
+  "ai": true
+ },
+ {
+  "id": "id-ai-3fc7580d",
+  "lang": "id",
+  "text": "asuransi",
+  "file": "id-ai-3fc7580d.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261005",
+  "ai": true
+ },
+ {
+  "id": "id-ai-f689b3ff",
+  "lang": "id",
+  "text": "gimana weekend?",
+  "file": "id-ai-f689b3ff.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261005",
+  "ai": true
+ },
+ {
+  "id": "id-ai-d69044ab",
+  "lang": "id",
+  "text": "Kamu pernah ke gunung api?",
+  "file": "id-ai-d69044ab.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261005",
+  "ai": true
+ },
+ {
+  "id": "id-ai-01e406bd",
+  "lang": "id",
+  "text": "tadi pagi?",
+  "file": "id-ai-01e406bd.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261005",
+  "ai": true
+ },
+ {
+  "id": "id-ai-38d70056",
+  "lang": "id",
+  "text": "jawab",
+  "file": "id-ai-38d70056.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261005",
+  "ai": true
+ },
+ {
+  "id": "id-ai-39777129",
+  "lang": "id",
+  "text": "labu",
+  "file": "id-ai-39777129.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261005",
+  "ai": true
+ },
+ {
+  "id": "id-ai-d2b99d1b",
+  "lang": "id",
+  "text": "malas belajar",
+  "file": "id-ai-d2b99d1b.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261005",
+  "ai": true
+ },
+ {
+  "id": "id-ai-4bb221bc",
+  "lang": "id",
+  "text": "nangis",
+  "file": "id-ai-4bb221bc.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261005",
+  "ai": true
+ },
+ {
+  "id": "id-ai-52616a7a",
+  "lang": "id",
+  "text": "Karena saya suka bicara dengan orang lain.",
+  "file": "id-ai-52616a7a.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261005",
+  "ai": true
+ },
+ {
+  "id": "id-ai-bb8f7bc1",
+  "lang": "id",
+  "text": "malam-malam",
+  "file": "id-ai-bb8f7bc1.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-a3056385",
+  "lang": "id",
+  "text": "teman-teman",
+  "file": "id-ai-a3056385.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-68cf4264",
+  "lang": "id",
+  "text": "Kenapa kamu sering tidur malam-malam?",
+  "file": "id-ai-68cf4264.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261012",
+  "ai": true
+ },
+ {
+  "id": "id-ai-210924b9",
+  "lang": "id",
+  "text": "Karena kolega aku bodoh",
+  "file": "id-ai-210924b9.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261012",
+  "ai": true
+ },
+ {
+  "id": "id-ai-659501e9",
+  "lang": "id",
+  "text": "kolega",
+  "file": "id-ai-659501e9.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261012",
+  "ai": true
+ },
+ {
+  "id": "id-ai-ce17b10f",
+  "lang": "id",
+  "text": "bodoh",
+  "file": "id-ai-ce17b10f.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261012",
+  "ai": true
+ },
+ {
+  "id": "id-ai-16a7a174",
+  "lang": "id",
+  "text": "waktu luang",
+  "file": "id-ai-16a7a174.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261012",
+  "ai": true
+ },
+ {
+  "id": "id-ai-91506d1a",
+  "lang": "id",
+  "text": "luang",
+  "file": "id-ai-91506d1a.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261012",
+  "ai": true
+ },
+ {
+  "id": "id-ai-7dc90a5b",
+  "lang": "id",
+  "text": "seru",
+  "file": "id-ai-7dc90a5b.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261012",
+  "ai": true
+ },
+ {
+  "id": "id-ai-67b08d91",
+  "lang": "id",
+  "text": "bosan",
+  "file": "id-ai-67b08d91.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261012",
+  "ai": true
+ },
+ {
+  "id": "id-ai-d1c9e422",
+  "lang": "id",
+  "text": "dapat resep baru",
+  "file": "id-ai-d1c9e422.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261012",
+  "ai": true
+ },
+ {
+  "id": "id-ai-3f6f10f2",
+  "lang": "id",
+  "text": "coba hal baru",
+  "file": "id-ai-3f6f10f2.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261012",
+  "ai": true
+ },
+ {
+  "id": "id-ai-cd353b35",
+  "lang": "id",
+  "text": "Hobi kamu apa?",
+  "file": "id-ai-cd353b35.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261012",
+  "ai": true
+ },
+ {
+  "id": "id-ai-dc99025a",
+  "lang": "id",
+  "text": "petualangan",
+  "file": "id-ai-dc99025a.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261012",
+  "ai": true
+ },
+ {
+  "id": "id-ai-3263804f",
+  "lang": "id",
+  "text": "saya dengar",
+  "file": "id-ai-3263804f.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261012",
+  "ai": true
+ },
+ {
+  "id": "id-ai-ab6c2c00",
+  "lang": "id",
+  "text": "udara",
+  "file": "id-ai-ab6c2c00.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261012",
+  "ai": true
+ },
+ {
+  "id": "id-ai-d8f26108",
+  "lang": "id",
+  "text": "polusi udara",
+  "file": "id-ai-d8f26108.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261012",
+  "ai": true
+ },
+ {
+  "id": "id-ai-ac275c13",
+  "lang": "id",
+  "text": "kering",
+  "file": "id-ai-ac275c13.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261012",
+  "ai": true
+ },
+ {
+  "id": "id-ai-035ed701",
+  "lang": "id",
+  "text": "kamu dengar dari mana?",
+  "file": "id-ai-035ed701.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261012",
+  "ai": true
+ },
+ {
+  "id": "id-ai-754fae60",
+  "lang": "id",
+  "text": "paling murah",
+  "file": "id-ai-754fae60.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261012",
+  "ai": true
+ },
+ {
+  "id": "id-ai-cc6220f9",
+  "lang": "id",
+  "text": "lombok",
+  "file": "id-ai-cc6220f9.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261012",
+  "ai": true
+ },
+ {
+  "id": "id-ai-4d45d55f",
+  "lang": "id",
+  "text": "selamat datang",
+  "file": "id-ai-4d45d55f.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-e4ee9c41",
+  "lang": "id",
+  "text": "coba lagi",
+  "file": "id-ai-e4ee9c41.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-e86b838b",
+  "lang": "id",
+  "text": "jadi gitu",
+  "file": "id-ai-e86b838b.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-12a397cd",
+  "lang": "id",
+  "text": "Hati-hati, jalan di depan banjir.",
+  "file": "id-ai-12a397cd.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-4c3b214d",
+  "lang": "id",
+  "text": "Saya suka menyelam di laut.",
+  "file": "id-ai-4c3b214d.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-c200e755",
+  "lang": "id",
+  "text": "Saya mau liburan ke luar negeri.",
+  "file": "id-ai-c200e755.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-63dac111",
+  "lang": "id",
+  "text": "cuaca berangin",
+  "file": "id-ai-63dac111.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261012",
+  "ai": true
+ },
+ {
+  "id": "id-ai-589866a4",
+  "lang": "id",
+  "text": "laut",
+  "file": "id-ai-589866a4.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261029",
+  "ai": true
+ },
+ {
+  "id": "id-ai-c0668b22",
+  "lang": "id",
+  "text": "kapan",
+  "file": "id-ai-c0668b22.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261019",
+  "ai": true
+ },
+ {
+  "id": "id-ai-81e4e14e",
+  "lang": "id",
+  "text": "kamu akan tinggal di Pattaya sampai kapan?",
+  "file": "id-ai-81e4e14e.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261019",
+  "ai": true
+ },
+ {
+  "id": "id-ai-108adae1",
+  "lang": "id",
+  "text": "dua hari lagi",
+  "file": "id-ai-108adae1.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261019",
+  "ai": true
+ },
+ {
+  "id": "id-ai-66088fc9",
+  "lang": "id",
+  "text": "satu minggu lagi",
+  "file": "id-ai-66088fc9.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261019",
+  "ai": true
+ },
+ {
+  "id": "id-ai-c8e01bda",
+  "lang": "id",
+  "text": "apa lagi?",
+  "file": "id-ai-c8e01bda.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261019",
+  "ai": true
+ },
+ {
+  "id": "id-ai-89ccfac8",
+  "lang": "id",
+  "text": "aku",
+  "file": "id-ai-89ccfac8.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261019",
+  "ai": true
+ },
+ {
+  "id": "id-ai-33566e81",
+  "lang": "id",
+  "text": "Kalau asapnya banyak maka saya tidak pergi ke Bali.",
+  "file": "id-ai-33566e81.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261019",
+  "ai": true
+ },
+ {
+  "id": "id-ai-44bb7f7c",
+  "lang": "id",
+  "text": "awalnya",
+  "file": "id-ai-44bb7f7c.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261017",
+  "ai": true
+ },
+ {
+  "id": "id-ai-3d7e6d77",
+  "lang": "id",
+  "text": "turis",
+  "file": "id-ai-3d7e6d77.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261017",
+  "ai": true
+ },
+ {
+  "id": "id-ai-03d4aa67",
+  "lang": "id",
+  "text": "santai di pantai",
+  "file": "id-ai-03d4aa67.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261017",
+  "ai": true
+ },
+ {
+  "id": "id-ai-54e5de58",
+  "lang": "id",
+  "text": "libur",
+  "file": "id-ai-54e5de58.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261017",
+  "ai": true
+ },
+ {
+  "id": "id-ai-8550d666",
+  "lang": "id",
+  "text": "ambil kelas",
+  "file": "id-ai-8550d666.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261017",
+  "ai": true
+ },
+ {
+  "id": "id-ai-d8ea3acf",
+  "lang": "id",
+  "text": "kerja dengan komputer",
+  "file": "id-ai-d8ea3acf.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261017",
+  "ai": true
+ },
+ {
+  "id": "id-ai-e0c82b66",
+  "lang": "id",
+  "text": "menulis",
+  "file": "id-ai-e0c82b66.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261017",
+  "ai": true
+ },
+ {
+  "id": "id-ai-affad8a8",
+  "lang": "id",
+  "text": "kirim",
+  "file": "id-ai-affad8a8.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261017",
+  "ai": true
+ },
+ {
+  "id": "id-ai-27d6e529",
+  "lang": "id",
+  "text": "teman kerja",
+  "file": "id-ai-27d6e529.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261017",
+  "ai": true
+ },
+ {
+  "id": "id-ai-49be391a",
+  "lang": "id",
+  "text": "pesan makanan online",
+  "file": "id-ai-49be391a.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261017",
+  "ai": true
+ },
+ {
+  "id": "id-ai-a7992e06",
+  "lang": "id",
+  "text": "futsal",
+  "file": "id-ai-a7992e06.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261017",
+  "ai": true
+ },
+ {
+  "id": "id-ai-90684e34",
+  "lang": "id",
+  "text": "tentang bisnis",
+  "file": "id-ai-90684e34.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261017",
+  "ai": true
+ },
+ {
+  "id": "id-ai-22e3150a",
+  "lang": "id",
+  "text": "1 jam lalu",
+  "file": "id-ai-22e3150a.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261020",
+  "ai": true
+ },
+ {
+  "id": "id-ai-273ca019",
+  "lang": "id",
+  "text": "petir",
+  "file": "id-ai-273ca019.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261020",
+  "ai": true
+ },
+ {
+  "id": "id-ai-1f9ca94e",
+  "lang": "id",
+  "text": "kurang dari",
+  "file": "id-ai-1f9ca94e.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261020",
+  "ai": true
+ },
+ {
+  "id": "id-ai-1a01e309",
+  "lang": "id",
+  "text": "sempurna",
+  "file": "id-ai-1a01e309.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261020",
+  "ai": true
+ },
+ {
+  "id": "id-ai-3a61b293",
+  "lang": "id",
+  "text": "pepes",
+  "file": "id-ai-3a61b293.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261020",
+  "ai": true
+ },
+ {
+  "id": "id-ai-09aba14b",
+  "lang": "id",
+  "text": "soto",
+  "file": "id-ai-09aba14b.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261020",
+  "ai": true
+ },
+ {
+  "id": "id-ai-637131af",
+  "lang": "id",
+  "text": "rendang",
+  "file": "id-ai-637131af.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261029",
+  "ai": true
+ },
+ {
+  "id": "id-ai-08289453",
+  "lang": "id",
+  "text": "kecap manis",
+  "file": "id-ai-08289453.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261020",
+  "ai": true
+ },
+ {
+  "id": "id-ai-1bebafec",
+  "lang": "id",
+  "text": "daripada",
+  "file": "id-ai-1bebafec.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261029",
+  "ai": true
+ },
+ {
+  "id": "id-ai-f434c87f",
+  "lang": "id",
+  "text": "dibandingin",
+  "file": "id-ai-f434c87f.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261029",
+  "ai": true
+ },
+ {
+  "id": "id-ai-0da81641",
+  "lang": "id",
+  "text": "menurutku",
+  "file": "id-ai-0da81641.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261029",
+  "ai": true
+ },
+ {
+  "id": "id-ai-5e638fbd",
+  "lang": "id",
+  "text": "menurutmu",
+  "file": "id-ai-5e638fbd.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261029",
+  "ai": true
+ },
+ {
+  "id": "id-ai-dae73e3e",
+  "lang": "id",
+  "text": "saya pikir",
+  "file": "id-ai-dae73e3e.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261029",
+  "ai": true
+ },
+ {
+  "id": "id-ai-f1a14e02",
+  "lang": "id",
+  "text": "segar",
+  "file": "id-ai-f1a14e02.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261029",
+  "ai": true
+ },
+ {
+  "id": "id-ai-adfab9c5",
+  "lang": "id",
+  "text": "umum",
+  "file": "id-ai-adfab9c5.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261029",
+  "ai": true
+ },
+ {
+  "id": "id-ai-6328436f",
+  "lang": "id",
+  "text": "kuat",
+  "file": "id-ai-6328436f.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261029",
+  "ai": true
+ },
+ {
+  "id": "id-ai-69c4a829",
+  "lang": "id",
+  "text": "lambat",
+  "file": "id-ai-69c4a829.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261029",
+  "ai": true
+ },
+ {
+  "id": "id-ai-7fe974f5",
+  "lang": "id",
+  "text": "bersih",
+  "file": "id-ai-7fe974f5.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261029",
+  "ai": true
+ },
+ {
+  "id": "id-ai-0c1a9d6a",
+  "lang": "id",
+  "text": "lembut",
+  "file": "id-ai-0c1a9d6a.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261029",
+  "ai": true
+ },
+ {
+  "id": "id-ai-5bf92701",
+  "lang": "id",
+  "text": "makanan",
+  "file": "id-ai-5bf92701.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261029",
+  "ai": true
+ },
+ {
+  "id": "id-ai-966d64bd",
+  "lang": "id",
+  "text": "masakan",
+  "file": "id-ai-966d64bd.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261029",
+  "ai": true
+ },
+ {
+  "id": "id-ai-12b6a0f1",
+  "lang": "id",
+  "text": "nasi goreng",
+  "file": "id-ai-12b6a0f1.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261029",
+  "ai": true
+ },
+ {
+  "id": "id-ai-e7d9c07e",
+  "lang": "id",
+  "text": "nasi uduk",
+  "file": "id-ai-e7d9c07e.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261029",
+  "ai": true
+ },
+ {
+  "id": "id-ai-dd7230a7",
+  "lang": "id",
+  "text": "nasi padang",
+  "file": "id-ai-dd7230a7.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261029",
+  "ai": true
+ },
+ {
+  "id": "id-ai-f3d18bca",
+  "lang": "id",
+  "text": "sate ayam",
+  "file": "id-ai-f3d18bca.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261029",
+  "ai": true
+ },
+ {
+  "id": "id-ai-d147fa98",
+  "lang": "id",
+  "text": "ayam bakar",
+  "file": "id-ai-d147fa98.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261029",
+  "ai": true
+ },
+ {
+  "id": "id-ai-73b180aa",
+  "lang": "id",
+  "text": "tempe",
+  "file": "id-ai-73b180aa.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261029",
+  "ai": true
+ },
+ {
+  "id": "id-ai-98dc8c3a",
+  "lang": "id",
+  "text": "teh manis",
+  "file": "id-ai-98dc8c3a.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261029",
+  "ai": true
+ },
+ {
+  "id": "id-ai-b49e3c82",
+  "lang": "id",
+  "text": "teh hitam",
+  "file": "id-ai-b49e3c82.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261029",
+  "ai": true
+ },
+ {
+  "id": "id-ai-4ce6a24a",
+  "lang": "id",
+  "text": "kopi panas",
+  "file": "id-ai-4ce6a24a.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261029",
+  "ai": true
+ },
+ {
+  "id": "id-ai-036bcf73",
+  "lang": "id",
+  "text": "es kopi",
+  "file": "id-ai-036bcf73.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261029",
+  "ai": true
+ },
+ {
+  "id": "id-ai-4b3ee8a1",
+  "lang": "id",
+  "text": "sup ayam",
+  "file": "id-ai-4b3ee8a1.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261102",
+  "ai": true
+ },
+ {
+  "id": "id-ai-ac95c3e7",
+  "lang": "id",
+  "text": "soda",
+  "file": "id-ai-ac95c3e7.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261029",
+  "ai": true
+ },
+ {
+  "id": "id-ai-cc14e853",
+  "lang": "id",
+  "text": "restoran",
+  "file": "id-ai-cc14e853.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261029",
+  "ai": true
+ },
+ {
+  "id": "id-ai-23e2359c",
+  "lang": "id",
+  "text": "kafe",
+  "file": "id-ai-23e2359c.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261029",
+  "ai": true
+ },
+ {
+  "id": "id-ai-e919c49d",
+  "lang": "id",
+  "text": "hotel",
+  "file": "id-ai-e919c49d.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261029",
+  "ai": true
+ },
+ {
+  "id": "id-ai-d20f83ee",
+  "lang": "id",
+  "text": "bus",
+  "file": "id-ai-d20f83ee.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261029",
+  "ai": true
+ },
+ {
+  "id": "id-ai-bdbd6db1",
+  "lang": "id",
+  "text": "film",
+  "file": "id-ai-bdbd6db1.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261029",
+  "ai": true
+ },
+ {
+  "id": "id-ai-1f1ad2aa",
+  "lang": "id",
+  "text": "terbesar",
+  "file": "id-ai-1f1ad2aa.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261029",
+  "ai": true
+ },
+ {
+  "id": "id-ai-ea0fa609",
+  "lang": "id",
+  "text": "termurah",
+  "file": "id-ai-ea0fa609.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261029",
+  "ai": true
+ },
+ {
+  "id": "id-ai-f2ecb5c4",
+  "lang": "id",
+  "text": "termahal",
+  "file": "id-ai-f2ecb5c4.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261029",
+  "ai": true
+ },
+ {
+  "id": "id-ai-348ea85d",
+  "lang": "id",
+  "text": "terpedas",
+  "file": "id-ai-348ea85d.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261029",
+  "ai": true
+ },
+ {
+  "id": "id-ai-0bb60e7b",
+  "lang": "id",
+  "text": "terkuat",
+  "file": "id-ai-0bb60e7b.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261029",
+  "ai": true
+ },
+ {
+  "id": "id-ai-24f553f8",
+  "lang": "id",
+  "text": "Bahasa Indonesia lebih mudah daripada bahasa Jepang.",
+  "file": "id-ai-24f553f8.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261029",
+  "ai": true
+ },
+ {
+  "id": "id-ai-78b733b4",
+  "lang": "id",
+  "text": "Aku lebih suka kopi daripada teh.",
+  "file": "id-ai-78b733b4.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261029",
+  "ai": true
+ },
+ {
+  "id": "id-ai-0149aaeb",
+  "lang": "id",
+  "text": "Aku lebih suka makan di rumah.",
+  "file": "id-ai-0149aaeb.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261029",
+  "ai": true
+ },
+ {
+  "id": "id-ai-f553717f",
+  "lang": "id",
+  "text": "Menurutku, makanan Indonesia lebih pedas.",
+  "file": "id-ai-f553717f.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261029",
+  "ai": true
+ },
+ {
+  "id": "id-ai-92660896",
+  "lang": "id",
+  "text": "Saya pikir hotel ini lebih nyaman.",
+  "file": "id-ai-92660896.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261029",
+  "ai": true
+ },
+ {
+  "id": "id-ai-a114f889",
+  "lang": "id",
+  "text": "Saya baru selesai dipijat.",
+  "file": "id-ai-a114f889.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-76746ab4",
+  "lang": "id",
+  "text": "menurut",
+  "file": "id-ai-76746ab4.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261102",
+  "ai": true
+ },
+ {
+  "id": "id-ai-78aa2015",
+  "lang": "id",
+  "text": "teh hijau lebih lembut daripada teh hitam",
+  "file": "id-ai-78aa2015.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261102",
+  "ai": true
+ },
+ {
+  "id": "id-ai-b7dc463a",
+  "lang": "id",
+  "text": "teh manis itu minuman yang paling umum di warung",
+  "file": "id-ai-b7dc463a.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261102",
+  "ai": true
+ },
+ {
+  "id": "id-ai-6eeba715",
+  "lang": "id",
+  "text": "ini restoran terbesar",
+  "file": "id-ai-6eeba715.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261102",
+  "ai": true
+ },
+ {
+  "id": "id-ai-ff01a02a",
+  "lang": "id",
+  "text": "dua-duanya",
+  "file": "id-ai-ff01a02a.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261102",
+  "ai": true
+ },
+ {
+  "id": "id-ai-c8c16a21",
+  "lang": "id",
+  "text": "minuman yang paling umum",
+  "file": "id-ai-c8c16a21.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261102",
+  "ai": true
+ },
+ {
+  "id": "id-ai-d404902b",
+  "lang": "id",
+  "text": "yang paling dekat",
+  "file": "id-ai-d404902b.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261102",
+  "ai": true
+ },
+ {
+  "id": "id-ai-ca374608",
+  "lang": "id",
+  "text": "yang mana",
+  "file": "id-ai-ca374608.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261102",
+  "ai": true
+ },
+ {
+  "id": "id-ai-be1232fb",
+  "lang": "id",
+  "text": "kaos",
+  "file": "id-ai-be1232fb.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261102",
+  "ai": true
+ },
+ {
+  "id": "id-ai-b052e360",
+  "lang": "id",
+  "text": "headphone",
+  "file": "id-ai-b052e360.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261104",
+  "ai": true
+ },
+ {
+  "id": "id-ai-c65a8a30",
+  "lang": "id",
+  "text": "kerja aja",
+  "file": "id-ai-c65a8a30.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261104",
+  "ai": true
+ },
+ {
+  "id": "id-ai-34651b3d",
+  "lang": "id",
+  "text": "bagus buat otot",
+  "file": "id-ai-34651b3d.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261104",
+  "ai": true
+ },
+ {
+  "id": "id-ai-de03517f",
+  "lang": "id",
+  "text": "kekuatan",
+  "file": "id-ai-de03517f.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261104",
+  "ai": true
+ },
+ {
+  "id": "id-ai-d185faf8",
+  "lang": "id",
+  "text": "pura",
+  "file": "id-ai-d185faf8.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261104",
+  "ai": true
+ },
+ {
+  "id": "id-ai-8a082a4c",
+  "lang": "id",
+  "text": "begitu",
+  "file": "id-ai-8a082a4c.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261104",
+  "ai": true
+ },
+ {
+  "id": "id-ai-604dea25",
+  "lang": "id",
+  "text": "Laki-laki",
+  "file": "id-ai-604dea25.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261104",
+  "ai": true
+ },
+ {
+  "id": "id-ai-7e611cfc",
+  "lang": "id",
+  "text": "terlalu panas",
+  "file": "id-ai-7e611cfc.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261104",
+  "ai": true
+ },
+ {
+  "id": "id-ai-0a0429e2",
+  "lang": "id",
+  "text": "Terlalu banyak orang",
+  "file": "id-ai-0a0429e2.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261104",
+  "ai": true
+ },
+ {
+  "id": "id-ai-5b62265a",
+  "lang": "id",
+  "text": "buat aku",
+  "file": "id-ai-5b62265a.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261104",
+  "ai": true
+ },
+ {
+  "id": "id-ai-3a72c627",
+  "lang": "id",
+  "text": "panjang",
+  "file": "id-ai-3a72c627.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261104",
+  "ai": true
+ },
+ {
+  "id": "id-ai-640a3ae9",
+  "lang": "id",
+  "text": "Kue",
+  "file": "id-ai-640a3ae9.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261104",
+  "ai": true
+ },
+ {
+  "id": "id-ai-22ccadc8",
+  "lang": "id",
+  "text": "Kamu suka tempat yang punya banyak turis?",
+  "file": "id-ai-22ccadc8.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261104",
+  "ai": true
+ },
+ {
+  "id": "id-ai-5427e775",
+  "lang": "id",
+  "text": "Baru makan siang",
+  "file": "id-ai-5427e775.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261109",
+  "ai": true
+ },
+ {
+  "id": "id-ai-ba2eb2e3",
+  "lang": "id",
+  "text": "Kentang",
+  "file": "id-ai-ba2eb2e3.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261109",
+  "ai": true
+ },
+ {
+  "id": "id-ai-4a252f65",
+  "lang": "id",
+  "text": "Saya baru makan.",
+  "file": "id-ai-4a252f65.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261109",
+  "ai": true
+ },
+ {
+  "id": "id-ai-a6c61fed",
+  "lang": "id",
+  "text": "Kami baru sampai di restoran buat makan siang.",
+  "file": "id-ai-a6c61fed.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261109",
+  "ai": true
+ },
+ {
+  "id": "id-ai-f6dbd997",
+  "lang": "id",
+  "text": "Saya minum kopi tadi.",
+  "file": "id-ai-f6dbd997.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261109",
+  "ai": true
+ },
+ {
+  "id": "id-ai-62dcb080",
+  "lang": "id",
+  "text": "bareng",
+  "file": "id-ai-62dcb080.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261109",
+  "ai": true
+ },
+ {
+  "id": "id-ai-daf5b2b6",
+  "lang": "id",
+  "text": "Nanti, saya mau makan nasi goreng di warung favorit.",
+  "file": "id-ai-daf5b2b6.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261109",
+  "ai": true
+ },
+ {
+  "id": "id-ai-5b635cf1",
+  "lang": "id",
+  "text": "Ntar kita pergi ke warung",
+  "file": "id-ai-5b635cf1.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261109",
+  "ai": true
+ },
+ {
+  "id": "id-ai-e848b378",
+  "lang": "id",
+  "text": "Seminggu lagi",
+  "file": "id-ai-e848b378.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261109",
+  "ai": true
+ },
+ {
+  "id": "id-ai-101610de",
+  "lang": "id",
+  "text": "ketinggalan",
+  "file": "id-ai-101610de.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261111",
+  "ai": true
+ },
+ {
+  "id": "id-ai-6a24c44a",
+  "lang": "id",
+  "text": "lutut",
+  "file": "id-ai-6a24c44a.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261111",
+  "ai": true
+ },
+ {
+  "id": "id-ai-53b9f702",
+  "lang": "id",
+  "text": "Hidup adalah pilihan",
+  "file": "id-ai-53b9f702.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261111",
+  "ai": true
+ },
+ {
+  "id": "id-ai-c42be18b",
+  "lang": "id",
+  "text": "hewan peliharaan",
+  "file": "id-ai-c42be18b.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261111",
+  "ai": true
+ },
+ {
+  "id": "id-ai-6bb89baf",
+  "lang": "id",
+  "text": "warna",
+  "file": "id-ai-6bb89baf.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261111",
+  "ai": true
+ },
+ {
+  "id": "id-ai-2983346e",
+  "lang": "id",
+  "text": "Ada menu apa?",
+  "file": "id-ai-2983346e.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261111",
+  "ai": true
+ },
+ {
+  "id": "id-ai-e3d0cd17",
+  "lang": "id",
+  "text": "mau",
+  "file": "id-ai-e3d0cd17.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261111",
+  "ai": true
+ },
+ {
+  "id": "id-ai-893b5fe4",
+  "lang": "id",
+  "text": "mau pesan",
+  "file": "id-ai-893b5fe4.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261111",
+  "ai": true
+ },
+ {
+  "id": "id-ai-85f808aa",
+  "lang": "id",
+  "text": "Boleh",
+  "file": "id-ai-85f808aa.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261111",
+  "ai": true
+ },
+ {
+  "id": "id-ai-47fd2f96",
+  "lang": "id",
+  "text": "Semuanya jadi",
+  "file": "id-ai-47fd2f96.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261111",
+  "ai": true
+ },
+ {
+  "id": "id-ai-175d9df8",
+  "lang": "id",
+  "text": "Itu aja",
+  "file": "id-ai-175d9df8.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261111",
+  "ai": true
+ },
+ {
+  "id": "id-ai-c2ef9bc4",
+  "lang": "id",
+  "text": "uang kecil",
+  "file": "id-ai-c2ef9bc4.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261111",
+  "ai": true
+ },
+ {
+  "id": "id-ai-d81430ee",
+  "lang": "id",
+  "text": "kembalian",
+  "file": "id-ai-d81430ee.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261111",
+  "ai": true
+ },
+ {
+  "id": "id-ai-9f992a02",
+  "lang": "id",
+  "text": "uang pas",
+  "file": "id-ai-9f992a02.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261111",
+  "ai": true
+ },
+ {
+  "id": "id-ai-d483429f",
+  "lang": "id",
+  "text": "ada uang pas?",
+  "file": "id-ai-d483429f.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261111",
+  "ai": true
+ },
+ {
+  "id": "id-ai-8bb69e8a",
+  "lang": "id",
+  "text": "makan di sini",
+  "file": "id-ai-8bb69e8a.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261111",
+  "ai": true
+ },
+ {
+  "id": "id-ai-dac34372",
+  "lang": "id",
+  "text": "tapi",
+  "file": "id-ai-dac34372.m4a",
+  "from": "AI 老師聲音",
+  "group": "",
+  "ai": true
+ },
+ {
+  "id": "id-ai-efbf2b82",
+  "lang": "id",
+  "text": "semuanya",
+  "file": "id-ai-efbf2b82.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261111",
+  "ai": true
+ },
+ {
+  "id": "id-ai-ab3b3ffb",
+  "lang": "id",
+  "text": "gurih",
+  "file": "id-ai-ab3b3ffb.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261116",
+  "ai": true
+ },
+ {
+  "id": "id-ai-d765b8bc",
+  "lang": "id",
+  "text": "harum",
+  "file": "id-ai-d765b8bc.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261116",
+  "ai": true
+ },
+ {
+  "id": "id-ai-6bd062f2",
+  "lang": "id",
+  "text": "sirup",
+  "file": "id-ai-6bd062f2.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261116",
+  "ai": true
+ },
+ {
+  "id": "id-ai-d1598c30",
+  "lang": "id",
+  "text": "cocok buat",
+  "file": "id-ai-d1598c30.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261116",
+  "ai": true
+ },
+ {
+  "id": "id-ai-abc247ec",
+  "lang": "id",
+  "text": "pilihan",
+  "file": "id-ai-abc247ec.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261116",
+  "ai": true
+ },
+ {
+  "id": "id-ai-af6e9764",
+  "lang": "id",
+  "text": "aroma",
+  "file": "id-ai-af6e9764.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261116",
+  "ai": true
+ },
+ {
+  "id": "id-ai-1405d308",
+  "lang": "id",
+  "text": "alpukat",
+  "file": "id-ai-1405d308.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261116",
+  "ai": true
+ },
+ {
+  "id": "id-ai-5c1c4969",
+  "lang": "id",
+  "text": "hidupin",
+  "file": "id-ai-5c1c4969.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261116",
+  "ai": true
+ },
+ {
+  "id": "id-ai-3cceaf69",
+  "lang": "id",
+  "text": "tumis kangkung",
+  "file": "id-ai-3cceaf69.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261116",
+  "ai": true
+ },
+ {
+  "id": "id-ai-f8cd908c",
+  "lang": "id",
+  "text": "sop iga",
+  "file": "id-ai-f8cd908c.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261116",
+  "ai": true
+ },
+ {
+  "id": "id-ai-bb85c250",
+  "lang": "id",
+  "text": "pepes tahu dan jamur",
+  "file": "id-ai-bb85c250.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261116",
+  "ai": true
+ },
+ {
+  "id": "id-ai-9e3ecd69",
+  "lang": "id",
+  "text": "atas nama",
+  "file": "id-ai-9e3ecd69.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261116",
+  "ai": true
+ },
+ {
+  "id": "id-ai-8724d077",
+  "lang": "id",
+  "text": "mohon ditunggu",
+  "file": "id-ai-8724d077.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261116",
+  "ai": true
+ },
+ {
+  "id": "id-ai-772e5146",
+  "lang": "id",
+  "text": "rekomendasi",
+  "file": "id-ai-772e5146.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261116",
+  "ai": true
+ },
+ {
+  "id": "id-ai-145c9743",
+  "lang": "id",
+  "text": "kartu",
+  "file": "id-ai-145c9743.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261116",
+  "ai": true
+ },
+ {
+  "id": "id-ai-a869c600",
+  "lang": "id",
+  "text": "nanas",
+  "file": "id-ai-a869c600.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261116",
+  "ai": true
+ },
+ {
+  "id": "id-ai-1defb435",
+  "lang": "id",
+  "text": "stroberi",
+  "file": "id-ai-1defb435.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261116",
+  "ai": true
+ },
+ {
+  "id": "id-ai-4ce870c7",
+  "lang": "id",
+  "text": "apel",
+  "file": "id-ai-4ce870c7.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261116",
+  "ai": true
+ },
+ {
+  "id": "id-ai-8290b878",
+  "lang": "id",
+  "text": "Bagaimana cuacanya?",
+  "file": "id-ai-8290b878.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261118",
+  "ai": true
+ },
+ {
+  "id": "id-ai-597ad054",
+  "lang": "id",
+  "text": "hujan salju",
+  "file": "id-ai-597ad054.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261118",
+  "ai": true
+ },
+ {
+  "id": "id-ai-e19cb7c0",
+  "lang": "id",
+  "text": "awan",
+  "file": "id-ai-e19cb7c0.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261118",
+  "ai": true
+ },
+ {
+  "id": "id-ai-3561c557",
+  "lang": "id",
+  "text": "musim",
+  "file": "id-ai-3561c557.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261118",
+  "ai": true
+ },
+ {
+  "id": "id-ai-2b165d92",
+  "lang": "id",
+  "text": "topan",
+  "file": "id-ai-2b165d92.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261118",
+  "ai": true
+ },
+ {
+  "id": "id-ai-6f064bdb",
+  "lang": "id",
+  "text": "salju",
+  "file": "id-ai-6f064bdb.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261118",
+  "ai": true
+ },
+ {
+  "id": "id-ai-879129ed",
+  "lang": "id",
+  "text": "hangat",
+  "file": "id-ai-879129ed.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261118",
+  "ai": true
+ },
+ {
+  "id": "id-ai-ffdc0b6e",
+  "lang": "id",
+  "text": "beras",
+  "file": "id-ai-ffdc0b6e.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261118",
+  "ai": true
+ },
+ {
+  "id": "id-ai-da952c95",
+  "lang": "id",
+  "text": "nasi porang",
+  "file": "id-ai-da952c95.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261118",
+  "ai": true
+ },
+ {
+  "id": "id-ai-1c6adec2",
+  "lang": "id",
+  "text": "nasi kuning",
+  "file": "id-ai-1c6adec2.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261118",
+  "ai": true
+ },
+ {
+  "id": "id-ai-a08f5375",
+  "lang": "id",
+  "text": "lebih lama",
+  "file": "id-ai-a08f5375.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261118",
+  "ai": true
  }
 ]
