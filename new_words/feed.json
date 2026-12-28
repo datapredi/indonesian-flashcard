@@ -4131,6 +4131,50 @@
      "zh": "你通常在哪裡買街頭小吃？"
     }
    ]
+  },
+  {
+   "id": "newwords-id-20261228b",
+   "lang": "id",
+   "group": "20261228",
+   "title": "28 Dec 新單字（補）",
+   "items": [
+    {
+     "term": "misalnya",
+     "zh": "例如、比如說"
+    },
+    {
+     "term": "lanjut",
+     "zh": "繼續（老師叫你往下念）"
+    },
+    {
+     "term": "standar",
+     "zh": "普通、一般（價位）"
+    },
+    {
+     "term": "fasilitas",
+     "zh": "設施"
+    },
+    {
+     "term": "pemerintah",
+     "zh": "政府"
+    },
+    {
+     "term": "berasal dari",
+     "zh": "來自"
+    },
+    {
+     "term": "pedagang",
+     "zh": "小販、商人（＝penjual）"
+    },
+    {
+     "term": "nemu",
+     "zh": "找到（口語，正式說 menemukan）"
+    },
+    {
+     "term": "Kamu makan makanan kaki lima berapa sering?",
+     "zh": "你多久吃一次街頭小吃？"
+    }
+   ]
   }
  ]
 }
