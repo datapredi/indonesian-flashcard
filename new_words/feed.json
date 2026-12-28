@@ -4103,6 +4103,34 @@
    "lang": "th",
    "op": "append",
    "file": "new_words/th_add.json"
+  },
+  {
+   "id": "newwords-id-20261228",
+   "lang": "id",
+   "group": "20261228",
+   "title": "28 Dec 新單字",
+   "items": [
+    {
+     "term": "Kelengkeng",
+     "zh": "龍眼"
+    },
+    {
+     "term": "sudah",
+     "zh": "已經"
+    },
+    {
+     "term": "otentik",
+     "zh": "道地、真實的"
+    },
+    {
+     "term": "antri",
+     "zh": "排隊"
+    },
+    {
+     "term": "Di mana kamu biasanya beli makanan kaki lima?",
+     "zh": "你通常在哪裡買街頭小吃？"
+    }
+   ]
   }
  ]
 }
