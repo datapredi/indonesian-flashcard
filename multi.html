@@ -105,6 +105,7 @@
   button.quiz-copy{flex:1 1 100%; font-size:1.15rem; padding:14px 18px; border-radius:12px; box-shadow:0 2px 8px rgba(0,0,0,0.15);}
   button.quiz-copy small{font-weight:400; opacity:0.9; font-size:0.85rem;}
   button.secondary{background:var(--accent2); color:#fff; border-color:var(--accent2); font-weight:600;}
+  #btnTriageFuzzy{background:#f9a825; border-color:#f9a825; color:#1f1b16;}
   button:disabled{opacity:0.5; cursor:default;}
   /* iPad/iPhone Safari 用程式呼叫 file input 的 .click() 常常什麼都不會跳出來，
      所以選檔案的按鈕都讓使用者直接點到 input 本身：<label for> 或蓋在按鈕上的
@@ -260,8 +261,8 @@
   /* 手機單手（右手）操作：卡片畫面的按鈕變成右下角圓形圖示，位置固定不跳動。
      按鈕原本的文字留在 HTML 裡（字級設 0），圖示用 ::before 畫。 */
   @media (max-width:600px){
-    #screen-cards, #screen-alpha-cards, #screen-spell-cards{padding-bottom:290px;}
-    #cardSpeak, #cardCopyTh, #btnCardWrong, #btnCardRight, #btnPrev, #btnShuffleCards, #btnNext, #btnBackFromCards, #alphaCardSpeak, #btnAlphaCardWrong, #btnAlphaCardRight, #btnAlphaPrev, #btnAlphaShuffle, #btnAlphaNext, #btnBackFromAlphaCards, #spellCardSpeak, #btnSpellPrev, #btnSpellShuffle, #btnSpellNext, #btnBackFromSpellCards, .flip-btn{
+    #screen-cards, #screen-alpha-cards, #screen-spell-cards, #triagePlay{padding-bottom:290px;}
+    #cardSpeak, #cardCopyTh, #btnCardWrong, #btnCardRight, #btnPrev, #btnShuffleCards, #btnNext, #btnBackFromCards, #alphaCardSpeak, #btnAlphaCardWrong, #btnAlphaCardRight, #btnAlphaPrev, #btnAlphaShuffle, #btnAlphaNext, #btnBackFromAlphaCards, #spellCardSpeak, #btnSpellPrev, #btnSpellShuffle, #btnSpellNext, #btnBackFromSpellCards, #triageRateRow > button, #btnTriageSpeak, #btnTriageUndo, #btnTriageStop, .flip-btn{
       position:fixed; z-index:40; width:58px; height:58px; margin:0; padding:0; border-radius:50%; font-size:0;
       right:calc(86px + var(--col) * 70px); bottom:calc(84px + env(safe-area-inset-bottom, 0px) + var(--row) * 68px);
       touch-action:manipulation;
@@ -287,6 +288,19 @@
     .flip-btn{display:block; --col:1; --row:1; border-color:var(--accent);}
     .flip-btn::before{content:"👆"; font-size:1.5rem; line-height:1;}
     #btnCardWrong, #btnAlphaCardWrong{background:var(--accent); border-color:var(--accent); color:#fff;}
+    /* 快速分類／今日複習：跟 Flash Card 同樣的圓形圖示、同樣的位置，多一顆「模糊」 */
+    #btnTriageUnknown{--col:0; --row:0; background:var(--accent); border-color:var(--accent); color:#fff;}
+    #btnTriageUnknown::before{content:"✗"; font-size:1.5rem; line-height:1;}
+    #btnTriageKnown{--col:1; --row:0;}
+    #btnTriageKnown::before{content:"✓"; font-size:1.5rem; line-height:1;}
+    #btnTriageFuzzy{--col:2; --row:0;}
+    #btnTriageFuzzy::before{content:"～"; font-size:1.5rem; line-height:1;}
+    #btnTriageSpeak{--col:0; --row:1;}
+    #btnTriageSpeak::before{content:"🔊"; font-size:1.5rem; line-height:1;}
+    #btnTriageUndo{--col:1; --row:2;}
+    #btnTriageUndo::before{content:"←"; font-size:1.5rem; line-height:1;}
+    #btnTriageStop{--col:2; --row:2;}
+    #btnTriageStop::before{content:"↩"; font-size:1.5rem; line-height:1;}
     /* 其他練習畫面：按鈕靠右，主要按鈕在最右邊 */
     #screen-alpha-cards .actions, #screen-triage .nav, #screen-triage .actions, #screen-listen .actions{justify-content:flex-end !important;}
     #screen-quiz .actions, #screen-write .actions, #screen-result .actions{flex-direction:row-reverse; justify-content:flex-start;}
@@ -297,7 +311,7 @@
     /* 字母卡的「重置」放在圖示下面的空位，不然會被圖示蓋住 */
     #btnResetAlphaMastered{position:fixed; z-index:40; right:16px; bottom:calc(24px + env(safe-area-inset-bottom, 0px));}
     .left-hand #btnResetAlphaMastered{right:auto; left:16px;}
-    .left-hand :is(#screen-cards, #screen-alpha-cards, #screen-spell-cards) :is(.nav, .actions, .card-area) > button:not(.hand-btn):not(#btnResetAlphaMastered){
+    .left-hand :is(#screen-cards, #screen-alpha-cards, #screen-spell-cards, #triagePlay) :is(.nav, .actions, .card-area) > button:not(.hand-btn):not(#btnResetAlphaMastered){
       right:auto; left:calc(86px + var(--col) * 70px);}
     .left-hand :is(#screen-alpha-cards .actions, #screen-triage .nav, #screen-triage .actions, #screen-listen .actions){justify-content:flex-start !important;}
     .left-hand :is(#screen-quiz, #screen-write, #screen-result) .actions{flex-direction:row;}
@@ -689,13 +703,15 @@
         <div class="usage-note" id="triageHint">點卡片（或空白鍵）翻面</div>
       </div>
       <div class="nav" id="triageRateRow" style="visibility:hidden;">
-        <button id="btnTriageKnown" style="background:#2e7d32; color:#fff;">✅ 已會 (1)</button>
-        <button id="btnTriageFuzzy" style="background:#f9a825; color:#000;">🟡 模糊 (2)</button>
-        <button id="btnTriageUnknown" style="background:#c62828; color:#fff;">❌ 不會 (3)</button>
+        <button id="btnTriageUnknown">✗ 不會 (3)</button>
+        <button id="btnTriageFuzzy">～ 模糊 (2)</button>
+        <button class="secondary" id="btnTriageKnown">✓ 已會 (1)</button>
       </div>
       <div class="actions" style="margin-top:12px;">
+        <button type="button" class="hand-btn" onclick="toggleHand()">換左手</button>
+        <button type="button" class="flip-btn" onclick="document.getElementById('triageCard').click()">翻面</button>
+        <button id="btnTriageUndo">← 上一張</button>
         <button id="btnTriageSpeak">🔊 再聽一次</button>
-        <button id="btnTriageUndo">↩️ 上一張</button>
         <button id="btnTriageStop">結束這一輪</button>
       </div>
     </div>
