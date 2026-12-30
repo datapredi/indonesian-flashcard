@@ -4347,6 +4347,178 @@
      "zh": "越來越不容易。"
     }
    ]
+  },
+  {
+   "id": "newwords-id-20261230",
+   "lang": "id",
+   "group": "20261230",
+   "title": "30 Dec 新單字",
+   "items": [
+    {
+     "term": "simulasi",
+     "zh": "模擬"
+    },
+    {
+     "term": "bilang",
+     "zh": "說（口語，＝bicara）"
+    },
+    {
+     "term": "lebih mudah",
+     "zh": "比較簡單"
+    },
+    {
+     "term": "kebanyakan",
+     "zh": "大部分"
+    },
+    {
+     "term": "promosi",
+     "zh": "宣傳、推廣"
+    },
+    {
+     "term": "tim",
+     "zh": "團隊"
+    },
+    {
+     "term": "enggak adil",
+     "zh": "不公平"
+    },
+    {
+     "term": "kerja sendiri",
+     "zh": "自己一個人做"
+    },
+    {
+     "term": "bersyukur",
+     "zh": "感恩"
+    },
+    {
+     "term": "cari kerja",
+     "zh": "找工作"
+    },
+    {
+     "term": "prediksi",
+     "zh": "預測"
+    },
+    {
+     "term": "berdiri",
+     "zh": "站"
+    },
+    {
+     "term": "enggak nyaman",
+     "zh": "不舒服"
+    },
+    {
+     "term": "diskusi",
+     "zh": "討論"
+    },
+    {
+     "term": "bebek",
+     "zh": "鴨子"
+    },
+    {
+     "term": "cabenya dipisah",
+     "zh": "辣椒另外放（點餐用）"
+    },
+    {
+     "term": "mati rasa",
+     "zh": "麻、失去感覺"
+    },
+    {
+     "term": "bedanya",
+     "zh": "差別"
+    },
+    {
+     "term": "antara",
+     "zh": "在…之間（antara A dan B）"
+    },
+    {
+     "term": "inflasi",
+     "zh": "通膨"
+    },
+    {
+     "term": "menurut kamu",
+     "zh": "你覺得、依你看"
+    },
+    {
+     "term": "tahu goreng",
+     "zh": "炸豆腐"
+    },
+    {
+     "term": "negara lain",
+     "zh": "別的國家"
+    },
+    {
+     "term": "hutan",
+     "zh": "森林"
+    },
+    {
+     "term": "penting",
+     "zh": "重要"
+    },
+    {
+     "term": "beruntung",
+     "zh": "幸運"
+    },
+    {
+     "term": "opsi",
+     "zh": "選擇、選項"
+    },
+    {
+     "term": "mi instan",
+     "zh": "泡麵"
+    },
+    {
+     "term": "selamat tahun baru",
+     "zh": "新年快樂"
+    },
+    {
+     "term": "Apa bedanya antara makanan kaki lima di Indonesia dan di negara kamu?",
+     "zh": "印尼和你們國家的街頭小吃差在哪？"
+    },
+    {
+     "term": "Menurut kamu, apa yang lebih penting: makanan murah atau sehat?",
+     "zh": "你覺得哪個比較重要：便宜還是健康的食物？"
+    },
+    {
+     "term": "Kamu pernah coba makanan kaki lima dari negara lain?",
+     "zh": "你吃過別國的街頭小吃嗎？"
+    },
+    {
+     "term": "Kalau jalan-jalan ke Taiwan harus coba apa?",
+     "zh": "去台灣玩一定要吃什麼？"
+    },
+    {
+     "term": "Sekarang berapa orang totalnya di perusahaan itu?",
+     "zh": "那家公司現在總共幾個人？"
+    },
+    {
+     "term": "Itu bayar atau gratis?",
+     "zh": "那個要付錢還是免費？"
+    },
+    {
+     "term": "Sekarang semuanya mahal.",
+     "zh": "現在什麼都貴。"
+    },
+    {
+     "term": "Tapi kamu mau coba atau enggak?",
+     "zh": "那你想不想試？"
+    }
+   ]
+  },
+  {
+   "id": "newwords-id-20261230b",
+   "lang": "id",
+   "group": "20261230",
+   "title": "30 Dec 新單字（補）",
+   "items": [
+    {
+     "term": "kaki lima",
+     "zh": "街頭小吃；路邊攤"
+    },
+    {
+     "term": "Makanan kaki lima di negara kamu pedas?",
+     "zh": "你們國家的街頭小吃辣嗎？"
+    }
+   ]
   }
  ]
 }
