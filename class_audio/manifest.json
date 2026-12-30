@@ -9539,12 +9539,13 @@
   "ai": true
  },
  {
-  "id": "id-auto-177cbf2b",
+  "id": "id-auto-177cbf2b-r2",
   "lang": "id",
   "text": "barang",
-  "file": "id-auto-177cbf2b.m4a",
+  "file": "id-auto-177cbf2b-r2.m4a",
   "from": "2026-11-23 17:30 上課",
-  "group": "20261123"
+  "group": "20261123",
+  "replaces": "id-auto-177cbf2b.m4a"
  },
  {
   "id": "id-ai-b0e93cb5",
@@ -10211,12 +10212,13 @@
   "ai": true
  },
  {
-  "id": "id-auto-fe6ae837",
+  "id": "id-auto-fe6ae837-r2",
   "lang": "id",
   "text": "aksen",
-  "file": "id-auto-fe6ae837.m4a",
+  "file": "id-auto-fe6ae837-r2.m4a",
   "from": "2026-12-09 43:19 上課",
-  "group": "20261209"
+  "group": "20261209",
+  "replaces": "id-auto-fe6ae837.m4a"
  },
  {
   "id": "id-auto-dd61f0fe",
@@ -16369,12 +16371,13 @@
   "group": ""
  },
  {
-  "id": "id-auto-00e11252",
+  "id": "id-auto-00e11252-r2",
   "lang": "id",
   "text": "iya",
-  "file": "id-auto-00e11252.m4a",
+  "file": "id-auto-00e11252-r2.m4a",
   "from": "2026-12-21 13:18 上課",
-  "group": ""
+  "group": "",
+  "replaces": "id-auto-00e11252.m4a"
  },
  {
   "id": "id-auto-3e92402a",
@@ -16577,12 +16580,13 @@
   "group": "20261029"
  },
  {
-  "id": "id-auto-428d0e7a",
+  "id": "id-auto-428d0e7a-r2",
   "lang": "id",
   "text": "biasa",
-  "file": "id-auto-428d0e7a.m4a",
+  "file": "id-auto-428d0e7a-r2.m4a",
   "from": "2026-12-16 52:01 上課",
-  "group": ""
+  "group": "",
+  "replaces": "id-auto-428d0e7a.m4a"
  },
  {
   "id": "id-auto-9357b838",
@@ -17042,12 +17046,13 @@
   "group": "20261104"
  },
  {
-  "id": "id-auto-db418019",
+  "id": "id-auto-db418019-r2",
   "lang": "id",
   "text": "rame",
-  "file": "id-auto-db418019.m4a",
+  "file": "id-auto-db418019-r2.m4a",
   "from": "2026-12-16 35:45 上課",
-  "group": "20261104"
+  "group": "20261104",
+  "replaces": "id-auto-db418019.m4a"
  },
  {
   "id": "id-ai-0a7fc245",
@@ -22498,12 +22503,13 @@
   "group": ""
  },
  {
-  "id": "id-auto-fbf55c6f",
+  "id": "id-auto-fbf55c6f-r2",
   "lang": "id",
   "text": "bagus sekali",
-  "file": "id-auto-fbf55c6f.m4a",
+  "file": "id-auto-fbf55c6f-r2.m4a",
   "from": "2026-11-23 47:34 上課",
-  "group": ""
+  "group": "",
+  "replaces": "id-auto-fbf55c6f.m4a"
  },
  {
   "id": "id-auto-cd473803",
@@ -22610,12 +22616,13 @@
   "group": ""
  },
  {
-  "id": "id-auto-106f0bb8",
+  "id": "id-auto-106f0bb8-r2",
   "lang": "id",
   "text": "delapan",
-  "file": "id-auto-106f0bb8.m4a",
+  "file": "id-auto-106f0bb8-r2.m4a",
   "from": "2026-12-16 1:27 上課",
-  "group": ""
+  "group": "",
+  "replaces": "id-auto-106f0bb8.m4a"
  },
  {
   "id": "id-auto-44683354",
@@ -22626,12 +22633,13 @@
   "group": ""
  },
  {
-  "id": "id-auto-d66c3134",
+  "id": "id-auto-d66c3134-r2",
   "lang": "id",
   "text": "gitu",
-  "file": "id-auto-d66c3134.m4a",
+  "file": "id-auto-d66c3134-r2.m4a",
   "from": "2026-12-21 9:56 上課",
-  "group": ""
+  "group": "",
+  "replaces": "id-auto-d66c3134.m4a"
  },
  {
   "id": "id-auto-f03194e2",
@@ -22642,12 +22650,13 @@
   "group": ""
  },
  {
-  "id": "id-auto-5dcc26cd",
+  "id": "id-auto-5dcc26cd-r2",
   "lang": "id",
   "text": "oh gitu",
-  "file": "id-auto-5dcc26cd.m4a",
+  "file": "id-auto-5dcc26cd-r2.m4a",
   "from": "2026-12-21 9:55 上課",
-  "group": ""
+  "group": "",
+  "replaces": "id-auto-5dcc26cd.m4a"
  },
  {
   "id": "id-auto-5fecce1b",
@@ -22714,12 +22723,13 @@
   "group": ""
  },
  {
-  "id": "id-auto-627c85c4",
+  "id": "id-auto-627c85c4-r2",
   "lang": "id",
   "text": "dalam",
-  "file": "id-auto-627c85c4.m4a",
+  "file": "id-auto-627c85c4-r2.m4a",
   "from": "2026-12-09 35:43 上課",
-  "group": ""
+  "group": "",
+  "replaces": "id-auto-627c85c4.m4a"
  },
  {
   "id": "id-auto-5f610696",
@@ -22770,12 +22780,13 @@
   "group": ""
  },
  {
-  "id": "id-auto-2631be72",
+  "id": "id-auto-2631be72-r2",
   "lang": "id",
   "text": "mirip",
-  "file": "id-auto-2631be72.m4a",
+  "file": "id-auto-2631be72-r2.m4a",
   "from": "2026-12-16 47:04 上課",
-  "group": ""
+  "group": "",
+  "replaces": "id-auto-2631be72.m4a"
  },
  {
   "id": "id-auto-dd062296",
@@ -22810,12 +22821,13 @@
   "group": "20261029"
  },
  {
-  "id": "id-auto-461e70f2",
+  "id": "id-auto-461e70f2-r2",
   "lang": "id",
   "text": "sayur",
-  "file": "id-auto-461e70f2.m4a",
+  "file": "id-auto-461e70f2-r2.m4a",
   "from": "2026-12-09 8:03 上課",
-  "group": "20260916"
+  "group": "20260916",
+  "replaces": "id-auto-461e70f2.m4a"
  },
  {
   "id": "id-auto-13f13a3e",
@@ -22906,12 +22918,13 @@
   "group": "20261012"
  },
  {
-  "id": "id-auto-df7b404a",
+  "id": "id-auto-df7b404a-r2",
   "lang": "id",
   "text": "dapat",
-  "file": "id-auto-df7b404a.m4a",
+  "file": "id-auto-df7b404a-r2.m4a",
   "from": "2026-12-14 47:19 上課",
-  "group": "20261012"
+  "group": "20261012",
+  "replaces": "id-auto-df7b404a.m4a"
  },
  {
   "id": "id-auto-3263804f",
