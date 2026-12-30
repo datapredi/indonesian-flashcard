@@ -24246,5 +24246,330 @@
   "file": "id-auto-0a569e30.m4a",
   "from": "2026-12-28 50:12 上課",
   "group": "20261228"
+ },
+ {
+  "id": "id-auto-002f9bdb",
+  "lang": "id",
+  "text": "simulasi",
+  "file": "id-auto-002f9bdb.m4a",
+  "from": "2026-12-30 3:36 上課",
+  "group": "20261230"
+ },
+ {
+  "id": "id-ai-69bbc153",
+  "lang": "id",
+  "text": "bilang",
+  "file": "id-ai-69bbc153.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261230",
+  "ai": true
+ },
+ {
+  "id": "id-auto-6c2fb6e2",
+  "lang": "id",
+  "text": "lebih mudah",
+  "file": "id-auto-6c2fb6e2.m4a",
+  "from": "2026-12-30 5:56 上課",
+  "group": "20261230"
+ },
+ {
+  "id": "id-auto-9059b972",
+  "lang": "id",
+  "text": "kebanyakan",
+  "file": "id-auto-9059b972.m4a",
+  "from": "2026-12-30 9:37 上課",
+  "group": "20261230"
+ },
+ {
+  "id": "id-ai-f320a193",
+  "lang": "id",
+  "text": "promosi",
+  "file": "id-ai-f320a193.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261230",
+  "ai": true
+ },
+ {
+  "id": "id-auto-b15d47e9",
+  "lang": "id",
+  "text": "tim",
+  "file": "id-auto-b15d47e9.m4a",
+  "from": "2026-12-30 18:40 上課",
+  "group": "20261230"
+ },
+ {
+  "id": "id-ai-7b4b2a7f",
+  "lang": "id",
+  "text": "enggak adil",
+  "file": "id-ai-7b4b2a7f.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261230",
+  "ai": true
+ },
+ {
+  "id": "id-ai-6e601fa2",
+  "lang": "id",
+  "text": "kerja sendiri",
+  "file": "id-ai-6e601fa2.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261230",
+  "ai": true
+ },
+ {
+  "id": "id-auto-c7a931c4",
+  "lang": "id",
+  "text": "cari kerja",
+  "file": "id-auto-c7a931c4.m4a",
+  "from": "2026-12-30 21:08 上課",
+  "group": "20261230"
+ },
+ {
+  "id": "id-auto-0c5fd979",
+  "lang": "id",
+  "text": "prediksi",
+  "file": "id-auto-0c5fd979.m4a",
+  "from": "2026-12-30 23:04 上課",
+  "group": "20261230"
+ },
+ {
+  "id": "id-auto-37011238",
+  "lang": "id",
+  "text": "berdiri",
+  "file": "id-auto-37011238.m4a",
+  "from": "2026-12-30 28:22 上課",
+  "group": "20261230"
+ },
+ {
+  "id": "id-auto-8546817e",
+  "lang": "id",
+  "text": "enggak nyaman",
+  "file": "id-auto-8546817e.m4a",
+  "from": "2026-12-30 28:09 上課",
+  "group": "20261230"
+ },
+ {
+  "id": "id-auto-649bb2ff",
+  "lang": "id",
+  "text": "diskusi",
+  "file": "id-auto-649bb2ff.m4a",
+  "from": "2026-12-30 24:58 上課",
+  "group": "20261230"
+ },
+ {
+  "id": "id-auto-69492767",
+  "lang": "id",
+  "text": "bebek",
+  "file": "id-auto-69492767.m4a",
+  "from": "2026-12-09 4:13 上課",
+  "group": "20261230"
+ },
+ {
+  "id": "id-auto-7fc5332a",
+  "lang": "id",
+  "text": "cabenya dipisah",
+  "file": "id-auto-7fc5332a.m4a",
+  "from": "2026-12-30 31:38 上課",
+  "group": "20261230"
+ },
+ {
+  "id": "id-auto-e5d43732",
+  "lang": "id",
+  "text": "mati rasa",
+  "file": "id-auto-e5d43732.m4a",
+  "from": "2026-12-30 39:42 上課",
+  "group": "20261230"
+ },
+ {
+  "id": "id-auto-cff1f0f0",
+  "lang": "id",
+  "text": "antara",
+  "file": "id-auto-cff1f0f0.m4a",
+  "from": "2026-12-30 40:19 上課",
+  "group": "20261230"
+ },
+ {
+  "id": "id-auto-dd90ec6c",
+  "lang": "id",
+  "text": "inflasi",
+  "file": "id-auto-dd90ec6c.m4a",
+  "from": "2026-12-30 43:37 上課",
+  "group": "20261230"
+ },
+ {
+  "id": "id-auto-ebb2c68a",
+  "lang": "id",
+  "text": "menurut kamu",
+  "file": "id-auto-ebb2c68a.m4a",
+  "from": "2026-12-30 44:39 上課",
+  "group": "20261230"
+ },
+ {
+  "id": "id-ai-7cfe2f15",
+  "lang": "id",
+  "text": "tahu goreng",
+  "file": "id-ai-7cfe2f15.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261230",
+  "ai": true
+ },
+ {
+  "id": "id-auto-03439794",
+  "lang": "id",
+  "text": "negara lain",
+  "file": "id-auto-03439794.m4a",
+  "from": "2026-12-14 17:07 上課",
+  "group": "20261230"
+ },
+ {
+  "id": "id-ai-d2de4369",
+  "lang": "id",
+  "text": "hutan",
+  "file": "id-ai-d2de4369.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261230",
+  "ai": true
+ },
+ {
+  "id": "id-auto-54638e95",
+  "lang": "id",
+  "text": "penting",
+  "file": "id-auto-54638e95.m4a",
+  "from": "2026-12-30 53:41 上課",
+  "group": "20261230"
+ },
+ {
+  "id": "id-auto-5c264e41",
+  "lang": "id",
+  "text": "beruntung",
+  "file": "id-auto-5c264e41.m4a",
+  "from": "2026-12-30 54:38 上課",
+  "group": "20261230"
+ },
+ {
+  "id": "id-auto-e106e9f8",
+  "lang": "id",
+  "text": "opsi",
+  "file": "id-auto-e106e9f8.m4a",
+  "from": "2026-12-30 54:56 上課",
+  "group": "20261230"
+ },
+ {
+  "id": "id-ai-2c94f76a",
+  "lang": "id",
+  "text": "mi instan",
+  "file": "id-ai-2c94f76a.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261230",
+  "ai": true
+ },
+ {
+  "id": "id-auto-938366c7",
+  "lang": "id",
+  "text": "selamat tahun baru",
+  "file": "id-auto-938366c7.m4a",
+  "from": "2026-12-30 57:06 上課",
+  "group": "20261230"
+ },
+ {
+  "id": "id-ai-e2b71dec",
+  "lang": "id",
+  "text": "Apa bedanya antara makanan kaki lima di Indonesia dan di negara kamu?",
+  "file": "id-ai-e2b71dec.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261230",
+  "ai": true
+ },
+ {
+  "id": "id-ai-ce9e143d",
+  "lang": "id",
+  "text": "Menurut kamu, apa yang lebih penting: makanan murah atau sehat?",
+  "file": "id-ai-ce9e143d.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261230",
+  "ai": true
+ },
+ {
+  "id": "id-ai-79df7583",
+  "lang": "id",
+  "text": "Kamu pernah coba makanan kaki lima dari negara lain?",
+  "file": "id-ai-79df7583.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261230",
+  "ai": true
+ },
+ {
+  "id": "id-auto-58285b64",
+  "lang": "id",
+  "text": "Kalau jalan-jalan ke Taiwan harus coba apa?",
+  "file": "id-auto-58285b64.m4a",
+  "from": "2026-12-30 55:55 上課",
+  "group": "20261230"
+ },
+ {
+  "id": "id-auto-972cc9ed",
+  "lang": "id",
+  "text": "Sekarang berapa orang totalnya di perusahaan itu?",
+  "file": "id-auto-972cc9ed.m4a",
+  "from": "2026-12-30 12:26 上課",
+  "group": "20261230"
+ },
+ {
+  "id": "id-auto-bc6acafa",
+  "lang": "id",
+  "text": "Itu bayar atau gratis?",
+  "file": "id-auto-bc6acafa.m4a",
+  "from": "2026-12-30 3:47 上課",
+  "group": "20261230"
+ },
+ {
+  "id": "id-auto-97526b43",
+  "lang": "id",
+  "text": "Sekarang semuanya mahal.",
+  "file": "id-auto-97526b43.m4a",
+  "from": "2026-12-30 44:22 上課",
+  "group": "20261230"
+ },
+ {
+  "id": "id-auto-738b572a",
+  "lang": "id",
+  "text": "Tapi kamu mau coba atau enggak?",
+  "file": "id-auto-738b572a.m4a",
+  "from": "2026-12-30 52:41 上課",
+  "group": "20261230"
+ },
+ {
+  "id": "id-auto-19fd6bc3",
+  "lang": "id",
+  "text": "kaki lima",
+  "file": "id-auto-19fd6bc3.m4a",
+  "from": "2026-12-30 25:06 上課",
+  "group": "20261230"
+ },
+ {
+  "id": "id-ai-ce6aed7c",
+  "lang": "id",
+  "text": "Makanan kaki lima di negara kamu pedas?",
+  "file": "id-ai-ce6aed7c.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261230",
+  "ai": true
+ },
+ {
+  "id": "id-ai-857f52e3",
+  "lang": "id",
+  "text": "bersyukur",
+  "file": "id-ai-857f52e3.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261230",
+  "ai": true
+ },
+ {
+  "id": "id-ai-2e90f34f",
+  "lang": "id",
+  "text": "bedanya",
+  "file": "id-ai-2e90f34f.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261230",
+  "ai": true
  }
 ]
