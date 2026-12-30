@@ -6728,14 +6728,6 @@
   "group": "20261203"
  },
  {
-  "id": "vi-3dec-5",
-  "lang": "vi",
-  "text": "mắc cười",
-  "file": "vi-3dec-5.m4a",
-  "from": "12/3 12:33 上課",
-  "group": "20261203"
- },
- {
   "id": "vi-3dec-6",
   "lang": "vi",
   "text": "mắc mưa",
@@ -24571,5 +24563,15 @@
   "from": "AI 老師聲音",
   "group": "20261230",
   "ai": true
+ },
+ {
+  "id": "vi-ai-01300a0781",
+  "lang": "vi",
+  "text": "mắc cười",
+  "file": "vi-ai-01300a0781.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261203",
+  "ai": true,
+  "replaces": "vi-3dec-5.m4a"
  }
 ]
