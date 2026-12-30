@@ -23296,5 +23296,88 @@
   "file": "vi-28decm-35.m4a",
   "from": "12/28 52:27 上課",
   "group": "20261228"
+ },
+ {
+  "id": "vi-28decm-1",
+  "lang": "vi",
+  "text": "nghỉ",
+  "file": "vi-28decm-1.m4a",
+  "from": "12/28 2:27 上課",
+  "group": "20261228"
+ },
+ {
+  "id": "vi-28decm-9",
+  "lang": "vi",
+  "text": "sự kiện này",
+  "file": "vi-28decm-9.m4a",
+  "from": "12/28 9:27 上課",
+  "group": "20261228"
+ },
+ {
+  "id": "vi-28decm-16",
+  "lang": "vi",
+  "text": "như",
+  "file": "vi-28decm-16.m4a",
+  "from": "12/28 21:40 上課",
+  "group": "20261228"
+ },
+ {
+  "id": "vi-28decm-19",
+  "lang": "vi",
+  "text": "hơi xa hơn",
+  "file": "vi-28decm-19.m4a",
+  "from": "12/28 23:35 上課",
+  "group": "20261228"
+ },
+ {
+  "id": "vi-28decm-30",
+  "lang": "vi",
+  "text": "đặt khách sạn",
+  "file": "vi-28decm-30.m4a",
+  "from": "拼接",
+  "group": "20261228"
+ },
+ {
+  "id": "vi-28decm-32",
+  "lang": "vi",
+  "text": "tìm",
+  "file": "vi-28decm-32.m4a",
+  "from": "12/28 44:15 上課",
+  "group": "20261228"
+ },
+ {
+  "id": "vi-28decm-33",
+  "lang": "vi",
+  "text": "chưa thấy",
+  "file": "vi-28decm-33.m4a",
+  "from": "12/28 50:33 上課",
+  "group": "20261228"
+ },
+ {
+  "id": "vi-ai-1ee2843056",
+  "lang": "vi",
+  "text": "đêm 31",
+  "file": "vi-ai-1ee2843056.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261228",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-9e00a24e8e",
+  "lang": "vi",
+  "text": "một chỗ khác",
+  "file": "vi-ai-9e00a24e8e.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261228",
+  "ai": true
+ },
+ {
+  "id": "vi-ai-f1dd2a4ad5",
+  "lang": "vi",
+  "text": "chín mươi phút",
+  "file": "vi-ai-f1dd2a4ad5.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261228",
+  "ai": true
  }
 ]
