@@ -24147,5 +24147,104 @@
   "from": "AI 老師聲音",
   "group": "20261228",
   "ai": true
+ },
+ {
+  "id": "id-ai-442ac3ec",
+  "lang": "id",
+  "text": "pilih",
+  "file": "id-ai-442ac3ec.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261228",
+  "ai": true
+ },
+ {
+  "id": "id-auto-5b307381",
+  "lang": "id",
+  "text": "babi",
+  "file": "id-auto-5b307381.m4a",
+  "from": "2026-12-28 29:04 上課",
+  "group": "20261228"
+ },
+ {
+  "id": "id-auto-b3649226",
+  "lang": "id",
+  "text": "naik motor",
+  "file": "id-auto-b3649226.m4a",
+  "from": "2026-12-14 31:46 上課",
+  "group": "20261228"
+ },
+ {
+  "id": "id-auto-19abc354",
+  "lang": "id",
+  "text": "per bulan",
+  "file": "id-auto-19abc354.m4a",
+  "from": "2026-12-28 22:33 上課",
+  "group": "20261228"
+ },
+ {
+  "id": "id-auto-22602f34",
+  "lang": "id",
+  "text": "berapa sering",
+  "file": "id-auto-22602f34.m4a",
+  "from": "2026-12-28 34:13 上課",
+  "group": "20261228"
+ },
+ {
+  "id": "id-auto-1265de64",
+  "lang": "id",
+  "text": "penjual ayam",
+  "file": "id-auto-1265de64.m4a",
+  "from": "2026-12-28 37:27 上課",
+  "group": "20261228"
+ },
+ {
+  "id": "id-ai-bce64ddf",
+  "lang": "id",
+  "text": "nastar",
+  "file": "id-ai-bce64ddf.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261228",
+  "ai": true
+ },
+ {
+  "id": "id-auto-63471b5a",
+  "lang": "id",
+  "text": "Dari hotel ke pantai berapa jauh?",
+  "file": "id-auto-63471b5a.m4a",
+  "from": "2026-12-28 2:24 上課",
+  "group": "20261228"
+ },
+ {
+  "id": "id-auto-f6fc1c20",
+  "lang": "id",
+  "text": "Biasanya gimana kamu pilih?",
+  "file": "id-auto-f6fc1c20.m4a",
+  "from": "2026-12-28 41:00 上課",
+  "group": "20261228"
+ },
+ {
+  "id": "id-ai-d3e82f1e",
+  "lang": "id",
+  "text": "Kalau antri banyak, kamu mau beli?",
+  "file": "id-ai-d3e82f1e.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261228",
+  "ai": true
+ },
+ {
+  "id": "id-auto-92ef6fb2",
+  "lang": "id",
+  "text": "Aku suka makanan kaki lima juga karena lebih otentik.",
+  "file": "id-auto-92ef6fb2.m4a",
+  "from": "2026-12-28 26:03 上課",
+  "group": "20261228"
+ },
+ {
+  "id": "id-auto-0a569e30",
+  "lang": "id",
+  "text": "Makin enggak mudah.",
+  "file": "id-auto-0a569e30.m4a",
+  "from": "2026-12-28 50:12 上課",
+  "group": "20261228"
  }
 ]
