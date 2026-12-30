@@ -4279,6 +4279,18 @@
      "zh": "我還沒搭過公車，我只搭計程車。"
     }
    ]
+  },
+  {
+   "id": "regroup-id-20261230-pedagang",
+   "lang": "id",
+   "op": "regroup",
+   "from": "20261228",
+   "to": "20261223",
+   "terms": [
+    "berasal dari",
+    "pedagang",
+    "nemu"
+   ]
   }
  ]
 }

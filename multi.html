@@ -11178,6 +11178,19 @@ async function applyNewWordsFeed(){
     if(!(b.auto || String(b.id).startsWith("newwords-")) || b.lang !== currentLang || !getApiKey() || inboxImporting) continue;
     if(!(await importYtInboxBatch(b))) break;
   }
+  // 把幾張卡搬到另一堂課：{"id":..., "lang":"id", "op":"regroup", "from":"20261228", "to":"20261223", "terms":[…]}。
+  // 只動分組，不動進度；放在自動匯入後面，還沒匯入的裝置也會搬。找不到卡就下次再試。2026-12-30。
+  for(const b of (data && Array.isArray(data.batches) ? data.batches : [])){
+    if(!b || b.op !== "regroup" || !b.id || !b.from || !b.to || b.lang !== currentLang || inboxDoneIds().has(b.id) || !Array.isArray(b.terms)) continue;
+    const k = s => String(s || "").normalize("NFC").toLowerCase().replace(/[^\p{L}\p{M}\p{N}]+/gu, " ").trim();
+    const want = new Set(b.terms.map(k));
+    const hit = allWords.filter(w => want.has(k(w.text)) && getWordGroups(w.id).includes(String(b.from)));
+    if(!hit.length) continue;
+    hit.forEach(w => setWordGroups(w.id, getWordGroups(w.id).map(g => g === String(b.from) ? String(b.to) : g)));
+    saveWordGroups();
+    markInboxDone(b.id);
+    try{ updateGroupFilterOptions(); renderList(); }catch(e){}
+  }
 }
 // 老師音檔還沒下載進這台時，按 🔊 直接從網站抓那一個來播，不用等全部下載完。
 // 比對規則跟 applyClassAudio 一樣（忽略大小寫標點、只差聲調的別字不算）；真人優先，沒有才用 AI 老師聲音。
