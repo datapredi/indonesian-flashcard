@@ -24017,5 +24017,122 @@
   "from": "AI 老師聲音",
   "group": "20261228",
   "ai": true
+ },
+ {
+  "id": "id-auto-56e31ac8",
+  "lang": "id",
+  "text": "Kelengkeng",
+  "file": "id-auto-56e31ac8.m4a",
+  "from": "2026-12-28 13:59 上課",
+  "group": "20261228"
+ },
+ {
+  "id": "id-auto-e9231546",
+  "lang": "id",
+  "text": "sudah",
+  "file": "id-auto-e9231546.m4a",
+  "from": "2026-12-28 15:18 上課",
+  "group": "20261228"
+ },
+ {
+  "id": "id-auto-1957bb81",
+  "lang": "id",
+  "text": "otentik",
+  "file": "id-auto-1957bb81.m4a",
+  "from": "2026-12-28 26:10 上課",
+  "group": "20261228"
+ },
+ {
+  "id": "id-auto-2cdcf879",
+  "lang": "id",
+  "text": "antri",
+  "file": "id-auto-2cdcf879.m4a",
+  "from": "2026-12-28 42:37 上課",
+  "group": "20261228"
+ },
+ {
+  "id": "id-auto-0beaa3de",
+  "lang": "id",
+  "text": "Di mana kamu biasanya beli makanan kaki lima?",
+  "file": "id-auto-0beaa3de.m4a",
+  "from": "2026-12-28 39:10 上課",
+  "group": "20261228"
+ },
+ {
+  "id": "id-auto-ba05985e",
+  "lang": "id",
+  "text": "misalnya",
+  "file": "id-auto-ba05985e.m4a",
+  "from": "2026-12-28 37:20 上課",
+  "group": "20261228"
+ },
+ {
+  "id": "id-auto-94985698",
+  "lang": "id",
+  "text": "lanjut",
+  "file": "id-auto-94985698.m4a",
+  "from": "2026-12-28 27:18 上課",
+  "group": "20261228"
+ },
+ {
+  "id": "id-auto-e3269839",
+  "lang": "id",
+  "text": "standar",
+  "file": "id-auto-e3269839.m4a",
+  "from": "2026-12-28 30:37 上課",
+  "group": "20261228"
+ },
+ {
+  "id": "id-ai-fda72b16",
+  "lang": "id",
+  "text": "fasilitas",
+  "file": "id-ai-fda72b16.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261228",
+  "ai": true
+ },
+ {
+  "id": "id-auto-d784ea4b",
+  "lang": "id",
+  "text": "pemerintah",
+  "file": "id-auto-d784ea4b.m4a",
+  "from": "2026-12-28 47:00 上課",
+  "group": "20261228"
+ },
+ {
+  "id": "id-ai-8ac83c71",
+  "lang": "id",
+  "text": "berasal dari",
+  "file": "id-ai-8ac83c71.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261223",
+  "ai": true
+ },
+ {
+  "id": "id-ai-53b3c6e0",
+  "lang": "id",
+  "text": "pedagang",
+  "file": "id-ai-53b3c6e0.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261223",
+  "ai": true
+ },
+ {
+  "id": "id-ai-c8b2d257",
+  "lang": "id",
+  "text": "nemu",
+  "file": "id-ai-c8b2d257.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261223",
+  "ai": true
+ },
+ {
+  "id": "id-ai-a052442f",
+  "lang": "id",
+  "text": "Kamu makan makanan kaki lima berapa sering?",
+  "file": "id-ai-a052442f.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261228",
+  "ai": true
  }
 ]
