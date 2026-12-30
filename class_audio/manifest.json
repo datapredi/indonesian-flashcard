@@ -24240,12 +24240,13 @@
   "group": "20261228"
  },
  {
-  "id": "id-auto-002f9bdb",
+  "id": "id-30dec-1",
   "lang": "id",
   "text": "simulasi",
-  "file": "id-auto-002f9bdb.m4a",
-  "from": "2026-12-30 3:36 上課",
-  "group": "20261230"
+  "file": "id-30dec-1.m4a",
+  "from": "12/30 1:16 上課",
+  "group": "20261230",
+  "replaces": "id-auto-002f9bdb.m4a"
  },
  {
   "id": "id-ai-69bbc153",
@@ -24257,127 +24258,139 @@
   "ai": true
  },
  {
-  "id": "id-auto-6c2fb6e2",
+  "id": "id-30dec-3",
   "lang": "id",
   "text": "lebih mudah",
-  "file": "id-auto-6c2fb6e2.m4a",
-  "from": "2026-12-30 5:56 上課",
-  "group": "20261230"
+  "file": "id-30dec-3.m4a",
+  "from": "12/30 5:44 上課",
+  "group": "20261230",
+  "replaces": "id-auto-6c2fb6e2.m4a"
  },
  {
-  "id": "id-auto-9059b972",
+  "id": "id-30dec-4",
   "lang": "id",
   "text": "kebanyakan",
-  "file": "id-auto-9059b972.m4a",
-  "from": "2026-12-30 9:37 上課",
-  "group": "20261230"
+  "file": "id-30dec-4.m4a",
+  "from": "12/30 9:37 上課",
+  "group": "20261230",
+  "replaces": "id-auto-9059b972.m4a"
  },
  {
-  "id": "id-ai-f320a193",
+  "id": "id-30dec-5",
   "lang": "id",
   "text": "promosi",
-  "file": "id-ai-f320a193.m4a",
-  "from": "AI 老師聲音",
+  "file": "id-30dec-5.m4a",
+  "from": "12/30 10:15 上課",
   "group": "20261230",
-  "ai": true
+  "replaces": "id-ai-f320a193.m4a"
  },
  {
-  "id": "id-auto-b15d47e9",
+  "id": "id-30dec-6",
   "lang": "id",
   "text": "tim",
-  "file": "id-auto-b15d47e9.m4a",
-  "from": "2026-12-30 18:40 上課",
-  "group": "20261230"
+  "file": "id-30dec-6.m4a",
+  "from": "12/30 18:40 上課",
+  "group": "20261230",
+  "replaces": "id-auto-b15d47e9.m4a"
  },
  {
-  "id": "id-ai-7b4b2a7f",
+  "id": "id-30dec-7",
   "lang": "id",
   "text": "enggak adil",
-  "file": "id-ai-7b4b2a7f.m4a",
-  "from": "AI 老師聲音",
+  "file": "id-30dec-7.m4a",
+  "from": "12/30 19:52 上課",
   "group": "20261230",
-  "ai": true
+  "replaces": "id-ai-7b4b2a7f.m4a"
  },
  {
-  "id": "id-ai-6e601fa2",
+  "id": "id-30dec-8",
   "lang": "id",
   "text": "kerja sendiri",
-  "file": "id-ai-6e601fa2.m4a",
-  "from": "AI 老師聲音",
+  "file": "id-30dec-8.m4a",
+  "from": "12/30 19:23 上課",
   "group": "20261230",
-  "ai": true
+  "replaces": "id-ai-6e601fa2.m4a"
  },
  {
-  "id": "id-auto-c7a931c4",
+  "id": "id-30dec-10",
   "lang": "id",
   "text": "cari kerja",
-  "file": "id-auto-c7a931c4.m4a",
-  "from": "2026-12-30 21:08 上課",
-  "group": "20261230"
+  "file": "id-30dec-10.m4a",
+  "from": "12/30 21:08 上課",
+  "group": "20261230",
+  "replaces": "id-auto-c7a931c4.m4a"
  },
  {
-  "id": "id-auto-0c5fd979",
+  "id": "id-30dec-11",
   "lang": "id",
   "text": "prediksi",
-  "file": "id-auto-0c5fd979.m4a",
-  "from": "2026-12-30 23:04 上課",
-  "group": "20261230"
+  "file": "id-30dec-11.m4a",
+  "from": "12/30 24:43 上課",
+  "group": "20261230",
+  "replaces": "id-auto-0c5fd979.m4a"
  },
  {
-  "id": "id-auto-37011238",
+  "id": "id-30dec-12",
   "lang": "id",
   "text": "berdiri",
-  "file": "id-auto-37011238.m4a",
-  "from": "2026-12-30 28:22 上課",
-  "group": "20261230"
+  "file": "id-30dec-12.m4a",
+  "from": "12/30 28:14 上課",
+  "group": "20261230",
+  "replaces": "id-auto-37011238.m4a"
  },
  {
-  "id": "id-auto-8546817e",
+  "id": "id-30dec-13",
   "lang": "id",
   "text": "enggak nyaman",
-  "file": "id-auto-8546817e.m4a",
-  "from": "2026-12-30 28:09 上課",
-  "group": "20261230"
+  "file": "id-30dec-13.m4a",
+  "from": "12/30 28:08 上課",
+  "group": "20261230",
+  "replaces": "id-auto-8546817e.m4a"
  },
  {
-  "id": "id-auto-649bb2ff",
+  "id": "id-30dec-14",
   "lang": "id",
   "text": "diskusi",
-  "file": "id-auto-649bb2ff.m4a",
-  "from": "2026-12-30 24:58 上課",
-  "group": "20261230"
+  "file": "id-30dec-14.m4a",
+  "from": "12/30 24:58 上課",
+  "group": "20261230",
+  "replaces": "id-auto-649bb2ff.m4a"
  },
  {
-  "id": "id-auto-69492767",
+  "id": "id-30dec-15",
   "lang": "id",
   "text": "bebek",
-  "file": "id-auto-69492767.m4a",
-  "from": "2026-12-09 4:13 上課",
-  "group": "20261230"
+  "file": "id-30dec-15.m4a",
+  "from": "12/30 30:16 上課",
+  "group": "20261230",
+  "replaces": "id-auto-69492767.m4a"
  },
  {
-  "id": "id-auto-7fc5332a",
+  "id": "id-30dec-16",
   "lang": "id",
   "text": "cabenya dipisah",
-  "file": "id-auto-7fc5332a.m4a",
-  "from": "2026-12-30 31:38 上課",
-  "group": "20261230"
+  "file": "id-30dec-16.m4a",
+  "from": "12/30 31:38 上課",
+  "group": "20261230",
+  "replaces": "id-auto-7fc5332a.m4a"
  },
  {
-  "id": "id-auto-e5d43732",
+  "id": "id-30dec-17",
   "lang": "id",
   "text": "mati rasa",
-  "file": "id-auto-e5d43732.m4a",
-  "from": "2026-12-30 39:42 上課",
-  "group": "20261230"
+  "file": "id-30dec-17.m4a",
+  "from": "12/30 34:52 上課",
+  "group": "20261230",
+  "replaces": "id-auto-e5d43732.m4a"
  },
  {
-  "id": "id-auto-cff1f0f0",
+  "id": "id-30dec-19",
   "lang": "id",
   "text": "antara",
-  "file": "id-auto-cff1f0f0.m4a",
-  "from": "2026-12-30 40:19 上課",
-  "group": "20261230"
+  "file": "id-30dec-19.m4a",
+  "from": "12/30 40:19 上課",
+  "group": "20261230",
+  "replaces": "id-auto-cff1f0f0.m4a"
  },
  {
   "id": "id-auto-dd90ec6c",
@@ -24388,21 +24401,22 @@
   "group": "20261230"
  },
  {
-  "id": "id-auto-ebb2c68a",
+  "id": "id-30dec-21",
   "lang": "id",
   "text": "menurut kamu",
-  "file": "id-auto-ebb2c68a.m4a",
-  "from": "2026-12-30 44:39 上課",
-  "group": "20261230"
+  "file": "id-30dec-21.m4a",
+  "from": "12/30 44:39 上課",
+  "group": "20261230",
+  "replaces": "id-auto-ebb2c68a.m4a"
  },
  {
-  "id": "id-ai-7cfe2f15",
+  "id": "id-30dec-22",
   "lang": "id",
   "text": "tahu goreng",
-  "file": "id-ai-7cfe2f15.m4a",
-  "from": "AI 老師聲音",
+  "file": "id-30dec-22.m4a",
+  "from": "12/30 45:37 上課",
   "group": "20261230",
-  "ai": true
+  "replaces": "id-ai-7cfe2f15.m4a"
  },
  {
   "id": "id-auto-03439794",
@@ -24413,21 +24427,22 @@
   "group": "20261230"
  },
  {
-  "id": "id-ai-d2de4369",
+  "id": "id-30dec-24",
   "lang": "id",
   "text": "hutan",
-  "file": "id-ai-d2de4369.m4a",
-  "from": "AI 老師聲音",
+  "file": "id-30dec-24.m4a",
+  "from": "12/30 50:15 上課",
   "group": "20261230",
-  "ai": true
+  "replaces": "id-ai-d2de4369.m4a"
  },
  {
-  "id": "id-auto-54638e95",
+  "id": "id-30dec-25",
   "lang": "id",
   "text": "penting",
-  "file": "id-auto-54638e95.m4a",
-  "from": "2026-12-30 53:41 上課",
-  "group": "20261230"
+  "file": "id-30dec-25.m4a",
+  "from": "12/30 53:41 上課",
+  "group": "20261230",
+  "replaces": "id-auto-54638e95.m4a"
  },
  {
   "id": "id-auto-5c264e41",
@@ -24446,21 +24461,22 @@
   "group": "20261230"
  },
  {
-  "id": "id-ai-2c94f76a",
+  "id": "id-30dec-28",
   "lang": "id",
   "text": "mi instan",
-  "file": "id-ai-2c94f76a.m4a",
-  "from": "AI 老師聲音",
+  "file": "id-30dec-28.m4a",
+  "from": "12/30 55:05 上課",
   "group": "20261230",
-  "ai": true
+  "replaces": "id-ai-2c94f76a.m4a"
  },
  {
-  "id": "id-auto-938366c7",
+  "id": "id-30dec-29",
   "lang": "id",
   "text": "selamat tahun baru",
-  "file": "id-auto-938366c7.m4a",
-  "from": "2026-12-30 57:06 上課",
-  "group": "20261230"
+  "file": "id-30dec-29.m4a",
+  "from": "12/30 57:06 上課",
+  "group": "20261230",
+  "replaces": "id-auto-938366c7.m4a"
  },
  {
   "id": "id-ai-e2b71dec",
@@ -24490,61 +24506,67 @@
   "ai": true
  },
  {
-  "id": "id-auto-58285b64",
+  "id": "id-30dec-33",
   "lang": "id",
   "text": "Kalau jalan-jalan ke Taiwan harus coba apa?",
-  "file": "id-auto-58285b64.m4a",
-  "from": "2026-12-30 55:55 上課",
-  "group": "20261230"
+  "file": "id-30dec-33.m4a",
+  "from": "12/30 55:55 上課",
+  "group": "20261230",
+  "replaces": "id-auto-58285b64.m4a"
  },
  {
-  "id": "id-auto-972cc9ed",
+  "id": "id-30dec-34",
   "lang": "id",
   "text": "Sekarang berapa orang totalnya di perusahaan itu?",
-  "file": "id-auto-972cc9ed.m4a",
-  "from": "2026-12-30 12:26 上課",
-  "group": "20261230"
+  "file": "id-30dec-34.m4a",
+  "from": "12/30 12:26 上課",
+  "group": "20261230",
+  "replaces": "id-auto-972cc9ed.m4a"
  },
  {
-  "id": "id-auto-bc6acafa",
+  "id": "id-30dec-35",
   "lang": "id",
   "text": "Itu bayar atau gratis?",
-  "file": "id-auto-bc6acafa.m4a",
-  "from": "2026-12-30 3:47 上課",
-  "group": "20261230"
+  "file": "id-30dec-35.m4a",
+  "from": "12/30 3:39 上課",
+  "group": "20261230",
+  "replaces": "id-auto-bc6acafa.m4a"
  },
  {
-  "id": "id-auto-97526b43",
+  "id": "id-30dec-36",
   "lang": "id",
   "text": "Sekarang semuanya mahal.",
-  "file": "id-auto-97526b43.m4a",
-  "from": "2026-12-30 44:22 上課",
-  "group": "20261230"
+  "file": "id-30dec-36.m4a",
+  "from": "12/30 44:22 上課",
+  "group": "20261230",
+  "replaces": "id-auto-97526b43.m4a"
  },
  {
-  "id": "id-auto-738b572a",
+  "id": "id-30dec-37",
   "lang": "id",
   "text": "Tapi kamu mau coba atau enggak?",
-  "file": "id-auto-738b572a.m4a",
-  "from": "2026-12-30 52:41 上課",
-  "group": "20261230"
+  "file": "id-30dec-37.m4a",
+  "from": "12/30 52:41 上課",
+  "group": "20261230",
+  "replaces": "id-auto-738b572a.m4a"
  },
  {
-  "id": "id-auto-19fd6bc3",
+  "id": "id-30dec-38",
   "lang": "id",
   "text": "kaki lima",
-  "file": "id-auto-19fd6bc3.m4a",
-  "from": "2026-12-30 25:06 上課",
-  "group": "20261230"
+  "file": "id-30dec-38.m4a",
+  "from": "12/30 47:42 上課",
+  "group": "20261230",
+  "replaces": "id-auto-19fd6bc3.m4a"
  },
  {
-  "id": "id-ai-ce6aed7c",
+  "id": "id-30dec-39",
   "lang": "id",
   "text": "Makanan kaki lima di negara kamu pedas?",
-  "file": "id-ai-ce6aed7c.m4a",
-  "from": "AI 老師聲音",
+  "file": "id-30dec-39.m4a",
+  "from": "12/30 42:08 上課",
   "group": "20261230",
-  "ai": true
+  "replaces": "id-ai-ce6aed7c.m4a"
  },
  {
   "id": "id-ai-857f52e3",
@@ -24556,13 +24578,13 @@
   "ai": true
  },
  {
-  "id": "id-ai-2e90f34f",
+  "id": "id-30dec-18",
   "lang": "id",
   "text": "bedanya",
-  "file": "id-ai-2e90f34f.m4a",
-  "from": "AI 老師聲音",
+  "file": "id-30dec-18.m4a",
+  "from": "12/30 40:16 上課",
   "group": "20261230",
-  "ai": true
+  "replaces": "id-ai-2e90f34f.m4a"
  },
  {
   "id": "vi-ai-01300a0781",
