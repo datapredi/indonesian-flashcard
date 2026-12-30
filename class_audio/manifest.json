@@ -23386,14 +23386,6 @@
   "ai": true
  },
  {
-  "id": "vi-28decm-13",
-  "lang": "vi",
-  "text": "nhớ",
-  "file": "vi-28decm-13.m4a",
-  "from": "12/28 17:41 上課",
-  "group": "20261228"
- },
- {
   "id": "vi-ai-5f3c86ecc1",
   "lang": "vi",
   "text": "cuối tháng này",
@@ -24595,5 +24587,15 @@
   "group": "20261203",
   "ai": true,
   "replaces": "vi-3dec-5.m4a"
+ },
+ {
+  "id": "vi-ai-8ddb0802d5",
+  "lang": "vi",
+  "text": "nhớ",
+  "file": "vi-ai-8ddb0802d5.m4a",
+  "from": "AI 老師聲音",
+  "group": "20261228",
+  "ai": true,
+  "replaces": "vi-28decm-13.m4a"
  }
 ]
