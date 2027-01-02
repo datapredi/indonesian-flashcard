@@ -262,6 +262,11 @@
   .loop-btn[aria-checked=true]{background:var(--accent2); border-color:var(--accent2); color:#fff;}
   /* 一直播開著：只留「下一個、會、不會」（走路用）；要看答案點卡片，取消勾選其他按鈕就回來 */
   #screen-cards.loop-mode :is(#btnPrev, #btnShuffleCards, #btnBackFromCards, #cardSpeak, #cardCopyTh, .flip-btn, .hand-btn){display:none;}
+  .card-undo{position:fixed; z-index:60; left:50%; transform:translateX(-50%); bottom:calc(14px + env(safe-area-inset-bottom, 0px)); display:flex; gap:10px; align-items:center; max-width:94vw;
+    padding:8px 8px 8px 16px; border-radius:999px; background:var(--card); border:1px solid var(--border); font-size:0.9rem; white-space:nowrap;}
+  .card-undo.hidden{display:none;}
+  .card-undo span{overflow:hidden; text-overflow:ellipsis;}
+  .card-undo button{margin:0; padding:8px 16px; border-radius:999px;}
   .flip-btn, .hand-btn{display:none;}   /* 只有手機版有：等於點一下卡片 */
   /* 手機單手（右手）操作：卡片畫面的按鈕變成右下角圓形圖示，位置固定不跳動。
      按鈕原本的文字留在 HTML 裡（字級設 0），圖示用 ::before 畫。 */
@@ -317,6 +322,7 @@
     .loop-btn{position:fixed; z-index:40; left:16px; bottom:calc(84px + env(safe-area-inset-bottom, 0px) + 68px); height:58px; margin:0; padding:0 12px;
       display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px; border-radius:29px; font-size:0.85rem; line-height:1.1; touch-action:manipulation;}
     .loop-box{font-size:1.1rem; line-height:1;}
+    .del-btn{bottom:calc(84px + env(safe-area-inset-bottom, 0px) + 136px); min-width:65px; color:var(--muted);}   /* 離 ✓✗ 遠一點，免得誤按 */
     #screen-cards.loop-mode #btnNext{--col:2; --row:0;}   /* 三顆排成一排 */
     /* 字母卡的「重置」放在圖示下面的空位，不然會被圖示蓋住 */
     #btnResetAlphaMastered{position:fixed; z-index:40; right:16px; bottom:calc(24px + env(safe-area-inset-bottom, 0px));}
@@ -628,6 +634,7 @@
     <div class="nav">
       <button type="button" class="hand-btn" onclick="toggleHand()">換左手</button>
       <button type="button" class="loop-btn" id="btnCardLoop" role="checkbox" aria-checked="false"><span class="loop-box">☐</span> <span>一直播</span></button>
+      <button type="button" class="loop-btn del-btn" id="btnCardDelete"><span class="loop-box">🗑️</span> <span>刪除</span></button>
       <button type="button" class="flip-btn" onclick="document.getElementById('cardArea').click()">翻面</button>
       <button id="btnPrev">← 上一個</button>
       <button id="btnShuffleCards">🔀 洗牌</button>
@@ -812,6 +819,7 @@
 
 <button id="btnJumpBack" class="jump-back-btn secondary hidden">⬅ 回到句子</button>
 
+<div id="cardUndo" class="card-undo hidden"><span id="cardUndoText"></span><button type="button" id="btnCardUndo">復原</button></div>
 <div id="autoplayFloat" class="autoplay-float hidden">
   <span class="ap-status" id="autoplayFloatStatus"></span>
   <button type="button" id="autoplayFloatToggle" title="暫停／繼續">⏸️</button>
@@ -11779,6 +11787,40 @@ document.getElementById("btnCardLoop").onclick = () => {
   cardLoopSync(0);
 };
 document.addEventListener("visibilitychange", () => { if(cardLoopOn && !document.getElementById("screen-cards").classList.contains("hidden")) cardLoopSync(300); });
+// ===== 刪除這張（太冷門、用不到的字，2027-01-02）：先從這輪拿掉，5 秒內可以復原，過了才真的刪（會同步到其他裝置）
+// 用 var：showScreen 可能很早就被呼叫（避免 TDZ）
+var cardDelPending = null;
+function cardDeleteCommit(){
+  const p = cardDelPending;
+  if(!p) return;
+  cardDelPending = null;
+  clearTimeout(p.timer);
+  document.getElementById("cardUndo").classList.add("hidden");
+  const t = allWords.find(x => x.text === p.w.text);   // 同步可能換過編號，用文字找
+  if(t) deleteWord(t.id, true, true);
+}
+document.getElementById("btnCardDelete").onclick = () => {
+  cardDeleteCommit();   // 連續刪：上一張先刪掉
+  const w = cardSession[cardIndex], zh = (lookup(w.text) || {}).zh || w.text;
+  cardDelPending = { w, index: cardIndex, timer: setTimeout(cardDeleteCommit, 5000) };
+  document.getElementById("cardUndoText").textContent = `已刪除「${zh}」`;
+  document.getElementById("cardUndo").classList.remove("hidden");
+  cardSession.splice(cardIndex, 1);
+  if(!cardSession.length){ showScreen("select"); return; }
+  cardIndex %= cardSession.length;
+  renderCard();
+};
+document.getElementById("btnCardUndo").onclick = () => {
+  const p = cardDelPending;
+  if(!p) return;
+  cardDelPending = null;
+  clearTimeout(p.timer);
+  document.getElementById("cardUndo").classList.add("hidden");
+  cardIndex = Math.min(p.index, cardSession.length);
+  cardSession.splice(cardIndex, 0, p.w);
+  renderCard();
+};
+window.addEventListener("pagehide", () => cardDeleteCommit());
 // 手機左右手切換：記在這台裝置（不同步，手機和 iPad 可以不一樣），預設右手
 const HAND_LS = "flashcard_left_hand";
 function applyHand(left){
@@ -13168,7 +13210,7 @@ function shuffleArr(arr){
 }
 function showScreen(name){
   if(typeof stopListAutoplay === "function") stopListAutoplay(); // 離開/切換畫面就停掉首頁的依序播放，不要跟卡片/測驗/跑步的聲音打架
-  if(name !== "cards") cardLoopStop();
+  if(name !== "cards"){ cardLoopStop(); cardDeleteCommit(); }
   ["select","cards","alpha-cards","spell-cards","triage","quiz","write","listen","result"].forEach(s => {
     document.getElementById("screen-" + s).classList.toggle("hidden", s !== name);
   });
