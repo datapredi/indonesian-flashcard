@@ -260,6 +260,8 @@
   .write-feedback .ref{color:var(--muted); margin:8px 0 0;}
 
   .loop-btn[aria-checked=true]{background:var(--accent2); border-color:var(--accent2); color:#fff;}
+  /* 一直播開著：只留「下一個、會、不會」（走路用）；要看答案點卡片，取消勾選其他按鈕就回來 */
+  #screen-cards.loop-mode :is(#btnPrev, #btnShuffleCards, #btnBackFromCards, #cardSpeak, #cardCopyTh, .flip-btn, .hand-btn){display:none;}
   .flip-btn, .hand-btn{display:none;}   /* 只有手機版有：等於點一下卡片 */
   /* 手機單手（右手）操作：卡片畫面的按鈕變成右下角圓形圖示，位置固定不跳動。
      按鈕原本的文字留在 HTML 裡（字級設 0），圖示用 ::before 畫。 */
@@ -315,6 +317,7 @@
     .loop-btn{position:fixed; z-index:40; left:16px; bottom:calc(84px + env(safe-area-inset-bottom, 0px) + 68px); height:58px; margin:0; padding:0 12px;
       display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px; border-radius:29px; font-size:0.85rem; line-height:1.1; touch-action:manipulation;}
     .loop-box{font-size:1.1rem; line-height:1;}
+    #screen-cards.loop-mode #btnNext{--col:2; --row:0;}   /* 三顆排成一排 */
     /* 字母卡的「重置」放在圖示下面的空位，不然會被圖示蓋住 */
     #btnResetAlphaMastered{position:fixed; z-index:40; right:16px; bottom:calc(24px + env(safe-area-inset-bottom, 0px));}
     .left-hand #btnResetAlphaMastered{right:auto; left:16px;}
@@ -11765,6 +11768,7 @@ function cardLoopSet(on){
   const b = document.getElementById("btnCardLoop");
   b.setAttribute("aria-checked", on ? "true" : "false");
   b.querySelector(".loop-box").textContent = on ? "☑" : "☐";
+  document.getElementById("screen-cards").classList.toggle("loop-mode", on);
 }
 try{ cardLoopSet(localStorage.getItem(CARD_LOOP_LS) === "1"); }catch(e){ cardLoopSet(false); }
 document.getElementById("btnCardLoop").onclick = () => {
