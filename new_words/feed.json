@@ -4689,6 +4689,12 @@
     "tham⁽M⁾-ngaan⁽M⁾ thii⁽F⁾-nii⁽F⁾ naan⁽M⁾ rue⁽R⁾-yang⁽M⁾",
     "phom⁽R⁾ ja⁽L⁾ yuu⁽L⁾ phat⁽H⁾-tha⁽H⁾-yaa⁽M⁾ thueng⁽R⁾ wan⁽M⁾-thii⁽F⁾ hok⁽L⁾ ma⁽H⁾-ga⁽L⁾-raa⁽M⁾-khom⁽M⁾"
    ]
+  },
+  {
+   "id": "append-th-add-20270102-161155",
+   "lang": "th",
+   "op": "append",
+   "file": "new_words/th_add_20270102-161155.json"
   }
  ]
 }
