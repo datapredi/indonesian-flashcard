@@ -11841,12 +11841,16 @@ document.getElementById("btnShuffleCards").onclick = () => {
 };
 document.getElementById("btnBackFromCards").onclick = () => showScreen("select");
 
-function goToNextCard(){
-  cardIndex = (cardIndex + 1) % cardSession.length;
-  renderCard();
-}
+// ✗ 不會：這張往後移，隔 5 張再出現一次（2027-01-02 Matt 要的）；排到最後面就接到最前面
+const CARD_WRONG_GAP = 5;
 document.getElementById("btnCardWrong").onclick = () => {
-  goToNextCard();
+  const [w] = cardSession.splice(cardIndex, 1), n = cardSession.length;
+  if(cardIndex >= n) cardIndex = 0;
+  let pos = cardIndex + Math.min(CARD_WRONG_GAP, n);
+  if(pos > n){ pos -= n; cardIndex++; }
+  cardSession.splice(pos, 0, w);
+  if(n) cardIndex %= cardSession.length;
+  renderCard();
 };
 document.getElementById("btnCardRight").onclick = () => {
   const w = cardSession[cardIndex];
