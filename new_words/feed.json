@@ -3824,12 +3824,6 @@
    "file": "new_words/th_24.json"
   },
   {
-   "id": "append-th-bar-20261225",
-   "lang": "th",
-   "op": "append",
-   "file": "new_words/th_bar.json"
-  },
-  {
    "id": "newwords-vi-20261225",
    "lang": "vi",
    "group": "20261225",
@@ -4651,6 +4645,49 @@
    "group": "泰文 L19",
    "terms": [
     "dtawn⁽M⁾-nii⁽H⁾ lung⁽M⁾ yuu⁽L⁾ thii⁽F⁾-nai⁽R⁾"
+   ]
+  },
+  {
+   "id": "remove-th-bar-20270102",
+   "lang": "th",
+   "op": "remove",
+   "group": "泰文 酒吧、按摩",
+   "terms": [
+    "nuat⁽F⁾ thai⁽M⁾ nueng⁽L⁾ chua⁽F⁾-moong⁽M⁾ thao⁽F⁾-rai⁽L⁾ khrap⁽H⁾",
+    "nuat⁽F⁾ thaao⁽H⁾ nueng⁽L⁾ chua⁽F⁾-moong⁽M⁾ khrap⁽H⁾",
+    "bao⁽M⁾-bao⁽M⁾ nawy⁽L⁾ khrap⁽H⁾",
+    "raeng⁽M⁾-raeng⁽M⁾ nawy⁽L⁾ khrap⁽H⁾",
+    "jep⁽L⁾ khrap⁽H⁾",
+    "bpuat⁽L⁾ lai⁽L⁾ khrap⁽H⁾",
+    "bpuat⁽L⁾ lang⁽R⁾ khrap⁽H⁾",
+    "dtrong⁽M⁾ nii⁽H⁾ khrap⁽H⁾",
+    "mai⁽F⁾ dtawng⁽F⁾ nuat⁽F⁾ dtrong⁽M⁾ nii⁽H⁾ khrap⁽H⁾",
+    "sa⁽L⁾-baai⁽M⁾ maak⁽F⁾",
+    "nuat⁽F⁾ geng⁽L⁾ maak⁽F⁾",
+    "jep⁽L⁾ mai⁽R⁾",
+    "raeng⁽M⁾ phaw⁽M⁾ mai⁽R⁾",
+    "nawn⁽M⁾ khwam⁽F⁾",
+    "nawn⁽M⁾ ngaai⁽R⁾",
+    "phlik⁽H⁾ dtua⁽M⁾",
+    "phom⁽R⁾ ao⁽M⁾ bia⁽M⁾ nueng⁽L⁾ khuat⁽L⁾ khrap⁽H⁾",
+    "gaew⁽F⁾ nii⁽H⁾ thao⁽F⁾-rai⁽L⁾ khrap⁽H⁾",
+    "chon⁽M⁾ gaew⁽F⁾",
+    "phom⁽R⁾ duem⁽L⁾ mai⁽F⁾ geng⁽L⁾",
+    "phom⁽R⁾ liang⁽H⁾ eeng⁽M⁾",
+    "chek⁽H⁾ bin⁽M⁾ khrap⁽H⁾",
+    "phom⁽R⁾ khae⁽F⁾ maa⁽M⁾ khui⁽M⁾",
+    "len⁽F⁾ phuun⁽M⁾ mai⁽R⁾",
+    "chawp⁽F⁾ fang⁽M⁾ phlaeng⁽M⁾ baep⁽L⁾ nai⁽R⁾",
+    "law⁽H⁾ len⁽F⁾",
+    "duem⁽L⁾ a⁽L⁾-rai⁽M⁾ dii⁽M⁾",
+    "maa⁽M⁾ khon⁽M⁾ diao⁽M⁾ roe⁽R⁾",
+    "phak⁽H⁾ thii⁽F⁾-nai⁽R⁾",
+    "liang⁽H⁾ khrueang⁽F⁾-duem⁽L⁾ nawy⁽L⁾ dai⁽F⁾ mai⁽R⁾",
+    "phom⁽R⁾ yaak⁽L⁾ fuek⁽L⁾ phuut⁽F⁾ phaa⁽M⁾-saa⁽R⁾ thai⁽M⁾",
+    "chuay⁽F⁾ sawn⁽R⁾ phaa⁽M⁾-saa⁽R⁾ thai⁽M⁾ nawy⁽L⁾ dai⁽F⁾ mai⁽R⁾",
+    "khun⁽M⁾ bpen⁽M⁾ khon⁽M⁾ thii⁽F⁾-nai⁽R⁾ khrap⁽H⁾",
+    "tham⁽M⁾-ngaan⁽M⁾ thii⁽F⁾-nii⁽F⁾ naan⁽M⁾ rue⁽R⁾-yang⁽M⁾",
+    "phom⁽R⁾ ja⁽L⁾ yuu⁽L⁾ phat⁽H⁾-tha⁽H⁾-yaa⁽M⁾ thueng⁽R⁾ wan⁽M⁾-thii⁽F⁾ hok⁽L⁾ ma⁽H⁾-ga⁽L⁾-raa⁽M⁾-khom⁽M⁾"
    ]
   }
  ]
