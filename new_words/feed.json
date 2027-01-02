@@ -4643,6 +4643,15 @@
      "zh": "我只有還是學生的時候才寫。"
     }
    ]
+  },
+  {
+   "id": "remove-th-lung-20270102",
+   "lang": "th",
+   "op": "remove",
+   "group": "泰文 L19",
+   "terms": [
+    "dtawn⁽M⁾-nii⁽H⁾ lung⁽M⁾ yuu⁽L⁾ thii⁽F⁾-nai⁽R⁾"
+   ]
   }
  ]
 }
