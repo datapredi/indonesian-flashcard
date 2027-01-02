@@ -11121,6 +11121,7 @@ async function applyNewWordsFeed(){
     });
     saveWordList(allWords); saveCustomDB(); saveWordGroups(); saveSelected();
     markInboxDone(b.id); done.add(b.id);
+    try{ srsAddExtra(cards.map(c => c.t)); }catch(e){}   // 直接排進「今天新的」最前面（2027-01-02）
     try{ renderList(); updateGroupFilterOptions(); }catch(e){}
   }
   // 刪掉某堂課的幾張卡：{"id":..., "lang":"vi", "op":"remove", "group":"20261225", "terms":["lọ", …]}。
