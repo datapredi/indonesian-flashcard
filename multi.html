@@ -456,7 +456,7 @@
       <details class="fold" id="foldSettings">
         <summary>⚙️ 設定</summary>
         <div class="fold-body">
-        <div class="note"><b>☁️ 手機／Mac 同步</b>（越南文、印尼文）　<span id="syncStatus"></span></div>
+        <div class="note"><b>☁️ 手機／Mac 同步</b>（越南文、印尼文、泰文）　<span id="syncStatus"></span></div>
         <div class="toolbar">
         <input type="password" id="syncTokenInput" autocomplete="off" placeholder="貼上 GitHub 金鑰 (github_pat_...)">
         <button id="btnSyncConnect">連線</button>
@@ -13084,7 +13084,7 @@ updateFilterFoldLabel();
   document.addEventListener("visibilitychange", () => { if(!document.hidden) fill(); });
   window.addEventListener("focus", fill);
 })();
-// ================= ☁️ 手機／Mac 同步（越南文＋印尼文） =================
+// ================= ☁️ 手機／Mac 同步（越南文＋印尼文＋泰文） =================
 // 資料放在 GitHub 私人 repo，每個語言兩個檔：<lang>-progress.json（複習進度，常變）、
 // <lang>-content.json（單字表、翻譯、標記，大、少變）。金鑰只存在這台裝置，不進備份。
 // 每個檔記住「上次同步時的樣子」(base)，跟這台、雲端做三方合併：哪邊改了就用哪邊；
@@ -13093,13 +13093,15 @@ updateFilterFoldLabel();
 (function setupSync(){
   const API = "https://api.github.com/repos/datapredi/flashcard-sync/";
   const TOKEN = "flashcard_sync_token_v1", BASE = "flashcard_sync_base_v1_", PREJOIN = "flashcard_sync_prejoin_v1";
-  const LANGS = ["vi", "id"], FILES = LANGS.flatMap(l => [l + "-content", l + "-progress"]);
+  const LANGS = ["vi", "id", "th"], FILES = LANGS.flatMap(l => [l + "-content", l + "-progress"]);
   const PROGRESS = [SRS_LS, TRIAGE_LS, TRIAGE_PLAN_LS];
   const ID_SETS = [MASTERED_CARDS_LS, MASTERED_QUIZ_LS, PRON_FLAG_LS, TEACHER_FLAG_LS, HIDDEN_LS];
   const ID_MAPS = [COLOR_FLAG_LS, WORD_GROUP_LS, WORD_CATEGORY_LS, WORD_GRAMMAR_LS, WORD_LINKS_LS];
   const LOCAL_ONLY = [SELECTED_LS, USE_RECORDING_LS, CARD_DIRECTION_LS];
   const basesOf = f => f.endsWith("progress") ? PROGRESS : BACKUP_PER_LANG_BASES.filter(b => !PROGRESS.includes(b) && !LOCAL_ONLY.includes(b));
   const langOf = f => f.slice(0, 2);
+  // 泰文 2027-01-02 才加入同步。還沒換成 24 課新卡的裝置先不同步泰文，不然舊卡會混進雲端
+  const notReady = f => langOf(f) === "th" && !inboxDoneIds().has("replace-th-24-20261225");
   const $ = id => document.getElementById(id);
   const J = JSON.stringify;
   const isDict = x => !!x && typeof x === "object" && !Array.isArray(x);
@@ -13163,6 +13165,8 @@ updateFilterFoldLabel();
     basesOf(f).forEach(b => {
       let v;
       if(base) v = merge1(b, base[b], local[b], remote[b]);
+      // 泰文：加入同步時兩台都已經有資料，全部合併，不用雲端的蓋掉這台的
+      else if(langOf(f) === "th") v = b === TRIAGE_PLAN_LS ? (remote[b] || local[b]) : merge1(b, {}, local[b], remote[b]);
       // 第一次加入：單字、標記用雲端的；複習進度、分類取較新的
       else v = b === SRS_LS || b === TRIAGE_LS ? merge1(b, {}, local[b], remote[b]) : remote[b];
       if(v !== undefined && !(isDict(v) && !Object.keys(v).length)) out[b] = v;
@@ -13192,7 +13196,7 @@ updateFilterFoldLabel();
     basesOf(f).forEach(b => {
       if(b !== LS_KEY && b !== SRS_LS && b !== TRIAGE_LS && b !== CUSTOM_DB_LS) return;
       const n = Object.keys(from[b] || {}).length, m = Object.keys(to[b] || {}).length;
-      if(n - m > 20 && m < n * 0.8) throw new Error(`${where}的${langOf(f) === "vi" ? "越南文" : "印尼文"}資料突然少很多（${n} → ${m}），先不同步，請跟 Claude 說`);
+      if(n - m > 20 && m < n * 0.8) throw new Error(`${where}的${({ vi: "越南文", id: "印尼文", th: "泰文" })[langOf(f)]}資料突然少很多（${n} → ${m}），先不同步，請跟 Claude 說`);
     });
   }
   // ---- 寫回這台（單字文字 → 編號） ----
@@ -13299,6 +13303,7 @@ updateFilterFoldLabel();
     reloadWaiting = false;
     let needReload = false;
     for(const f of FILES){
+      if(notReady(f)) continue;
       const base = getBase(f), sha = map[f];
       if(checked.has(f) && !dirty.has(f) && base && base.sha === sha) continue;
       let remote = null;
@@ -13399,7 +13404,7 @@ updateFilterFoldLabel();
       const hasCloud = FILES.some(f => names.includes(f + ".json")), joined = FILES.some(f => getBase(f));
       if(!hasCloud && isMobile) throw new Error("雲端還沒有資料，請先在 Mac 貼金鑰");
       if(hasCloud && !joined){
-        if(!confirm("要把這台的越南文、印尼文單字換成雲端的嗎？\n複習進度會合併，同一張卡用比較新的。")) { kvStore.setItem(TOKEN, before); status("已取消"); return; }
+        if(!confirm("要把這台的越南文、印尼文單字換成雲端的嗎？（泰文是兩邊合併）\n複習進度會合併，同一張卡用比較新的。")) { kvStore.setItem(TOKEN, before); status("已取消"); return; }
         const snap = {}; keyFile.forEach((f, k) => { const v = kvStore.getItem(k); if(v !== null) snap[k] = v; });
         kvStore.setItem(PREJOIN, J(snap));   // 加入前的樣子，萬一要救
       }
