@@ -7209,13 +7209,19 @@ function idSchwaWordHTML(word, pron){
 // aw ae oe ue 長短同一個拼法，預設長，唸短的列在 TH_SHORT（音節＋聲調）。
 // 2027-01-02 對照泰文字＋Wiktionary 音標：ต้อง ห้อง หน่อย แต่ง ผ่อน 這類寫起來像長、實際唸短。
 const TH_SHORT = new Set(("duekL fuekL khruengF nuengL nuengM phruetH rueH thuengR " +   // ึ ฤ
-  "laeH bpaepH khaengR dtaengL " +                                                       // และ แป๊บ แข็ง แต่ง
+  "laeH khaengR dtaengL thaewR graemM " +                                                // และ แข็ง แต่ง แถว อินสตาแกรม
   "gawF dtawngF glawngF glawngL thawngF hawngF nawyL bawyL khawyF rawyL bpawngR phawnL lawkH ngawH phrawH " +
   "ngoenM yoeH").split(" "));                                                            // เงิน เยอะ
 function thLongHTML(text){
-  return escapeHtmlText(text).replace(/([a-z]+)⁽([HLMRF])⁾/gi, (all, syl, tone) => {
-    if(TH_SHORT.has(syl.toLowerCase() + tone)) return all;
-    return syl.replace(/uea|aa|ii|uu|ee|oo|ia|ua|ae|aw|oe|ue/i, v => `<span class="th-long">${v}</span>`) + `⁽${tone}⁾`;
+  const long = v => `<span class="th-long">${v}</span>`;
+  // เพลง 的拼音寫錯（phlaeng → phleeng）：卡片文字是進度的 key，不改資料，只改顯示
+  return escapeHtmlText(text).replace(/phlaeng⁽M⁾/g, "phleeng⁽M⁾").replace(/([a-z]+)⁽([HLMRF])⁾/gi, (all, syl, tone, at, str) => {
+    const k = syl.toLowerCase() + tone, rest = str.slice(at + all.length);
+    if(TH_SHORT.has(k)) return all;
+    if(k === "naamH" && rest.startsWith("-khaeng")) return all;                 // น้ำแข็ง 冰塊的 naam 唸短
+    // 拼法像短、實際唸長：ไลน์；ได้ 放在句尾（或後面只剩 mai／khrap／kha）才長，放在動詞前（ได้ยิน、ได้กิน）短
+    if(k === "laiM" || (k === "daiF" && /^(\s+(mai⁽R⁾|khrap⁽H⁾|kha⁽[HF]⁾))*[\s?？.]*$/.test(rest))) return syl.replace("a", long("a")) + `⁽${tone}⁾`;
+    return syl.replace(/uea|aa|ii|uu|ee|oo|ia|ua|ae|aw|oe|ue/i, long) + `⁽${tone}⁾`;
   });
 }
 function idSchwaHTML(text, pron){
