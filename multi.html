@@ -259,6 +259,7 @@
   .write-feedback .verdict.no{color:var(--danger);}
   .write-feedback .ref{color:var(--muted); margin:8px 0 0;}
 
+  .loop-btn[aria-checked=true]{background:var(--accent2); border-color:var(--accent2); color:#fff;}
   .flip-btn, .hand-btn{display:none;}   /* 只有手機版有：等於點一下卡片 */
   /* 手機單手（右手）操作：卡片畫面的按鈕變成右下角圓形圖示，位置固定不跳動。
      按鈕原本的文字留在 HTML 裡（字級設 0），圖示用 ::before 畫。 */
@@ -309,11 +310,15 @@
     /* 左右手切換：html.left-hand 時整組左右鏡像 */
     .hand-btn{display:block; position:fixed; z-index:40; left:16px; bottom:calc(84px + env(safe-area-inset-bottom, 0px));
       height:58px; padding:0 12px; border-radius:29px; font-size:0.85rem; color:var(--muted); touch-action:manipulation;}
-    .left-hand .hand-btn{left:auto; right:16px;}
+    .left-hand .hand-btn, .left-hand .loop-btn{left:auto; right:16px;}
+    /* 一直播（可勾選）：在「換左手」上面那一格 */
+    .loop-btn{position:fixed; z-index:40; left:16px; bottom:calc(84px + env(safe-area-inset-bottom, 0px) + 68px); height:58px; margin:0; padding:0 12px;
+      display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px; border-radius:29px; font-size:0.85rem; line-height:1.1; touch-action:manipulation;}
+    .loop-box{font-size:1.1rem; line-height:1;}
     /* 字母卡的「重置」放在圖示下面的空位，不然會被圖示蓋住 */
     #btnResetAlphaMastered{position:fixed; z-index:40; right:16px; bottom:calc(24px + env(safe-area-inset-bottom, 0px));}
     .left-hand #btnResetAlphaMastered{right:auto; left:16px;}
-    .left-hand :is(#screen-cards, #screen-alpha-cards, #screen-spell-cards, #triagePlay) :is(.nav, .actions, .card-area) > button:not(.hand-btn):not(#btnResetAlphaMastered){
+    .left-hand :is(#screen-cards, #screen-alpha-cards, #screen-spell-cards, #triagePlay) :is(.nav, .actions, .card-area) > button:not(.hand-btn):not(.loop-btn):not(#btnResetAlphaMastered){
       right:auto; left:calc(86px + var(--col) * 70px);}
     .left-hand :is(#screen-alpha-cards .actions, #screen-triage .nav, #screen-triage .actions, #screen-listen .actions){justify-content:flex-start !important;}
     .left-hand :is(#screen-quiz, #screen-write, #screen-result) .actions{flex-direction:row;}
@@ -619,6 +624,7 @@
     </div>
     <div class="nav">
       <button type="button" class="hand-btn" onclick="toggleHand()">換左手</button>
+      <button type="button" class="loop-btn" id="btnCardLoop" role="checkbox" aria-checked="false"><span class="loop-box">☐</span> <span>一直播</span></button>
       <button type="button" class="flip-btn" onclick="document.getElementById('cardArea').click()">翻面</button>
       <button id="btnPrev">← 上一個</button>
       <button id="btnShuffleCards">🔀 洗牌</button>
@@ -1457,7 +1463,7 @@ let speakGeneration = 0;
 // 重複——不能只看「播放中有沒有被打斷」，因為兩次重複中間還有 400ms 的
 // 空檔，使用者的點擊如果剛好落在空檔裡，那時候沒有東西在播、abortCurrentPlayback
 // 抓不到，只能靠這個回傳值讓 speakRepeat 自己在空檔前後也檢查一次。
-async function speak(text, btn, langOverride, recordingOverrideKey, instructionsOverride, forceSystemVoice){
+async function speak(text, btn, langOverride, recordingOverrideKey, instructionsOverride, forceSystemVoice, onError){
   // 日文文字若帶「漢字（かな）」的讀音註記，唸之前先拿掉那層假名括號，不然會
   // 連讀音一起唸、整個唸兩次。
   if((langOverride || currentLang) === "ja") text = stripJaFurigana(text);
@@ -1489,7 +1495,7 @@ async function speak(text, btn, langOverride, recordingOverrideKey, instructions
       try{
         if(myGeneration === speakGeneration) await playAudioBlob(rec);
       }catch(e){
-        if(myGeneration === speakGeneration) alert("播放你的錄音失敗：" + e.message);
+        if(myGeneration === speakGeneration){ if(onError) onError(e); else alert("播放你的錄音失敗：" + e.message); }
       }finally{
         if(btn){ btn.disabled = false; btn.classList.remove('speaking'); }
       }
@@ -1517,7 +1523,7 @@ async function speak(text, btn, langOverride, recordingOverrideKey, instructions
       const blob = await withTimeout(getTTSAudioBlob(ttsText, instructionsOverride || info.ttsInstructions), 20000, "語音生成逾時（20 秒），可能是網路或瀏覽器卡住");
       if(myGeneration === speakGeneration) await playAudioBlob(blob);
     }catch(e){
-      if(myGeneration === speakGeneration) alert("GPT 語音播放失敗：" + e.message);
+      if(myGeneration === speakGeneration){ if(onError) onError(e); else alert("GPT 語音播放失敗：" + e.message); }
     }finally{
       if(btn){ btn.disabled = false; btn.classList.remove('speaking'); }
     }
@@ -11705,8 +11711,70 @@ function renderCard(){
   copyTh.classList.toggle("hidden", !(currentLang === "th" && data && data.nativeScript));
   resetCopyTh(copyTh);
   cardNative.classList.add("hidden");
-  document.getElementById("cardAssessRow").classList.add("hidden");
+  cardAssessShow();
+  cardLoopSync(350);   // 連續快速換卡時不要每張都出聲
 }
+// ===== 一直播（2027-01-02）：勾起來，停在這張就一直重播這張；換卡換播新的，離開畫面或切走 App 就停。
+// Matt 走路時邊聽邊背用：不用翻面就播，✓／✗ 也一直都在，會了直接按。記在這台裝置，不同步。
+// 用 var：showScreen 可能很早就被呼叫（避免 TDZ）
+var CARD_LOOP_LS = "flashcard_card_loop", cardLoopOn = false, cardLoopTok = 0, cardLoopActive = false, cardLoopWake = null;
+function cardLoopReady(){
+  return cardLoopOn && !document.hidden && cardSession.length > 0
+    && !document.getElementById("screen-cards").classList.contains("hidden");
+}
+function cardAssessShow(){   // 平常翻面後才出現；一直播開著就一直在
+  document.getElementById("cardAssessRow").classList.toggle("hidden", !cardLoopOn && document.getElementById("cardBack").classList.contains("hidden"));
+}
+function cardLoopStop(){
+  cardLoopTok++;
+  if(cardLoopWake){ cardLoopWake.release().catch(() => {}); cardLoopWake = null; }
+  if(!cardLoopActive) return;
+  cardLoopActive = false;
+  speakGeneration++;          // 還在抓音檔的那次也作廢
+  abortCurrentPlayback();
+  if("speechSynthesis" in window) speechSynthesis.cancel();
+}
+function cardLoopNote(t){
+  if(cardSession.length) document.getElementById("cardProgress").textContent = `第 ${cardIndex+1} / ${cardSession.length} 張${t ? "　" + t : ""}`;
+}
+async function cardLoopSync(delay){
+  cardLoopStop();
+  if(!cardLoopReady()) return;
+  cardLoopNote("");
+  const tok = cardLoopTok, w = cardSession[cardIndex], alive = () => tok === cardLoopTok && cardLoopReady();
+  cardLoopActive = true;
+  // 趁還在點擊當下先解鎖播放（iPhone 隔一段時間才播會被擋）
+  const el = document.getElementById("listenAudio");
+  el.src = SILENT_AUDIO_DATA_URI;
+  el.play().then(() => { if(el.src === SILENT_AUDIO_DATA_URI) el.pause(); }).catch(() => {});
+  // 螢幕不要自己關掉，不然播到一半就停
+  if("wakeLock" in navigator) navigator.wakeLock.request("screen").then(k => { if(alive()) cardLoopWake = k; else k.release().catch(() => {}); }).catch(() => {});
+  if(delay) await delayMs(delay);
+  let failed = false;
+  while(alive()){
+    const ok = await speak(getSpeechText(w), null, null, recKeyFor(w.text), null, false, () => { failed = true; });
+    if(tok !== cardLoopTok) return;
+    if(failed){ cardLoopStop(); cardLoopNote("⚠️ 播不出來，按 🔊 再試"); return; }
+    if(!ok) break;
+    await delayMs(1000);
+  }
+  if(tok === cardLoopTok) cardLoopStop();
+}
+function cardLoopSet(on){
+  cardLoopOn = on;
+  const b = document.getElementById("btnCardLoop");
+  b.setAttribute("aria-checked", on ? "true" : "false");
+  b.querySelector(".loop-box").textContent = on ? "☑" : "☐";
+}
+try{ cardLoopSet(localStorage.getItem(CARD_LOOP_LS) === "1"); }catch(e){ cardLoopSet(false); }
+document.getElementById("btnCardLoop").onclick = () => {
+  cardLoopSet(!cardLoopOn);
+  try{ localStorage.setItem(CARD_LOOP_LS, cardLoopOn ? "1" : "0"); }catch(e){ /* 存不了就這次有效 */ }
+  cardAssessShow();
+  cardLoopNote("");
+  cardLoopSync(0);
+};
+document.addEventListener("visibilitychange", () => { if(cardLoopOn && !document.getElementById("screen-cards").classList.contains("hidden")) cardLoopSync(300); });
 // 手機左右手切換：記在這台裝置（不同步，手機和 iPad 可以不一樣），預設右手
 const HAND_LS = "flashcard_left_hand";
 function applyHand(left){
@@ -11723,7 +11791,7 @@ try{ applyHand(localStorage.getItem(HAND_LS) === "1"); }catch(e){ applyHand(fals
 document.getElementById("cardArea").onclick = () => {
   document.getElementById("cardBack").classList.toggle("hidden");
   document.getElementById("cardNative").classList.toggle("hidden");
-  document.getElementById("cardAssessRow").classList.toggle("hidden");
+  cardAssessShow();
 };
 let copyThTimer = null;
 function resetCopyTh(btn){
@@ -11748,6 +11816,7 @@ document.getElementById("cardCopyTh").addEventListener("click", async (e) => {
 });
 document.getElementById("cardSpeak").addEventListener("click", (e) => {
   e.stopPropagation();
+  if(cardLoopReady()){ cardLoopSync(0); return; }   // 一直播開著：從頭再播
   const w = cardSession[cardIndex];
   // 跟依序播放一樣：有自己錄的音就一律播錄音，不用先開那個字的「用我的錄音」。
   // speak() 查不到錄音會自動退回 TTS。
@@ -13091,6 +13160,7 @@ function shuffleArr(arr){
 }
 function showScreen(name){
   if(typeof stopListAutoplay === "function") stopListAutoplay(); // 離開/切換畫面就停掉首頁的依序播放，不要跟卡片/測驗/跑步的聲音打架
+  if(name !== "cards") cardLoopStop();
   ["select","cards","alpha-cards","spell-cards","triage","quiz","write","listen","result"].forEach(s => {
     document.getElementById("screen-" + s).classList.toggle("hidden", s !== name);
   });
