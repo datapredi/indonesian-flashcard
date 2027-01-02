@@ -218,6 +218,8 @@
   .front-pron{font-size:0.95rem; color:var(--muted); margin-top:4px;}
   .item .pron{color:var(--muted); font-weight:400; font-size:0.85rem;}
   .schwa-e{color:var(--danger); font-weight:700;}
+  .th-long{color:#c1440e;}   /* 泰文長母音 */
+  @media (prefers-color-scheme: dark){ .th-long{color:#ffc93c;} }
   .card-area .back{font-size:1.05rem; color:var(--accent2); margin-top:12px;}
   /* 日文漢字假名原文：中文母語者看得懂漢字，值得直接顯示。泰文原文是使用者
      要求加的（放在英文拼音下面，用來核對發音）。其餘 hasScript 語言（韓文、
@@ -5544,12 +5546,13 @@ function renderJumpableMainText(w){
     const clean = stripEdgePunctuation(tok);
     const target = clean && allWords.find(x => x.id !== w.id && x.text.toLowerCase() === clean.toLowerCase());
     if(!target){
-      frag.appendChild(document.createTextNode(tok));
+      if(currentLang === "th"){ const t = document.createElement("span"); t.innerHTML = thLongHTML(tok); frag.appendChild(t); }
+      else frag.appendChild(document.createTextNode(tok));
       return;
     }
     const span = document.createElement("span");
     span.className = "usage-word in-list";
-    span.textContent = tok;
+    if(currentLang === "th") span.innerHTML = thLongHTML(tok); else span.textContent = tok;
     span.title = "已在單字表裡，點一下跳過去看";
     span.addEventListener("click", (e) => {
       e.preventDefault(); e.stopPropagation();
@@ -7202,6 +7205,19 @@ function idSchwaWordHTML(word, pron){
       ? `<span class="schwa-e" title="唸 ə">${ch}</span>` : escapeHtmlText(ch)
   ).join("");
 }
+// 泰文拼音：長母音換顏色（短母音不變）。aa ii uu ee oo 和 ia ua uea 看拼法就知道是長的；
+// aw ae oe ue 長短同一個拼法，預設長，唸短的列在 TH_SHORT（音節＋聲調）。
+// 2027-01-02 對照泰文字＋Wiktionary 音標：ต้อง ห้อง หน่อย แต่ง ผ่อน 這類寫起來像長、實際唸短。
+const TH_SHORT = new Set(("duekL fuekL khruengF nuengL nuengM phruetH rueH thuengR " +   // ึ ฤ
+  "laeH bpaepH khaengR dtaengL " +                                                       // และ แป๊บ แข็ง แต่ง
+  "gawF dtawngF glawngF glawngL thawngF hawngF nawyL bawyL khawyF rawyL bpawngR phawnL lawkH ngawH phrawH " +
+  "ngoenM yoeH").split(" "));                                                            // เงิน เยอะ
+function thLongHTML(text){
+  return escapeHtmlText(text).replace(/([a-z]+)⁽([HLMRF])⁾/gi, (all, syl, tone) => {
+    if(TH_SHORT.has(syl.toLowerCase() + tone)) return all;
+    return syl.replace(/uea|aa|ii|uu|ee|oo|ia|ua|ae|aw|oe|ue/i, v => `<span class="th-long">${v}</span>`) + `⁽${tone}⁾`;
+  });
+}
 function idSchwaHTML(text, pron){
   const parts = String(text).split(/(\s+)/);
   const pronParts = pron ? String(pron).trim().split(/\s+/) : [];
@@ -7400,7 +7416,8 @@ function createWordItem(w){
     viMainHTML = mainHi.html;
   }
   const mainText = currentLang === "vi" ? viMainHTML
-    : currentLang === "id" ? idSchwaHTML(w.text, data && data.pron) : w.text;
+    : currentLang === "id" ? idSchwaHTML(w.text, data && data.pron)
+    : currentLang === "th" ? thLongHTML(w.text) : w.text;
   const viDiffers = viRegionReasons.length > 0;
   const viDiffTitle = viDiffers ? viRegionReasons.join("；").replace(/"/g, "&quot;") : "";
   row.innerHTML = `
@@ -11648,6 +11665,7 @@ function renderCard(){
     document.getElementById("cardFront").textContent = w.text;
     if(viCardHTML) document.getElementById("cardFront").innerHTML = viCardHTML;
     if(currentLang === "id") document.getElementById("cardFront").innerHTML = idSchwaHTML(w.text, data && data.pron);
+    if(currentLang === "th") document.getElementById("cardFront").innerHTML = thLongHTML(w.text);
     // 認羅馬拼音回想意思時，漢字原文一起顯示在正面當輔助（不是答案，不算洩題）
     document.getElementById("cardPron").textContent = nativeText || pronText.trim();
     document.getElementById("cardPron").classList.toggle("is-native", !!nativeText);
@@ -11660,6 +11678,7 @@ function renderCard(){
     document.getElementById("cardBack").textContent = w.text + pronText;
     if(viCardHTML) document.getElementById("cardBack").innerHTML = viCardHTML + escapeHtmlText(pronText);
     if(currentLang === "id") document.getElementById("cardBack").innerHTML = idSchwaHTML(w.text, data && data.pron) + escapeHtmlText(pronText);
+    if(currentLang === "th") document.getElementById("cardBack").innerHTML = thLongHTML(w.text) + escapeHtmlText(pronText);
     // 中文回想日文時，漢字原文是答案的一部分，跟著背面一起翻開才顯示
     cardNative.textContent = [nativeText, replyText, mnemonicSummary(w.text)].filter(Boolean).join("　");
   }
@@ -12053,7 +12072,7 @@ function triageRenderCard(){
   document.getElementById("triageFront").textContent = triageMeaning(w);
   const back = document.getElementById("triageBack");
   // 泰文：使用者看不懂泰文字，主要看拼音＋聲調，泰文字放第二行
-  back.textContent = currentLang === "th" ? w.text : triageAnswer(w);
+  if(currentLang === "th") back.innerHTML = thLongHTML(w.text); else back.textContent = triageAnswer(w);
   if(currentLang === "th" && triageAnswer(w) !== w.text){
     const n = document.createElement("div"); n.className = "usage-note"; n.textContent = triageAnswer(w); back.appendChild(n);
   }
