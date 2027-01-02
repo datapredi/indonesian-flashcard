@@ -3120,6 +3120,14 @@ async function convertWordsToTargetLang(words, hints, enHints){
     ? `\n\n注意：清單裡標了【英文意思提示：…】的項目，是學生自己在筆記裡寫的英文意思，不是要翻譯的內容——romanized 一樣照原文那一項（不含提示）處理，提示只用來判斷意思：zh／en、例句都要照這個提示的意思去做。提示裡有好幾個意思（例如「street, sugar」）的話，zh／en 就把這幾個意思都列出來（用「；」分隔），例句選第一個意思。`
     : "";
   const scriptLine = hasScript ? `\n- nativeScript：對應的正確${L().label}原生文字書寫（純粹給語音朗讀引擎用，學生不會看到）` : "";
+  // 泰文：拼法、聲調要跟現有的卡一樣，長母音才會標色（thLongHTML）、也才不會兩套拼音混在一起。2027-01-02
+  const thaiRomanLine = currentLang === "th" ? `
+
+**泰文的 romanized（correct、distractors 也一樣）一律用下面這套拼法，就算學生自己打的拼音是別種寫法也要改成這套（這條優先於「原封不動保留」）：**
+- 每個音節後面加上標聲調 ⁽M⁾⁽L⁾⁽F⁾⁽H⁾⁽R⁾（中、低、降、高、升；寫實際唸的聲調）。同一個詞的音節用 - 連，詞跟詞之間空格，全部小寫、不加標點。
+- 子音：ก=g、ข/ค=kh、จ=j、ฉ/ช=ch、ด=d、ต=dt、ท/ถ=th、บ=b、ป=bp、พ/ผ=ph、ย=y、ง=ng；字尾收音寫 p t k m n ng。
+- 母音（長／短）：aa/a、ii/i、uu/u、ee/e、oo/o（โ◌ 是長音寫 oo，例 โต้ = dtoo⁽F⁾；โ◌ะ 和沒寫母音的 คน、ผม 才寫 o）；ae、aw、oe、ue 長短同一個寫法；雙母音固定寫 ia、ua、uea（เรียน = rian⁽M⁾，不要寫 riian）；帶尾音 ai/aai、ao/aao、aew、awy、oei、iao、uay。
+- 例：ข้าวผัดปู = khaao⁽F⁾-phat⁽L⁾ bpuu⁽M⁾；ขอถุงหน่อยได้ไหมครับ = khaw⁽R⁾ thung⁽R⁾ nawy⁽L⁾ dai⁽F⁾ mai⁽R⁾ khrap⁽H⁾；เดือนเกิด = duean⁽M⁾ goet⁽L⁾；ตอนนี้ = dtawn⁽M⁾-nii⁽H⁾` : "";
   const prompt = `以下是一份單字/片語清單，來源語言不限（可能是中文、印尼文、英文或其他語言，請你自己判斷每一項原本是什麼語言、意思是什麼；如果某一項本身就是中文，代表學生要把這個中文意思翻成${L().label}）。學生現在要學${L().label}。請針對清單裡每一項，找出意思對應的${L().label}，並提供：
 - source：原封不動複製清單裡這一項的原文（一字不差），用來對應是哪一個原始項目
 - romanized：對應的${L().label}，用羅馬拼音（英文字母）寫。**先判斷這一項原本是什麼語言，這個判斷結果決定下面走哪一條規則，兩條規則不能混用：**
@@ -3131,7 +3139,7 @@ ${registerCefrPromptLines(L().label)}- zh：繁體中文意思，用字典基本
 - correct：quizEn 對應的${L().label}翻譯句子，用羅馬拼音寫（口語、初學者程度、要用到這個目標單字/片語，一樣要選最普遍常用的說法）
 - distractors：3 個文法正確但意思錯誤、容易讓學習者混淆的${L().label}句子選項（一樣用羅馬拼音寫，長度和風格接近 correct，但意思不同）
 ${quizNativePromptLines(L().label, hasScript)}
-清單裡每一項都要對應輸出一筆資料，不要合併、不要省略、數量要跟輸入一致。以下的說話者身分設定只適用在你自己新造句子的地方（correct、distractors），如果來源本身已經是${L().label}、用字已經合理，不要為了套用這個設定而更動學生原文的代名詞或用字。${genderNoteForLang()}${hintLine}${enHintLine}
+清單裡每一項都要對應輸出一筆資料，不要合併、不要省略、數量要跟輸入一致。以下的說話者身分設定只適用在你自己新造句子的地方（correct、distractors），如果來源本身已經是${L().label}、用字已經合理，不要為了套用這個設定而更動學生原文的代名詞或用字。${genderNoteForLang()}${thaiRomanLine}${hintLine}${enHintLine}
 
 單字清單（來源語言不限）：
 ${list}`;
@@ -8858,7 +8866,8 @@ function updateCount(){
   if(typeof updateReduplToggleLabel === "function") updateReduplToggleLabel();
   if(typeof updateHiddenToggleLabel === "function") updateHiddenToggleLabel();
 }
-function deleteWord(id, silent){
+// noRender：一次刪很多張時用，不要每張都重畫整個列表（35 張會凍住 30 秒），刪完自己 renderList() 一次
+function deleteWord(id, silent, noRender){
   const target = allWords.find(w => w.id === id);
   if(target && !silent && !confirm(`確定要刪除「${target.text}」嗎？這個動作沒辦法復原。`)) return;
   allWords = allWords.filter(w => w.id !== id);
@@ -8900,7 +8909,7 @@ function deleteWord(id, silent){
     if(sourceMeaningCache[tl]){ delete sourceMeaningCache[tl]; saveSourceMeaningCache(); }
     if(convertedMap[tl]){ delete convertedMap[tl]; saveConvertedMap(); }
   }
-  renderList();
+  if(!noRender) renderList();
 }
 
 document.getElementById("btnAll").onclick = () => {
@@ -11123,7 +11132,8 @@ async function applyNewWordsFeed(){
     const want = new Set(b.terms.map(k));
     const ids = allWords.filter(w => (want.has(k(w.text)) || want.has(k((lookup(w.text) || {}).nativeScript)))
       && (!b.group || getWordGroups(w.id).includes(String(b.group)))).map(w => w.id);
-    ids.forEach(id => { try{ deleteWord(id, true); }catch(e){} });
+    ids.forEach(id => { try{ deleteWord(id, true, true); }catch(e){} });
+    try{ if(ids.length) renderList(); }catch(e){}
     markInboxDone(b.id); done.add(b.id);
     console.log(`刪掉 ${ids.length} 張卡（${b.id}）`);
   }
