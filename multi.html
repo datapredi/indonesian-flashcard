@@ -12351,7 +12351,20 @@ function srsLiteWords(due, nw){
   const old = due.slice().sort((a, b) => srsData[a.text].due < srsData[b.text].due ? -1 : srsData[a.text].due > srsData[b.text].due ? 1 : 0);
   return old.concat(nw.map(x => x.w)).slice(0, n);
 }
+// 計劃是空的（還沒篩就先建了）、但已經有篩選結果 → 自動用篩選結果排，不用按「重排計劃」。
+// 已經有字的計劃不動，順序照舊凍結。2027-01-02：泰文 12/26 建了空計劃，Matt 篩完 1248 張卻顯示「沒有新的」。
+function triagePlanFillEmpty(){
+  try{
+    if(!triagePlan || (triagePlan.days || []).length || (triagePlan.stages || []).some(st => st.words.length)) return;
+    const plan = triagePlanBuild();
+    if(!plan.stages.some(st => st.words.length)) return;
+    if(Object.keys(srsData).length) plan.start = triagePlan.start; else plan.start = srsToday();
+    triagePlan = plan;
+    kvStore.setItem(lsKey(TRIAGE_PLAN_LS), JSON.stringify(triagePlan));
+  }catch(e){ console.warn("自動排計劃失敗", e); }
+}
 function triagePlanRender(){
+  if(document.getElementById("triagePlay").classList.contains("hidden")) triagePlanFillEmpty();   // 篩到一半先不排，等這輪結束
   const info = document.getElementById("triagePlanInfo");
   const createBtn = document.getElementById("btnTriagePlanCreate");
   const dueBtn = document.getElementById("btnSrsDue"), newBtn = document.getElementById("btnSrsNew");
